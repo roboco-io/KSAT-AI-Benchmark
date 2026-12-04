@@ -56,7 +56,7 @@ const protocol={model:selected.id,provider:selected.provider,effort:'high',sdk_v
 if(selected.pi) {
  const authorization=join(root,'.runtime/pi-api-authorization.json');
  if(!existsSync(authorization)||!JSON.parse(readFileSync(authorization,'utf8')).allowed_models?.includes(selected.id))throw new Error('PI_BLOCKED: this model has not been authorized for API billing');
- protocol.agent='Pi';protocol.api_model=selected.pi.model_id;protocol.api_base_url=selected.pi.base_url;protocol.max_output_tokens=selected.pi.max_tokens;protocol.effort_semantics=selected.pi.effort_semantics||'high';protocol.output_format='prompted JSON; no tools';protocol.image_resize=false;if(selected.pi.min_request_interval_ms)protocol.min_request_interval_ms=selected.pi.min_request_interval_ms;protocol.route_hash=hash(JSON.stringify({route:selected.pi,pricing:selected.pricing}));
+ protocol.agent='Pi';protocol.api_model=selected.pi.model_id;protocol.api_base_url=selected.pi.base_url;protocol.max_output_tokens=selected.pi.max_tokens;protocol.effort_semantics=selected.pi.effort_semantics||'high';if(typeof selected.pi.thinking_level_map?.high==='string')protocol.effort=selected.pi.thinking_level_map.high;protocol.output_format='prompted JSON; no tools';protocol.image_resize=false;if(selected.pi.min_request_interval_ms)protocol.min_request_interval_ms=selected.pi.min_request_interval_ms;protocol.route_hash=hash(JSON.stringify({route:selected.pi,pricing:selected.pricing}));
  readPiSecret(selected.pi.secret_name);
 }
 if(selected.provider==='anthropic') {

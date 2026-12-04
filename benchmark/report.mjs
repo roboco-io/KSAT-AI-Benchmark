@@ -83,7 +83,7 @@ export function buildReport(dataset,run,sources,pricing,engine,figureDependent=[
   'Pi 모델은 사용자 승인 API 인증으로 실행합니다. Codex·Claude 구독 결과와 인증 경로가 다릅니다.',
   `Pi CLI 0.87.1, 도구·확장·자동 재시도·문맥 압축${textInput?'':'·이미지 자동 축소'} 비활성, 묶음당 출력 상한 ${(run.protocol.max_output_tokens??65536).toLocaleString('en-US')}토큰입니다.`,
   'Pi의 총 입력은 비캐시 입력·캐시 읽기·캐시 쓰기의 합이며 추론 토큰은 총 출력의 부분집합입니다. 제공자가 별도 추론 값을 주지 않으면 0은 미보고를 뜻할 수 있습니다.',
-  run.protocol.effort_semantics==='high'?'Pi high 추론 설정입니다. 모델별 내부 계산량이 동일하다는 뜻은 아닙니다.':'Qwen은 thinking을 활성화했습니다. API가 high 추론 강도 값을 제공하지 않아 다른 모델과 같은 강도로 해석하지 않습니다.',
+  !String(run.protocol.effort_semantics??'high').startsWith('thinking enabled')?'Pi '+(run.protocol.effort_semantics??'high')+' 추론 설정입니다. 모델별 내부 계산량이 동일하다는 뜻은 아닙니다.':'Qwen은 thinking을 활성화했습니다. API가 high 추론 강도 값을 제공하지 않아 다른 모델과 같은 강도로 해석하지 않습니다.',
   ...(run.protocol.model.startsWith('deepseek-')?['DeepSeek 비용은 피크 시간 요율의 참고값입니다. 비피크 요율은 50%이며, API 청구서와 다를 수 있습니다.']:[]),
  ]:[]),
   ...(textInput?[
