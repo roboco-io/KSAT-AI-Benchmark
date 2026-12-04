@@ -78,7 +78,7 @@ export function RankTable(p: Props) {
                           onClick={() => toggle(r.id)}
                         >
                           <strong>{r.id}</strong>
-                          <span className={styles.sub}>{r.provider} · {r.engine}</span>
+                          <span className={styles.sub}>{r.provider} · {r.engine}{r.effort ? ` · effort ${r.effort}` : ''}</span>
                         </button>
                         <button
                           type="button"
@@ -146,7 +146,7 @@ export function RankTable(p: Props) {
                   <span className={styles.cardRank}>{i + 1}</span>
                   <div className={styles.cardTitle}>
                     <strong>{r.id}</strong>
-                    <span className={styles.sub}>{r.provider} · {r.engine}</span>
+                    <span className={styles.sub}>{r.provider} · {r.engine}{r.effort ? ` · effort ${r.effort}` : ''}</span>
                   </div>
                   <button type="button" className={styles.pickBtn} aria-pressed={picked} onClick={() => p.onPick(r.id)}>
                     강조
