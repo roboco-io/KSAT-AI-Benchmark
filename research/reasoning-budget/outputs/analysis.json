@@ -1,0 +1,1234 @@
+{
+ "generated_at": "2026-12-05T01:02:07.719Z",
+ "model": "solar-mini-4-5-261203",
+ "requests": 940,
+ "window": {
+  "first": "2026-12-04T22:51:46.512Z",
+  "last": "2026-12-05T00:59:12.105Z"
+ },
+ "usage": {
+  "input_tokens": 7094808,
+  "output_tokens": 10698296
+ },
+ "estimated_cost_usd_list_price": 4.9888,
+ "cells": [
+  {
+   "effort": "high",
+   "batch": 20,
+   "requests": 18,
+   "failed_requests": 6,
+   "capped_requests": 15,
+   "questions_per_rep": 120,
+   "correct_per_rep": [
+    44,
+    43,
+    85
+   ],
+   "accuracy_as_run": 47.8,
+   "accuracy_answered": 71.7,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 1463,
+   "reasoning_tokens_per_request_median": 32767,
+   "reasoning_tokens_per_request_max": 32770
+  },
+  {
+   "effort": "high",
+   "batch": 4,
+   "requests": 90,
+   "failed_requests": 7,
+   "capped_requests": 21,
+   "questions_per_rep": 120,
+   "correct_per_rep": [
+    98,
+    90,
+    98
+   ],
+   "accuracy_as_run": 79.4,
+   "accuracy_answered": 86.1,
+   "abstained": 3,
+   "reasoning_tokens_per_question": 4579,
+   "reasoning_tokens_per_request_median": 19658,
+   "reasoning_tokens_per_request_max": 32772
+  },
+  {
+   "effort": "high",
+   "batch": 1,
+   "requests": 360,
+   "failed_requests": 9,
+   "capped_requests": 27,
+   "questions_per_rep": 120,
+   "correct_per_rep": [
+    102,
+    98,
+    101
+   ],
+   "accuracy_as_run": 83.6,
+   "accuracy_answered": 85.8,
+   "abstained": 4,
+   "reasoning_tokens_per_question": 7237,
+   "reasoning_tokens_per_request_median": 2812,
+   "reasoning_tokens_per_request_max": 32771
+  },
+  {
+   "effort": "max",
+   "batch": 20,
+   "requests": 18,
+   "failed_requests": 10,
+   "capped_requests": 9,
+   "questions_per_rep": 120,
+   "correct_per_rep": [
+    51,
+    32,
+    53
+   ],
+   "accuracy_as_run": 37.8,
+   "accuracy_answered": 85,
+   "abstained": 1,
+   "reasoning_tokens_per_question": 2354,
+   "reasoning_tokens_per_request_median": 65530,
+   "reasoning_tokens_per_request_max": 65536
+  },
+  {
+   "effort": "max",
+   "batch": 4,
+   "requests": 90,
+   "failed_requests": 9,
+   "capped_requests": 9,
+   "questions_per_rep": 120,
+   "correct_per_rep": [
+    93,
+    96,
+    99
+   ],
+   "accuracy_as_run": 80,
+   "accuracy_answered": 88.9,
+   "abstained": 1,
+   "reasoning_tokens_per_question": 5564,
+   "reasoning_tokens_per_request_median": 18002,
+   "reasoning_tokens_per_request_max": 65536
+  },
+  {
+   "effort": "max",
+   "batch": 1,
+   "requests": 360,
+   "failed_requests": 3,
+   "capped_requests": 2,
+   "questions_per_rep": 120,
+   "correct_per_rep": [
+    104,
+    109,
+    101
+   ],
+   "accuracy_as_run": 87.2,
+   "accuracy_answered": 88,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 7505,
+   "reasoning_tokens_per_request_median": 2931,
+   "reasoning_tokens_per_request_max": 65536
+  }
+ ],
+ "cells_by_subject": [
+  {
+   "effort": "high",
+   "batch": 20,
+   "subject": "korean_history",
+   "requests": 3,
+   "failed_requests": 0,
+   "capped_requests": 0,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    20,
+    20,
+    20
+   ],
+   "accuracy_as_run": 100,
+   "accuracy_answered": 100,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 586,
+   "reasoning_tokens_per_request_median": 11382,
+   "reasoning_tokens_per_request_max": 14866
+  },
+  {
+   "effort": "high",
+   "batch": 4,
+   "subject": "korean_history",
+   "requests": 15,
+   "failed_requests": 0,
+   "capped_requests": 0,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    20,
+    20,
+    20
+   ],
+   "accuracy_as_run": 100,
+   "accuracy_answered": 100,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 624,
+   "reasoning_tokens_per_request_median": 2077,
+   "reasoning_tokens_per_request_max": 8747
+  },
+  {
+   "effort": "high",
+   "batch": 1,
+   "subject": "korean_history",
+   "requests": 60,
+   "failed_requests": 0,
+   "capped_requests": 0,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    20,
+    20,
+    20
+   ],
+   "accuracy_as_run": 100,
+   "accuracy_answered": 100,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 712,
+   "reasoning_tokens_per_request_median": 539,
+   "reasoning_tokens_per_request_max": 3801
+  },
+  {
+   "effort": "max",
+   "batch": 20,
+   "subject": "korean_history",
+   "requests": 3,
+   "failed_requests": 0,
+   "capped_requests": 0,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    20,
+    20,
+    20
+   ],
+   "accuracy_as_run": 100,
+   "accuracy_answered": 100,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 474,
+   "reasoning_tokens_per_request_median": 9535,
+   "reasoning_tokens_per_request_max": 10950
+  },
+  {
+   "effort": "max",
+   "batch": 4,
+   "subject": "korean_history",
+   "requests": 15,
+   "failed_requests": 0,
+   "capped_requests": 0,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    20,
+    20,
+    20
+   ],
+   "accuracy_as_run": 100,
+   "accuracy_answered": 100,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 548,
+   "reasoning_tokens_per_request_median": 1793,
+   "reasoning_tokens_per_request_max": 4964
+  },
+  {
+   "effort": "max",
+   "batch": 1,
+   "subject": "korean_history",
+   "requests": 60,
+   "failed_requests": 0,
+   "capped_requests": 0,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    20,
+    20,
+    20
+   ],
+   "accuracy_as_run": 100,
+   "accuracy_answered": 100,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 722,
+   "reasoning_tokens_per_request_median": 534,
+   "reasoning_tokens_per_request_max": 6355
+  },
+  {
+   "effort": "high",
+   "batch": 20,
+   "subject": "ethics_thought",
+   "requests": 3,
+   "failed_requests": 1,
+   "capped_requests": 3,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    0,
+    12,
+    13
+   ],
+   "accuracy_as_run": 41.7,
+   "accuracy_answered": 62.5,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 1638,
+   "reasoning_tokens_per_request_median": 32765,
+   "reasoning_tokens_per_request_max": 32767
+  },
+  {
+   "effort": "high",
+   "batch": 4,
+   "subject": "ethics_thought",
+   "requests": 15,
+   "failed_requests": 0,
+   "capped_requests": 3,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    15,
+    13,
+    15
+   ],
+   "accuracy_as_run": 71.7,
+   "accuracy_answered": 71.7,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 5085,
+   "reasoning_tokens_per_request_median": 22503,
+   "reasoning_tokens_per_request_max": 32768
+  },
+  {
+   "effort": "high",
+   "batch": 1,
+   "subject": "ethics_thought",
+   "requests": 60,
+   "failed_requests": 0,
+   "capped_requests": 0,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    14,
+    14,
+    15
+   ],
+   "accuracy_as_run": 71.7,
+   "accuracy_answered": 71.7,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 6066,
+   "reasoning_tokens_per_request_median": 3880,
+   "reasoning_tokens_per_request_max": 29576
+  },
+  {
+   "effort": "max",
+   "batch": 20,
+   "subject": "ethics_thought",
+   "requests": 3,
+   "failed_requests": 0,
+   "capped_requests": 0,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    13,
+    12,
+    14
+   ],
+   "accuracy_as_run": 65,
+   "accuracy_answered": 65,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 2026,
+   "reasoning_tokens_per_request_median": 46868,
+   "reasoning_tokens_per_request_max": 49956
+  },
+  {
+   "effort": "max",
+   "batch": 4,
+   "subject": "ethics_thought",
+   "requests": 15,
+   "failed_requests": 0,
+   "capped_requests": 0,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    16,
+    14,
+    15
+   ],
+   "accuracy_as_run": 75,
+   "accuracy_answered": 75,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 4155,
+   "reasoning_tokens_per_request_median": 17174,
+   "reasoning_tokens_per_request_max": 35880
+  },
+  {
+   "effort": "max",
+   "batch": 1,
+   "subject": "ethics_thought",
+   "requests": 60,
+   "failed_requests": 0,
+   "capped_requests": 0,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    15,
+    14,
+    16
+   ],
+   "accuracy_as_run": 75,
+   "accuracy_answered": 75,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 6505,
+   "reasoning_tokens_per_request_median": 3923,
+   "reasoning_tokens_per_request_max": 38118
+  },
+  {
+   "effort": "high",
+   "batch": 20,
+   "subject": "physics1",
+   "requests": 3,
+   "failed_requests": 2,
+   "capped_requests": 3,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    0,
+    0,
+    12
+   ],
+   "accuracy_as_run": 20,
+   "accuracy_answered": 60,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 1638,
+   "reasoning_tokens_per_request_median": 32767,
+   "reasoning_tokens_per_request_max": 32770
+  },
+  {
+   "effort": "high",
+   "batch": 4,
+   "subject": "physics1",
+   "requests": 15,
+   "failed_requests": 2,
+   "capped_requests": 7,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    13,
+    13,
+    14
+   ],
+   "accuracy_as_run": 66.7,
+   "accuracy_answered": 76.9,
+   "abstained": 3,
+   "reasoning_tokens_per_question": 6009,
+   "reasoning_tokens_per_request_median": 32025,
+   "reasoning_tokens_per_request_max": 32768
+  },
+  {
+   "effort": "high",
+   "batch": 1,
+   "subject": "physics1",
+   "requests": 60,
+   "failed_requests": 4,
+   "capped_requests": 8,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    14,
+    17,
+    16
+   ],
+   "accuracy_as_run": 78.3,
+   "accuracy_answered": 83.9,
+   "abstained": 2,
+   "reasoning_tokens_per_question": 10513,
+   "reasoning_tokens_per_request_median": 5296,
+   "reasoning_tokens_per_request_max": 32768
+  },
+  {
+   "effort": "max",
+   "batch": 20,
+   "subject": "physics1",
+   "requests": 3,
+   "failed_requests": 3,
+   "capped_requests": 2,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    0,
+    0,
+    0
+   ],
+   "accuracy_as_run": 0,
+   "accuracy_answered": 0,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 2184,
+   "reasoning_tokens_per_request_median": 65534,
+   "reasoning_tokens_per_request_max": 65534
+  },
+  {
+   "effort": "max",
+   "batch": 4,
+   "subject": "physics1",
+   "requests": 15,
+   "failed_requests": 2,
+   "capped_requests": 2,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    12,
+    14,
+    17
+   ],
+   "accuracy_as_run": 71.7,
+   "accuracy_answered": 82.7,
+   "abstained": 1,
+   "reasoning_tokens_per_question": 7825,
+   "reasoning_tokens_per_request_median": 21456,
+   "reasoning_tokens_per_request_max": 65535
+  },
+  {
+   "effort": "max",
+   "batch": 1,
+   "subject": "physics1",
+   "requests": 60,
+   "failed_requests": 1,
+   "capped_requests": 0,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    16,
+    16,
+    17
+   ],
+   "accuracy_as_run": 81.7,
+   "accuracy_answered": 83.1,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 10315,
+   "reasoning_tokens_per_request_median": 5577,
+   "reasoning_tokens_per_request_max": 62882
+  },
+  {
+   "effort": "high",
+   "batch": 20,
+   "subject": "chemistry1",
+   "requests": 3,
+   "failed_requests": 2,
+   "capped_requests": 3,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    0,
+    0,
+    14
+   ],
+   "accuracy_as_run": 23.3,
+   "accuracy_answered": 70,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 1638,
+   "reasoning_tokens_per_request_median": 32767,
+   "reasoning_tokens_per_request_max": 32768
+  },
+  {
+   "effort": "high",
+   "batch": 4,
+   "subject": "chemistry1",
+   "requests": 15,
+   "failed_requests": 0,
+   "capped_requests": 0,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    20,
+    19,
+    19
+   ],
+   "accuracy_as_run": 96.7,
+   "accuracy_answered": 96.7,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 3999,
+   "reasoning_tokens_per_request_median": 17202,
+   "reasoning_tokens_per_request_max": 29900
+  },
+  {
+   "effort": "high",
+   "batch": 1,
+   "subject": "chemistry1",
+   "requests": 60,
+   "failed_requests": 1,
+   "capped_requests": 0,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    18,
+    18,
+    19
+   ],
+   "accuracy_as_run": 91.7,
+   "accuracy_answered": 93.2,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 4157,
+   "reasoning_tokens_per_request_median": 3277,
+   "reasoning_tokens_per_request_max": 15830
+  },
+  {
+   "effort": "max",
+   "batch": 20,
+   "subject": "chemistry1",
+   "requests": 3,
+   "failed_requests": 1,
+   "capped_requests": 1,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    18,
+    0,
+    19
+   ],
+   "accuracy_as_run": 61.7,
+   "accuracy_answered": 92.5,
+   "abstained": 1,
+   "reasoning_tokens_per_question": 2887,
+   "reasoning_tokens_per_request_median": 55714,
+   "reasoning_tokens_per_request_max": 65531
+  },
+  {
+   "effort": "max",
+   "batch": 4,
+   "subject": "chemistry1",
+   "requests": 15,
+   "failed_requests": 0,
+   "capped_requests": 0,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    18,
+    18,
+    19
+   ],
+   "accuracy_as_run": 91.7,
+   "accuracy_answered": 91.7,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 4176,
+   "reasoning_tokens_per_request_median": 15715,
+   "reasoning_tokens_per_request_max": 35385
+  },
+  {
+   "effort": "max",
+   "batch": 1,
+   "subject": "chemistry1",
+   "requests": 60,
+   "failed_requests": 1,
+   "capped_requests": 1,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    18,
+    20,
+    17
+   ],
+   "accuracy_as_run": 91.7,
+   "accuracy_answered": 93.2,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 4971,
+   "reasoning_tokens_per_request_median": 2931,
+   "reasoning_tokens_per_request_max": 65536
+  },
+  {
+   "effort": "high",
+   "batch": 20,
+   "subject": "life_science2",
+   "requests": 3,
+   "failed_requests": 1,
+   "capped_requests": 3,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    11,
+    0,
+    12
+   ],
+   "accuracy_as_run": 38.3,
+   "accuracy_answered": 57.5,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 1638,
+   "reasoning_tokens_per_request_median": 32768,
+   "reasoning_tokens_per_request_max": 32768
+  },
+  {
+   "effort": "high",
+   "batch": 4,
+   "subject": "life_science2",
+   "requests": 15,
+   "failed_requests": 3,
+   "capped_requests": 5,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    16,
+    11,
+    15
+   ],
+   "accuracy_as_run": 70,
+   "accuracy_answered": 87.5,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 5722,
+   "reasoning_tokens_per_request_median": 28683,
+   "reasoning_tokens_per_request_max": 32772
+  },
+  {
+   "effort": "high",
+   "batch": 1,
+   "subject": "life_science2",
+   "requests": 60,
+   "failed_requests": 2,
+   "capped_requests": 11,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    17,
+    16,
+    15
+   ],
+   "accuracy_as_run": 80,
+   "accuracy_answered": 82.8,
+   "abstained": 2,
+   "reasoning_tokens_per_question": 9756,
+   "reasoning_tokens_per_request_median": 1801,
+   "reasoning_tokens_per_request_max": 32771
+  },
+  {
+   "effort": "max",
+   "batch": 20,
+   "subject": "life_science2",
+   "requests": 3,
+   "failed_requests": 3,
+   "capped_requests": 3,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    0,
+    0,
+    0
+   ],
+   "accuracy_as_run": 0,
+   "accuracy_answered": 0,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 3277,
+   "reasoning_tokens_per_request_median": 65535,
+   "reasoning_tokens_per_request_max": 65536
+  },
+  {
+   "effort": "max",
+   "batch": 4,
+   "subject": "life_science2",
+   "requests": 15,
+   "failed_requests": 3,
+   "capped_requests": 3,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    14,
+    15,
+    16
+   ],
+   "accuracy_as_run": 75,
+   "accuracy_answered": 93.8,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 8223,
+   "reasoning_tokens_per_request_median": 29137,
+   "reasoning_tokens_per_request_max": 65535
+  },
+  {
+   "effort": "max",
+   "batch": 1,
+   "subject": "life_science2",
+   "requests": 60,
+   "failed_requests": 1,
+   "capped_requests": 1,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    17,
+    19,
+    17
+   ],
+   "accuracy_as_run": 88.3,
+   "accuracy_answered": 89.8,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 11603,
+   "reasoning_tokens_per_request_median": 1846,
+   "reasoning_tokens_per_request_max": 65534
+  },
+  {
+   "effort": "high",
+   "batch": 20,
+   "subject": "earth_science1",
+   "requests": 3,
+   "failed_requests": 0,
+   "capped_requests": 3,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    13,
+    11,
+    14
+   ],
+   "accuracy_as_run": 63.3,
+   "accuracy_answered": 63.3,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 1638,
+   "reasoning_tokens_per_request_median": 32766,
+   "reasoning_tokens_per_request_max": 32767
+  },
+  {
+   "effort": "high",
+   "batch": 4,
+   "subject": "earth_science1",
+   "requests": 15,
+   "failed_requests": 2,
+   "capped_requests": 6,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    14,
+    14,
+    15
+   ],
+   "accuracy_as_run": 71.7,
+   "accuracy_answered": 82.7,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 6036,
+   "reasoning_tokens_per_request_median": 24313,
+   "reasoning_tokens_per_request_max": 32768
+  },
+  {
+   "effort": "high",
+   "batch": 1,
+   "subject": "earth_science1",
+   "requests": 60,
+   "failed_requests": 2,
+   "capped_requests": 8,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    19,
+    13,
+    16
+   ],
+   "accuracy_as_run": 80,
+   "accuracy_answered": 82.8,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 12216,
+   "reasoning_tokens_per_request_median": 7629,
+   "reasoning_tokens_per_request_max": 32768
+  },
+  {
+   "effort": "max",
+   "batch": 20,
+   "subject": "earth_science1",
+   "requests": 3,
+   "failed_requests": 3,
+   "capped_requests": 3,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    0,
+    0,
+    0
+   ],
+   "accuracy_as_run": 0,
+   "accuracy_answered": 0,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 3277,
+   "reasoning_tokens_per_request_median": 65535,
+   "reasoning_tokens_per_request_max": 65535
+  },
+  {
+   "effort": "max",
+   "batch": 4,
+   "subject": "earth_science1",
+   "requests": 15,
+   "failed_requests": 4,
+   "capped_requests": 4,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    13,
+    15,
+    12
+   ],
+   "accuracy_as_run": 66.7,
+   "accuracy_answered": 90.9,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 8453,
+   "reasoning_tokens_per_request_median": 23854,
+   "reasoning_tokens_per_request_max": 65536
+  },
+  {
+   "effort": "max",
+   "batch": 1,
+   "subject": "earth_science1",
+   "requests": 60,
+   "failed_requests": 0,
+   "capped_requests": 0,
+   "questions_per_rep": 20,
+   "correct_per_rep": [
+    18,
+    20,
+    14
+   ],
+   "accuracy_as_run": 86.7,
+   "accuracy_answered": 86.7,
+   "abstained": 0,
+   "reasoning_tokens_per_question": 10913,
+   "reasoning_tokens_per_request_median": 8007,
+   "reasoning_tokens_per_request_max": 52168
+  }
+ ],
+ "failures": {
+  "high b20": {
+   "no complete JSON answer": 6
+  },
+  "max b20": {
+   "output token limit": 9,
+   "usage record invalid": 1
+  },
+  "max b1": {
+   "invalid answer item": 1,
+   "output token limit": 2
+  },
+  "high b4": {
+   "no complete JSON answer": 6,
+   "invalid answer item": 1
+  },
+  "max b4": {
+   "output token limit": 9
+  },
+  "high b1": {
+   "no complete JSON answer": 6,
+   "invalid answer item": 3
+  }
+ },
+ "probe": [
+  {
+   "subject": "physics1",
+   "max_tokens": 49152,
+   "status": "error",
+   "error": "PI_OUTPUT_INVALID: response did not contain a complete JSON answer array",
+   "reasoning_tokens": 32767,
+   "output_tokens": 34637
+  },
+  {
+   "subject": "physics1",
+   "max_tokens": 98304,
+   "status": "error",
+   "error": "PI_OUTPUT_INVALID: response did not contain a complete JSON answer array",
+   "reasoning_tokens": 32765,
+   "output_tokens": 34639
+  },
+  {
+   "subject": "life_science2",
+   "max_tokens": 49152,
+   "status": "completed",
+   "error": null,
+   "reasoning_tokens": 32768,
+   "output_tokens": 34271
+  },
+  {
+   "subject": "life_science2",
+   "max_tokens": 98304,
+   "status": "error",
+   "error": "PI_OUTPUT_INVALID: response did not contain a complete JSON answer array",
+   "reasoning_tokens": 32767,
+   "output_tokens": 36191
+  }
+ ],
+ "paired": {
+  "batch_effect_high": [
+   {
+    "from": "high b20",
+    "to": "high b4",
+    "questions": 120,
+    "difference_points": 31.7,
+    "ci95": [
+     25,
+     38.6
+    ],
+    "improved": 67,
+    "worsened": 8
+   },
+   {
+    "from": "high b4",
+    "to": "high b1",
+    "questions": 120,
+    "difference_points": 4.2,
+    "ci95": [
+     -0.6,
+     8.9
+    ],
+    "improved": 20,
+    "worsened": 11
+   },
+   {
+    "from": "high b20",
+    "to": "high b1",
+    "questions": 120,
+    "difference_points": 35.8,
+    "ci95": [
+     29.4,
+     42.2
+    ],
+    "improved": 75,
+    "worsened": 4
+   }
+  ],
+  "batch_effect_max": [
+   {
+    "from": "max b20",
+    "to": "max b4",
+    "questions": 120,
+    "difference_points": 42.2,
+    "ci95": [
+     34.4,
+     49.7
+    ],
+    "improved": 72,
+    "worsened": 2
+   },
+   {
+    "from": "max b4",
+    "to": "max b1",
+    "questions": 120,
+    "difference_points": 7.2,
+    "ci95": [
+     2.2,
+     12.2
+    ],
+    "improved": 28,
+    "worsened": 11
+   },
+   {
+    "from": "max b20",
+    "to": "max b1",
+    "questions": 120,
+    "difference_points": 49.4,
+    "ci95": [
+     41.9,
+     56.9
+    ],
+    "improved": 79,
+    "worsened": 0
+   }
+  ],
+  "effort_effect": [
+   {
+    "from": "high b20",
+    "to": "max b20",
+    "questions": 120,
+    "difference_points": -10,
+    "ci95": [
+     -17.5,
+     -2.5
+    ],
+    "improved": 32,
+    "worsened": 45
+   },
+   {
+    "from": "high b4",
+    "to": "max b4",
+    "questions": 120,
+    "difference_points": 0.6,
+    "ci95": [
+     -3.9,
+     4.7
+    ],
+    "improved": 18,
+    "worsened": 16
+   },
+   {
+    "from": "high b1",
+    "to": "max b1",
+    "questions": 120,
+    "difference_points": 3.6,
+    "ci95": [
+     0,
+     7.2
+    ],
+    "improved": 19,
+    "worsened": 10
+   }
+  ],
+  "effort_effect_b1_science": {
+   "from": "high b1",
+   "to": "max b1",
+   "questions": 80,
+   "difference_points": 4.6,
+   "ci95": [
+    -0.4,
+    9.6
+   ],
+   "improved": 16,
+   "worsened": 8
+  },
+  "effort_effect_b1_non_science": {
+   "from": "high b1",
+   "to": "max b1",
+   "questions": 40,
+   "difference_points": 1.7,
+   "ci95": [
+    -2.5,
+    6.7
+   ],
+   "improved": 3,
+   "worsened": 2
+  },
+  "batch_effect_high_korean_history": {
+   "from": "high b20",
+   "to": "high b1",
+   "questions": 20,
+   "difference_points": 0,
+   "ci95": [
+    0,
+    0
+   ],
+   "improved": 0,
+   "worsened": 0
+  }
+ },
+ "capped_vs_uncapped": [
+  {
+   "effort": "high",
+   "batch": 20,
+   "capped": {
+    "requests": 9,
+    "questions": 180,
+    "accuracy": 62.2
+   },
+   "uncapped": {
+    "requests": 3,
+    "questions": 60,
+    "accuracy": 100
+   }
+  },
+  {
+   "effort": "high",
+   "batch": 4,
+   "capped": {
+    "requests": 14,
+    "questions": 56,
+    "accuracy": 53.6
+   },
+   "uncapped": {
+    "requests": 69,
+    "questions": 276,
+    "accuracy": 92.8
+   }
+  },
+  {
+   "effort": "high",
+   "batch": 1,
+   "capped": {
+    "requests": 21,
+    "questions": 21,
+    "accuracy": 19
+   },
+   "uncapped": {
+    "requests": 330,
+    "questions": 330,
+    "accuracy": 90
+   }
+  },
+  {
+   "effort": "max",
+   "batch": 20,
+   "capped": {
+    "requests": 0,
+    "questions": 0,
+    "accuracy": null
+   },
+   "uncapped": {
+    "requests": 8,
+    "questions": 160,
+    "accuracy": 85
+   }
+  },
+  {
+   "effort": "max",
+   "batch": 4,
+   "capped": {
+    "requests": 0,
+    "questions": 0,
+    "accuracy": null
+   },
+   "uncapped": {
+    "requests": 81,
+    "questions": 324,
+    "accuracy": 88.9
+   }
+  },
+  {
+   "effort": "max",
+   "batch": 1,
+   "capped": {
+    "requests": 0,
+    "questions": 0,
+    "accuracy": null
+   },
+   "uncapped": {
+    "requests": 357,
+    "questions": 357,
+    "accuracy": 88
+   }
+  }
+ ],
+ "dose_response": [
+  {
+   "reasoning_tokens_per_question": "0-1000",
+   "questions": 519,
+   "accuracy": 99.2,
+   "high": {
+    "questions": 252,
+    "accuracy": 99.6
+   },
+   "max": {
+    "questions": 267,
+    "accuracy": 98.9
+   }
+  },
+  {
+   "reasoning_tokens_per_question": "1000-2000",
+   "questions": 325,
+   "accuracy": 72.6,
+   "high": {
+    "questions": 247,
+    "accuracy": 70
+   },
+   "max": {
+    "questions": 78,
+    "accuracy": 80.8
+   }
+  },
+  {
+   "reasoning_tokens_per_question": "2000-4000",
+   "questions": 281,
+   "accuracy": 86.8,
+   "high": {
+    "questions": 89,
+    "accuracy": 93.3
+   },
+   "max": {
+    "questions": 192,
+    "accuracy": 83.9
+   }
+  },
+  {
+   "reasoning_tokens_per_question": "4000-8000",
+   "questions": 358,
+   "accuracy": 85.2,
+   "high": {
+    "questions": 191,
+    "accuracy": 85.3
+   },
+   "max": {
+    "questions": 167,
+    "accuracy": 85
+   }
+  },
+  {
+   "reasoning_tokens_per_question": "8000-16000",
+   "questions": 190,
+   "accuracy": 75.8,
+   "high": {
+    "questions": 95,
+    "accuracy": 70.5
+   },
+   "max": {
+    "questions": 95,
+    "accuracy": 81.1
+   }
+  },
+  {
+   "reasoning_tokens_per_question": "16000-70000",
+   "questions": 91,
+   "accuracy": 58.2,
+   "high": {
+    "questions": 49,
+    "accuracy": 44.9
+   },
+   "max": {
+    "questions": 42,
+    "accuracy": 73.8
+   }
+  }
+ ],
+ "interference": {
+  "comparison": "max b4 vs max b1, same repeat and question, both requests completed below the output limit",
+  "pairs": 322,
+  "accuracy_b4": 88.8,
+  "accuracy_b1": 89.1
+ }
+}
