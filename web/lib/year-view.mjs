@@ -30,6 +30,16 @@ function subjectsOf(exams) {
   return subjects;
 }
 
+// 기준 실행과 다른 제한(요청 시간 제한, 환산 비용 상한)으로 이어서 푼 실행의 변경 내용을 문장으로 만든다.
+function limitNotes(m, scope) {
+  const c = m.limit_change;
+  if (!c) return [];
+  const parts = [];
+  if (c.from.group_timeout_seconds !== c.to.group_timeout_seconds) parts.push(`요청 시간 제한 ${c.from.group_timeout_seconds}초 → ${c.to.group_timeout_seconds}초`);
+  if (c.from.cost_limit_usd !== c.to.cost_limit_usd) parts.push(`환산 비용 상한 US$${c.from.cost_limit_usd} → US$${c.to.cost_limit_usd}`);
+  return parts.length ? [`${scope}: ${parts.join(', ')}`] : [];
+}
+
 function baseView(m) {
   const s = m.summary ?? {};
   // 제공사 사용량 지표가 있으면 그 값을 쓴다. Gemini 호환 API는 추론 토큰을 응답 사용량에서 빼고
@@ -39,7 +49,7 @@ function baseView(m) {
   const output = num(metered?.output_tokens_including_thinking) ?? num(s.usage?.output_tokens);
   return {
     id: m.model, provider: providerOf(m.model), engine: m.engine ?? '',
-    effort: m.protocol?.effort ?? null, inputMode: m.input_mode ?? null,
+    effort: m.protocol?.effort ?? null, baseModel: m.base_model ?? null, incomplete: m.completed === false, inputMode: m.input_mode ?? null,
     score: null, maxScore: null, main: null, period4: null, period4Pending: false,
     correct: num(s.correct) ?? 0, incorrect: num(s.incorrect) ?? 0, abstained: num(s.abstained) ?? 0,
     errors: num(s.errors) ?? 0, total: num(s.total_questions) ?? 0,
@@ -66,6 +76,7 @@ export function buildYearView(main, period4) {
   const byId = new Map();
   for (const m of main?.models ?? []) {
     const v = baseView(m);
+    v.limitNotes = limitNotes(m, '1-3교시');
     if ((m.exams ?? []).some((e) => MAIN_SUBJECTS.includes(e.subject))) {
       v.score = num(m.summary?.score);
       v.maxScore = num(m.summary?.max_score);
@@ -96,12 +107,14 @@ export function buildYearView(main, period4) {
       p4.engine = existing && existing.engine !== t.engine ? t.engine : null;
     }
     if (existing) {
+      existing.limitNotes = [...(existing.limitNotes ?? []), ...limitNotes(m, '4교시')];
       existing.period4 = p4;
       p4Tokens.set(baseId, {input: t.inputTokens, output: t.outputTokens});
       Object.assign(existing.subjects, subjectsOf(m.exams));
       existing.questions = [...existing.questions, ...(m.questions ?? [])];
     } else {
       const v = baseView(m);
+      v.limitNotes = limitNotes(m, '4교시');
       Object.assign(v, {
         period4: p4, score: null, maxScore: null, costUsd: null, wallSeconds: null,
         inputTokens: null, outputTokens: null, correct: 0, incorrect: 0, abstained: 0, errors: 0, total: 0,

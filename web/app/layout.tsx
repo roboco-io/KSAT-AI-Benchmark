@@ -1,3 +1,4 @@
+import { distinctModelCount } from '@/lib/effort-view.mjs';
 import { ColorSchemeScript } from '@mantine/core';
 import type { Metadata } from 'next';
 import Script from 'next/script';
@@ -12,7 +13,8 @@ const siteUrl = 'https://roboco.io/KSAT-AI-Benchmark/';
 // web/scripts/social-card.mjs 가 만든 파일이며, 결과가 바뀌면 다시 만들어 교체한다.
 const views = siteData.yearViews();
 const latest = siteData.getYear(latestYearWithResults(views));
-const modelCount = latest.models.filter((m) => m.score !== null).length;
+// 추론 강도만 다른 변형은 원래 모델과 하나로 센다.
+const modelCount = distinctModelCount(latest.models.filter((m) => m.score !== null));
 const hasPeriod4 = latest.subjects.some((s) => s === 'korean_history' || s === 'social' || s === 'science');
 const scope = hasPeriod4 ? '1-4교시 전 과목(국어·수학·영어·한국사·탐구)' : '국어·수학·영어';
 const socialTitle = `AI가 ${latest.year} 수능을 풀면? — KSAT AI Benchmark`;

@@ -1,9 +1,11 @@
 import { compareData } from '@/lib/question-matrix.mjs';
 import { modelTraits } from '@/lib/model-traits.mjs';
 import { slimModel } from '@/lib/year-view.mjs';
+import { effortDeltas, effortFamilies } from '@/lib/effort-view.mjs';
 import type { YearView } from '@/lib/site-types.mjs';
 import { siteData } from '@/lib/site-data';
 import { Explorer } from './Explorer';
+import { EffortCompare } from './EffortCompare';
 import { MethodNotes } from './MethodNotes';
 import { ResearchLinks } from './ResearchLinks';
 import { SUBJECT_LABEL } from './primitives';
@@ -58,7 +60,10 @@ export function YearOverview({ view, home = false }: { view: YearView; home?: bo
   const h = headline(view);
   const p4Only = models.filter((m) => m.score === null && m.period4).length;
   const mainOnly = models.some((m) => m.main) ? models.filter((m) => m.score !== null && !m.main) : [];
-  const rows = models.map((m) => ({ ...slimModel(m), traits: modelTraits(m, models) }));
+  const deltas = effortDeltas(models);
+  const families = effortFamilies(models);
+  const rows = models.map((m) => ({ ...slimModel(m), traits: modelTraits(m, models), effortDelta: deltas[m.id] ?? null }));
+  const effortId = `effort-${home ? 'home' : year}`;
   const pendingId = `pending-${home ? 'home' : year}`;
   return (
     <div className={styles.page}>
@@ -73,6 +78,11 @@ export function YearOverview({ view, home = false }: { view: YearView; home?: bo
       {models.length > 0 && (
         <section id="comparison" className={styles.section} aria-label="모델 비교">
           <Explorer year={year} rows={rows} subjects={view.subjects} compare={compareData(view)} />
+        </section>
+      )}
+      {families.length > 0 && (
+        <section id="effort" className={styles.section} aria-labelledby={effortId}>
+          <EffortCompare year={year} families={families} headingId={effortId} />
         </section>
       )}
       {pending.length > 0 && (

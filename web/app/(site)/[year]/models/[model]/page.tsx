@@ -5,6 +5,7 @@ import type { RecordItem } from '@/components/site/RecordList';
 import { siteData } from '@/lib/site-data';
 import { modelTraits } from '@/lib/model-traits.mjs';
 import { slimModel } from '@/lib/year-view.mjs';
+import { effortFamilies } from '@/lib/effort-view.mjs';
 
 export const dynamicParams = false;
 
@@ -39,6 +40,17 @@ export default async function Page({ params }: { params: Promise<Params> }) {
     points: q.points, correct_answer: q.correct_answer, status: q.status, answer: q.answer,
     explanation: q.explanation, time_seconds: q.time_seconds,
   }));
+  // 같은 모델의 다른 추론 강도 실행: 변화 값은 항상 "이 페이지의 실행 - 상대 실행"이다.
+  const SCOPE = { total: '총점', main: '1-3교시 점수', period4: '4교시 점수' } as const;
+  const pick = (d: { total: number | null; main: number | null; period4: number | null }, sign: number) => {
+    const k = d.total !== null ? 'total' : d.main !== null ? 'main' : d.period4 !== null ? 'period4' : null;
+    return k ? { scope: SCOPE[k], delta: sign * d[k]! } : { scope: '', delta: null };
+  };
+  const effortPeers = effortFamilies(view.models).flatMap((f) => {
+    if (f.base === model.id) return f.variants.map((v) => ({ id: v.id, effort: v.effort, ...pick(v.delta, -1) }));
+    const self = f.variants.find((v) => v.id === model.id);
+    return self ? [{ id: f.base, effort: f.baseEffort, ...pick(self.delta, 1) }] : [];
+  });
   return (
     <ModelProfile
       year={view.year}
@@ -47,6 +59,7 @@ export default async function Page({ params }: { params: Promise<Params> }) {
       subjects={view.subjects}
       limitations={model.limitations}
       records={records}
+      effortPeers={effortPeers}
     />
   );
 }

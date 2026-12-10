@@ -2,11 +2,14 @@
 
 import type { Metric, MetricKey, ModelSummary, Rescore, SubjectKey, Trait } from '@/lib/site-types.mjs';
 import { formatMetric, metricValue } from '@/lib/metrics.mjs';
-import { SubjectBars, TraitTags } from './primitives';
+import type { EffortDelta } from '@/lib/effort-view.mjs';
+import { EffortBadge, ScoreDelta, SubjectBars, TraitTags } from './primitives';
 import { ModelPanel } from './ModelPanel';
 import styles from './RankTable.module.css';
 
-export type RankRow = ModelSummary & { traits: Trait[] };
+export type RankRow = ModelSummary & { traits: Trait[]; effortDelta?: EffortDelta | null };
+
+const SCOPE_LABEL = { total: '총점', main: '1-3교시', period4: '4교시' } as const;
 
 interface Props {
   year: number;
@@ -77,8 +80,8 @@ export function RankTable(p: Props) {
                           aria-controls={pid}
                           onClick={() => toggle(r.id)}
                         >
-                          <strong>{r.id}</strong>
-                          <span className={styles.sub}>{r.provider} · {r.engine}{r.effort ? ` · effort ${r.effort}` : ''}</span>
+                          <span className={styles.nameLine}><strong>{r.id}</strong><EffortBadge effort={r.effort} /></span>
+                          <span className={styles.sub}>{r.provider} · {r.engine}</span>
                         </button>
                         <button
                           type="button"
@@ -95,6 +98,11 @@ export function RankTable(p: Props) {
                           {k === 'score' && r.score != null && r.maxScore ? (
                             <span className={styles.bar} aria-hidden="true">
                               <span style={{ width: `${Math.max(0, Math.min(100, (r.score / r.maxScore) * 100))}%` }} />
+                            </span>
+                          ) : null}
+                          {k === 'score' && r.effortDelta && !p.rescored ? (
+                            <span className={styles.effortDelta}>
+                              {r.effortDelta.baseEffort ?? '기준'} 대비 {SCOPE_LABEL[r.effortDelta.scope]} <ScoreDelta value={r.effortDelta.delta} />
                             </span>
                           ) : null}
                         </td>
@@ -145,8 +153,8 @@ export function RankTable(p: Props) {
                 <div className={styles.cardHead}>
                   <span className={styles.cardRank}>{i + 1}</span>
                   <div className={styles.cardTitle}>
-                    <strong>{r.id}</strong>
-                    <span className={styles.sub}>{r.provider} · {r.engine}{r.effort ? ` · effort ${r.effort}` : ''}</span>
+                    <span className={styles.nameLine}><strong>{r.id}</strong><EffortBadge effort={r.effort} /></span>
+                    <span className={styles.sub}>{r.provider} · {r.engine}</span>
                   </div>
                   <button type="button" className={styles.pickBtn} aria-pressed={picked} onClick={() => p.onPick(r.id)}>
                     강조

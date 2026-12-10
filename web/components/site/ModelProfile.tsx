@@ -1,7 +1,7 @@
 import Link from 'next/link';
-import { OutcomeBar, SubjectBars, SUBJECT_LABEL } from './primitives';
+import { EffortBadge, OutcomeBar, ScoreDelta, SubjectBars, SUBJECT_LABEL } from './primitives';
 import { RecordList, type RecordItem } from './RecordList';
-import { comparePath, yearPath } from '@/lib/site-routes.mjs';
+import { comparePath, modelPath, yearPath } from '@/lib/site-routes.mjs';
 import { formatMetric, metricValue } from '@/lib/metrics.mjs';
 import { sectionTag, trackName } from '@/lib/section-labels.mjs';
 import type { MetricKey, ModelSummary, SubjectKey, Trait } from '@/lib/site-types.mjs';
@@ -14,6 +14,7 @@ interface Props {
   subjects: SubjectKey[];
   limitations: string[];
   records: RecordItem[];
+  effortPeers?: { id: string; effort: string | null; scope: string; delta: number | null }[];
 }
 
 const KIND_LABEL: Record<string, string> = { multiple_choice: '객관식', short_answer: '단답형' };
@@ -34,7 +35,7 @@ function tally(records: RecordItem[], keyOf: (r: RecordItem) => string) {
   return [...map.entries()];
 }
 
-export function ModelProfile({ year, model, traits, subjects, limitations, records }: Props) {
+export function ModelProfile({ year, model, traits, subjects, limitations, records, effortPeers = [] }: Props) {
   const figure = (key: MetricKey) => formatMetric(key, metricValue(model, key, null));
   const tracks = subjects.flatMap((s) => (model.subjects[s]?.tracks ?? []).map((t) => ({ ...t, subject: s })));
   const bySection = tally(records, (r) => [SUBJECT_LABEL[r.subject as SubjectKey] ?? r.subject, sectionTag(r.section)].filter(Boolean).join(' · '));
@@ -44,8 +45,20 @@ export function ModelProfile({ year, model, traits, subjects, limitations, recor
     <article className={styles.root}>
       <nav><Link className={styles.back} href={yearPath(year)}>← {year}학년도</Link></nav>
       <header>
-        <h1 className={styles.title}>{model.id}</h1>
+        <h1 className={styles.title}>{model.id} <EffortBadge effort={model.effort} /></h1>
         <p className={styles.sub}>{model.provider} · {model.engine}</p>
+        {effortPeers.length > 0 && (
+          <p className={styles.sub}>
+            같은 모델의 다른 추론 강도:{' '}
+            {effortPeers.map((p, i) => (
+              <span key={p.id}>
+                {i > 0 && ' · '}
+                <Link href={modelPath(year, p.id)}>{p.id}</Link> <EffortBadge effort={p.effort} />
+                {p.delta !== null && <> (이 실행이 {p.scope} <ScoreDelta value={p.delta} />)</>}
+              </span>
+            ))}
+          </p>
+        )}
       </header>
 
       {model.main && <h2>전체 (1-4교시)</h2>}

@@ -113,3 +113,21 @@ export function StatusMark({ status }: { status: QuestionStatus }) {
     </span>
   );
 }
+
+// 추론 강도(effort) 배지. 모델 이름 옆에 붙여 같은 모델의 다른 설정을 구분한다.
+export function EffortBadge({ effort }: { effort: string | null }) {
+  if (!effort) return null;
+  const raised = effort === 'xhigh' || effort === 'max';
+  return (
+    <span className={`${styles.effort} ${raised ? styles.effortRaised : ''}`} title={`추론 강도(effort) 설정: ${effort}`}>
+      <span className={styles.srOnly}>추론 강도 </span>{effort}
+    </span>
+  );
+}
+
+// 기준 실행 대비 점수 변화. 오르면 +, 내리면 -, 같으면 0으로 표시한다.
+export function ScoreDelta({ value }: { value: number | null }) {
+  if (value === null) return <span className={styles.deltaNone}>–</span>;
+  const cls = value > 0 ? styles.deltaUp : value < 0 ? styles.deltaDown : styles.deltaSame;
+  return <span className={cls}>{value > 0 ? '+' : value < 0 ? '−' : '±'}{Math.abs(value)}</span>;
+}
