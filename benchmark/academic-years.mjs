@@ -4,7 +4,11 @@ import {routeAgent} from './profiles.mjs';
 export const MODELS_2026=['gpt-6.1-sol','gpt-6-astra','gpt-6-luna','claude-sonnet-5-5','claude-opus-5-5','claude-haiku-5-5','claude-fable-5-1','deepseek-v4.1-flash','glm-5.3-flash','qwen3.8-27b','kimi-k3','gemini-4-argon','solar-pro-4'];
 // 2027: newest model of each provider as of the exam day (2026-11-19); K-EXAONE was first excluded by user decision and added on 2026-11-24 at the user's request.
 // Mi:dm K 3.0 Pro and Motif 3 were added on 2026-11-23 through OpenRouter (text transcript track).
-export const MODELS_2027=['gpt-6.2-sol','gpt-6.2-astra','gpt-6-luna','gpt-6.1-terra','claude-fable-5-2','claude-opus-5-5','claude-sonnet-5-5','claude-haiku-5-5','gemini-4-neon','gemini-4-carbon','deepseek-v4.1-flash','glm-5.3-flash','qwen4-max','kimi-k3.1-pro','solar-pro-4','solar-mini-4-5-preview','solar-mini-4-5','solar-mini-4-5-max','gemini-4-hydrogen','midm-k-3.0-pro','motif-3','muse-ember','k-exaone-2.5'];
+export const MODELS_2027=['gpt-6.2-sol','gpt-6.2-astra','gpt-6-luna','gpt-6.1-terra','claude-fable-5-2','claude-opus-5-5','claude-sonnet-5-5','claude-haiku-5-5','gemini-4-neon','gemini-4-carbon','deepseek-v4.1-flash','glm-5.3-flash','qwen4-max','kimi-k3.1-pro','solar-pro-4','solar-mini-4-5-preview','solar-mini-4-5','solar-mini-4-5-max','gemini-4-hydrogen','midm-k-3.0-pro','motif-3','muse-ember','k-exaone-2.5',
+ // Effort variants of subscription models (user request 2026-12-05): GPT and Claude at max, Gemini at xhigh (agy offers no max).
+ 'gpt-6.1-terra-max','gpt-6.2-sol-max','gpt-6.2-astra-max','gpt-6-luna-max','claude-haiku-5-5-max','claude-sonnet-5-5-max','claude-opus-5-5-max','claude-fable-5-2-max','gemini-4-hydrogen-xhigh','gemini-4-neon-xhigh',
+ // Korean models at max for parity (user request 2026-12-05). solar-mini-4-5-max is listed above.
+ 'solar-pro-4-max','midm-k-3.0-pro-max','motif-3-max','k-exaone-2.5-max'];
 // Period 4: Gemini 4 Carbon runs on the agy subscription route instead of the Pi API route (user decision 2026-11-21).
 export const MODELS_2027_PERIOD4=MODELS_2027.map(id=>id==='gemini-4-carbon'?'gemini-4-carbon-agy':id);
 export const MODELS_2025=['gpt-6-luna','gpt-6.1-sol','gpt-6-astra','claude-haiku-5-5','claude-sonnet-5-5','claude-opus-5-5','claude-fable-5-1','gemini-4-argon','kimi-k3'];

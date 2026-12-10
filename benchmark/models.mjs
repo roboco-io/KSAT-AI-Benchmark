@@ -19,6 +19,13 @@ export const MODELS=[
  {id:'kimi-k3',label:'Kimi K3',provider:'moonshot',directory:'results/pi-2026-kimi-k3',pricing:{...pricing(3,0.3,15),cache_write_per_million:3,basis:'Global API reference rates; automatic 5m cache write $3/M; not an invoice',source:'https://platform.kimi.ai/docs/guide/context-caching'},pi:{provider:'ksat-pi',model_id:'kimi-k3',base_url:'https://api.moonshot.ai/v1',secret_name:'KIMI_API_KEY',context_window:1048576,max_tokens:65536,compat:{thinkingFormat:'openai',supportsReasoningEffort:true,supportsDeveloperRole:false,supportsStore:false,maxTokensField:'max_tokens'}}},
 ];
 for(const model of MODELS.filter(m=>m.provider==='anthropic'))model.pricing.basis+='; cache write is 5m base; SDK estimate takes precedence for tier/TTL';
+// Effort variants: the same API model run at another reasoning effort. Results are stored under the variant ID;
+// base_model is the ID sent to the provider and the model the variant is compared with.
+export const EFFORT_VARIANTS=[['gpt-6.1-terra','max'],['gpt-6.2-sol','max'],['gpt-6.2-astra','max'],['gpt-6-luna','max'],['claude-haiku-5-5','max'],['claude-sonnet-5-5','max'],['claude-opus-5-5','max'],['claude-fable-5-2','max']];
+for(const [base,effort] of EFFORT_VARIANTS) {
+ const model=MODELS.find(m=>m.id===base);
+ MODELS.push({...model,id:base+'-'+effort,label:model.label+' ('+effort+')',directory:model.directory+'-'+effort+'-effort',base_model:base,effort});
+}
 for(const model of loadProfiles(join(import.meta.dirname,'profiles'))) {
  if(MODELS.some(existing=>existing.id===model.id||existing.directory===model.directory))throw new Error('MODEL_PROFILE_INVALID: existing model or result directory cannot be replaced');
  MODELS.push(model);

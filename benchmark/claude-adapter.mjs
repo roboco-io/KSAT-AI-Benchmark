@@ -95,10 +95,11 @@ async function findClaudeExecutable(explicit) {
 
 // The parent must verify the web extra-usage switch is OFF before calling this.
 // Runtime events are a second guard; they cannot undo a charge already incurred.
-export async function* claudeEvents({model,prompt,images=[],schema,signal,pathToClaudeCodeExecutable,timeoutMs=600000}) {
+export async function* claudeEvents({model,effort='high',prompt,images=[],schema,signal,pathToClaudeCodeExecutable,timeoutMs=600000}) {
+ if (!['low','medium','high','xhigh','max'].includes(effort)) throw new Error('CLAUDE_INPUT_INVALID: effort must be a named reasoning level');
  if (!claudeModelMatches(model,model)) throw new Error('CLAUDE_MODEL_INVALID: use an exact versioned Claude model ID');
  if (!schema || typeof schema !== 'object' || !prompt || !Array.isArray(images) || images.length > 100) throw new Error('CLAUDE_INPUT_INVALID: prompt, JSON schema, and at most 100 images are required');
- if (!Number.isFinite(timeoutMs) || timeoutMs<=0 || timeoutMs>600000) throw new Error('CLAUDE_INPUT_INVALID: timeout must be within ten minutes');
+ if (!Number.isFinite(timeoutMs) || timeoutMs<=0 || timeoutMs>3600000) throw new Error('CLAUDE_INPUT_INVALID: timeout must be within one hour');
  signal?.throwIfAborted();
  const executable=await findClaudeExecutable(pathToClaudeCodeExecutable);
  const content=[{type:'text',text:prompt}];
@@ -125,7 +126,7 @@ export async function* claudeEvents({model,prompt,images=[],schema,signal,pathTo
  try {
   signal?.throwIfAborted();
   const proof=await readClaudeAuthProof(executable,cwd,controller.signal);
-  session=query({prompt:input,options:{model,effort:'high',cwd,env:subscriptionEnvironment(),tools:[],settingSources:[],mcpServers:{},strictMcpConfig:true,permissionMode:'dontAsk',pathToClaudeCodeExecutable:executable,outputFormat:{type:'json_schema',schema},abortController:controller,persistSession:false,includePartialMessages:false,plugins:[]}});
+  session=query({prompt:input,options:{model,effort,cwd,env:subscriptionEnvironment(),tools:[],settingSources:[],mcpServers:{},strictMcpConfig:true,permissionMode:'dontAsk',pathToClaudeCodeExecutable:executable,outputFormat:{type:'json_schema',schema},abortController:controller,persistSession:false,includePartialMessages:false,plugins:[]}});
   // Hold stdin until the initialization control response verifies OAuth.
   assertClaudeSubscription(await session.accountInfo(),proof);
   if (controller.signal.aborted) throw new Error('CLAUDE_ABORTED: request cancelled or timed out');

@@ -1,0 +1,23 @@
+{
+  "id": "gemini-4-neon-xhigh",
+  "label": "Gemini 4 Neon (xhigh, agy)",
+  "provider": "google",
+  "agent": "antigravity",
+  "directory": "results/antigravity-2026-gemini-4-neon-xhigh",
+  "pricing": {
+    "input_per_million": 3,
+    "cached_input_per_million": 0.15,
+    "cache_write_per_million": 0,
+    "output_per_million": 15,
+    "currency": "USD",
+    "as_of": "2026-11-19",
+    "basis": "API-equivalent reference only; run is billed to the Google AI Ultra subscription via agy. Google standard API reference rates through 2026-11-30; implicit caching only; not an invoice",
+    "source": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "google": {
+    "model_id": "gemini-4-neon-xhigh",
+    "group_timeout_seconds": 3600
+  },
+  "effort": "xhigh",
+  "base_model": "gemini-4-neon"
+}

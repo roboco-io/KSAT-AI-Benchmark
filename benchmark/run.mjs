@@ -1,3 +1,4 @@
+import {sameExceptLimits} from './limits.mjs';
 import {Codex} from '@openai/codex-sdk';
 import {buildSolverPrompt} from './solver-prompt.mjs';
 import {readFileSync,writeFileSync,mkdirSync,existsSync,mkdtempSync,appendFileSync} from 'node:fs';
@@ -52,7 +53,8 @@ const statePath=join(runDir,'run.json');
 if(existsSync(statePath)&&JSON.parse(readFileSync(statePath,'utf8')).completed){console.log(`ALREADY COMPLETE: ${selected.id}; preserving locked answers`);process.exit(0);}
 const releaseLock=acquireRunLock(join(root,'.runtime/locks',(year===2026&&session==='main'?selected.id:`${runTag}-${selected.id}`)+'.json'),existsSync(statePath)?JSON.parse(readFileSync(statePath,'utf8')):{});
 process.once('exit',releaseLock);
-const protocol={model:selected.id,provider:selected.provider,effort:'high',sdk_version:selected.pi?'Pi CLI 0.87.1':agy?`agy ${AGY_MIN_VERSION}+ (ACP)`:selected.provider==='openai'?'0.162.1':'0.3.296',tools:agy?'agy built-in tools present and cannot be disabled; any tool call invalidates the attempt':'disabled',input:textInput?`frozen text transcription of the original PDF, format version ${TRANSCRIPT_FORMAT_VERSION}`:'original PDF rendered at 200 DPI',english_listening:textInput?'official transcript transcribed as text':'official transcript rendered as images',max_iterations:3,group_timeout_seconds:selected.pi?.group_timeout_seconds??(agy?selected.google?.group_timeout_seconds:undefined)??(selected.pi||agy||selected.provider==='openai'?900:600),concurrency:2,cost_limit_usd:25,subscription_only:!selected.pi,api_key_fallback:false,...(agy?{agent:'Antigravity CLI',api_model:selected.google.model_id,image_max_side_px:AGY_IMAGE_MAX_SIDE_PX}:{})};
+const apiModel=selected.base_model&&!selected.pi&&!agy?selected.base_model:selected.id; // effort variants call their base model
+const protocol={model:selected.id,provider:selected.provider,effort:selected.effort??'high',...(apiModel!==selected.id?{api_model:apiModel}:{}),sdk_version:selected.pi?'Pi CLI 0.87.1':agy?`agy ${AGY_MIN_VERSION}+ (ACP)`:selected.provider==='openai'?'0.162.1':'0.3.296',tools:agy?'agy built-in tools present and cannot be disabled; any tool call invalidates the attempt':'disabled',input:textInput?`frozen text transcription of the original PDF, format version ${TRANSCRIPT_FORMAT_VERSION}`:'original PDF rendered at 200 DPI',english_listening:textInput?'official transcript transcribed as text':'official transcript rendered as images',max_iterations:3,group_timeout_seconds:selected.pi?.group_timeout_seconds??(agy?selected.google?.group_timeout_seconds:undefined)??(selected.pi||agy||selected.provider==='openai'?900:600),concurrency:2,cost_limit_usd:25,subscription_only:!selected.pi,api_key_fallback:false,...(agy?{agent:'Antigravity CLI',api_model:selected.google.model_id,image_max_side_px:AGY_IMAGE_MAX_SIDE_PX}:{})};
 if(selected.pi) {
  const authorization=join(root,'.runtime/pi-api-authorization.json');
  if(!existsSync(authorization)||!JSON.parse(readFileSync(authorization,'utf8')).allowed_models?.includes(selected.id))throw new Error('PI_BLOCKED: this model has not been authorized for API billing');
@@ -73,6 +75,28 @@ const transcript=textInput?loadTranscriptManifest(root,year,session):null;
 if(transcript){verifyTranscripts(root,transcript.manifest,dataset.solver_groups,sourceHashes);protocol.transcript_manifest_hash=transcript.hash;}
 let state=existsSync(statePath)?JSON.parse(readFileSync(statePath,'utf8')):{schema_version:2,prompt_version:textInput?3:2,run_id:`${runTag}-pre-exam-${selected.pi?'pi':agy?'antigravity':selected.provider==='openai'?'codex':'claude'}-${selected.id}`,academic_year:year,...(session==='main'?{}:{session}),phase:'pre_exam',started_at:new Date().toISOString(),protocol,dataset_hash:datasetHash,answers:{},errors:{},groups:{},iterations:[],usage:{},wall_time_seconds:0};
 if(state.dataset_hash!==datasetHash)throw new Error('Resume refused: input changed. Preserve existing run and start a new run directory.');
+// User-decided limit change for a subscription run (--user-limits <note> [--timeout-seconds N] [--cost-limit-usd N]).
+// The earlier protocol is archived in protocol_history; later invocations reuse the recorded limits.
+const flag=name=>{const i=process.argv.indexOf(name);return i>=0?process.argv[i+1]:null;};
+const limitNote=flag('--user-limits');
+if(limitNote!==null) {
+ if(selected.pi)throw new Error('LIMITS_BLOCKED: user limit changes apply only to subscription runs');
+ const next={group_timeout_seconds:Number(flag('--timeout-seconds')??state.user_limits?.group_timeout_seconds??protocol.group_timeout_seconds),cost_limit_usd:Number(flag('--cost-limit-usd')??state.user_limits?.cost_limit_usd??protocol.cost_limit_usd)};
+ if(!limitNote.trim()||!Number.isSafeInteger(next.group_timeout_seconds)||next.group_timeout_seconds<60||next.group_timeout_seconds>3600||!Number.isFinite(next.cost_limit_usd)||next.cost_limit_usd<=0||next.cost_limit_usd>100)throw new Error('LIMITS_BLOCKED: note, timeout 60-3600 seconds and reference cost cap up to 100 USD are required');
+ if(Object.values(state.groups).flatMap(g=>g.attempts||[]).some(a=>a.status==='running'))throw new Error('LIMITS_BLOCKED: finish the running attempts first');
+ if(state.user_limits?.group_timeout_seconds!==next.group_timeout_seconds||state.user_limits?.cost_limit_usd!==next.cost_limit_usd) {
+  const changedAt=new Date().toISOString();
+  // Archive the limits that applied before the change; for a new run that is the default protocol.
+  state.protocol_history=[...(state.protocol_history??[]),{cause:'user_limit_change',changed_at:changedAt,note:limitNote,protocol:{...state.protocol}}];
+  state.user_limits={...next,note:limitNote,changed_at:changedAt};
+ }
+}
+if(state.user_limits) {
+ protocol.group_timeout_seconds=state.user_limits.group_timeout_seconds;protocol.cost_limit_usd=state.user_limits.cost_limit_usd;
+ // Only the two limits may differ from the stored protocol; any other difference is still refused.
+ if(!sameExceptLimits(state.protocol,protocol))throw new Error('Resume refused: protocol changed. Preserve existing run and start a new run directory.');
+ if(limitNote!==null)state.protocol=protocol;
+}
 const batchSize=requestedBatchSize??state.protocol.batch_max_questions;
 if(batchSize!==undefined&&batchSize!==null) {
  if(!selected.pi)throw new Error('RECOVERY_BLOCKED: split recovery requires an authorized Pi API run');
@@ -125,7 +149,7 @@ async function solveGroup(group,iteration) {
  if(!textInput&&group.transcript_path){const info=execFileSync('pdfinfo',[sourcePath(root,group.transcript_path)],{encoding:'utf8'});const n=Number(info.match(/^Pages:\s+(\d+)/m)[1]);images.push(...render(group.transcript_path,Array.from({length:n},(_,i)=>i+1)));}
  const allowed=questions.map(({id,number,section,kind})=>({question_id:id,number,section,kind}));
  const input=[{type:'text',text:prompt+'\n요청 문항:\n'+JSON.stringify(allowed)+(text?'\n\n'+text.text:'')},...images.map(path=>({type:'local_image',path}))];
- const thread=sdk?.startThread({model:protocol.model,modelReasoningEffort:protocol.effort,workingDirectory:mkdtempSync(join(tmpdir(),'ksat-solver-')),skipGitRepoCheck:true,sandboxMode:'read-only',approvalPolicy:'never',networkAccessEnabled:false,webSearchMode:'disabled'});
+ const thread=sdk?.startThread({model:apiModel,modelReasoningEffort:protocol.effort,workingDirectory:mkdtempSync(join(tmpdir(),'ksat-solver-')),skipGitRepoCheck:true,sandboxMode:'read-only',approvalPolicy:'never',networkAccessEnabled:false,webSearchMode:'disabled'});
  const started=Date.now();const attempt={iteration,started_at:new Date().toISOString(),question_ids:questions.map(q=>q.id),...(selected.pi?{http_idle_timeout_ms:PI_HTTP_IDLE_TIMEOUT_MS}:{}),...(userRetry!==null?{user_retry:userRetry}:{}),...(text?{input_encoding:`UTF-8 Markdown transcript, format version ${TRANSCRIPT_FORMAT_VERSION}`,transcript_hashes:text.hashes}:{image_encoding:'lossless WebP, original 200 DPI pixels',image_hashes:images.map(p=>hash(readFileSync(p)))}),usage:{},time_seconds:0,thread_id:null,status:'running'};
  const logPath=join(eventsDir,`${selected.id}-${group.id}-${iteration}-${Date.now()}.jsonl`);
  state.groups[group.id]??={attempts:[]};
@@ -135,7 +159,7 @@ async function solveGroup(group,iteration) {
  try {
   await pace(); // provider per-second request limit; waiting is not counted against the group timeout
   const signal=AbortSignal.any([AbortSignal.timeout(protocol.group_timeout_seconds*1000),invocationController.signal]);
-  const events=thread?(await thread.runStreamed(input,{outputSchema:schema,signal})).events:agy?agyEvents({model:selected,prompt:input[0].text,images,schema,signal,timeoutMs:protocol.group_timeout_seconds*1000}):selected.pi?piEvents({model:selected,prompt:input[0].text,images,schema,signal,timeoutMs:protocol.group_timeout_seconds*1000,apiKey:readPiSecret(selected.pi.secret_name)}):claudeEvents({model:selected.id,prompt:input[0].text,images,schema,signal});
+  const events=thread?(await thread.runStreamed(input,{outputSchema:schema,signal})).events:agy?agyEvents({model:selected,prompt:input[0].text,images,schema,signal,timeoutMs:protocol.group_timeout_seconds*1000}):selected.pi?piEvents({model:selected,prompt:input[0].text,images,schema,signal,timeoutMs:protocol.group_timeout_seconds*1000,apiKey:readPiSecret(selected.pi.secret_name)}):claudeEvents({model:apiModel,effort:protocol.effort,prompt:input[0].text,images,schema,signal,timeoutMs:protocol.group_timeout_seconds*1000});
   for await(const event of events) {
    appendFileSync(logPath,JSON.stringify(event)+'\n');
    modelStart??=Date.now();if(event.type==='turn.completed'||(event.type==='item.completed'&&event.item?.type==='agent_message'))modelEnd=Date.now();

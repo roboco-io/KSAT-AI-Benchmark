@@ -15,7 +15,9 @@ export function validateProfile(model) {
  const fields=(value,allowed)=>{
   if(Object.keys(value).some(key=>!allowed.includes(key)))throw new Error('MODEL_PROFILE_INVALID: only approved metadata fields may be registered');
  };
- fields(model,['id','label','provider','agent','directory','pricing','pi','google','input','publish']);
+ fields(model,['id','label','provider','agent','directory','pricing','pi','google','input','publish','effort','base_model']);
+ if(model.effort!==undefined&&!['low','medium','high','xhigh','max'].includes(model.effort))throw new Error('MODEL_PROFILE_INVALID: effort must be a named reasoning level');
+ if(model.base_model!==undefined&&!/^[a-z0-9][a-z0-9._-]*$/.test(model.base_model))throw new Error('MODEL_PROFILE_INVALID: base model must be an exact model ID');
  if(model.publish!==undefined&&model.publish!==false)throw new Error('MODEL_PROFILE_INVALID: publish may only be set to false to keep a model out of public data');
  if(model.input!==undefined&&(model.input!=='text'||agent!=='pi'))throw new Error('MODEL_PROFILE_INVALID: input may only declare text for a Pi route that cannot take images');
  fields(price,['input_per_million','cached_input_per_million','cache_write_per_million','output_per_million','currency','as_of','basis','source']);

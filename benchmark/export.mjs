@@ -29,6 +29,10 @@ for(const [year,session] of [[2027,'period4'],[2027,'main'],[2026,'main'],[2025,
   const report=buildReport(dataset,run,sources,model.pricing,model.pi?'Pi CLI 0.87.1 / Ralph loop':model.agent==='antigravity'?'Antigravity CLI (agy ACP) / Ralph loop':model.provider==='openai'?'Codex SDK / Ralph loop':'Claude Agent SDK / Ralph loop',figureDependent);
   const auditPath=join(root,model.directory,'provider-usage.json'); // provider-side usage audit (benchmark/audit-google-usage.mjs)
   applyProviderUsage(report,existsSync(auditPath)?JSON.parse(readFileSync(auditPath,'utf8')):null,model.pricing);
+  if(model.base_model)report.base_model=model.base_model;
+  // User-decided limit change (run.mjs --user-limits): publish the limits before and after.
+  const firstLimits=(run.protocol_history??[]).find(h=>h.cause==='user_limit_change')?.protocol;
+  if(run.user_limits&&firstLimits)report.limit_change={from:{group_timeout_seconds:firstLimits.group_timeout_seconds,cost_limit_usd:firstLimits.cost_limit_usd},to:{group_timeout_seconds:run.user_limits.group_timeout_seconds,cost_limit_usd:run.user_limits.cost_limit_usd},changed_at:run.user_limits.changed_at};
   reports.push(report);requested.push({id:model.id,label:model.label,provider:model.provider,...inputMode(model),state:run.completed?'complete':run.blocked_reason?'blocked':'partial',reason:run.blocked_reason||run.finalization?.reason||(!run.completed?'아직 모든 문항이 제출되지 않았습니다.':null)});
  }
  const comparison={schema_version:3,generated_at:new Date().toISOString(),academic_year:year,...(session==='main'?{}:{session,knowledge_policy:'closed_book'}),repository_url:'https://github.com/roboco-io/KSAT-AI-Benchmark',models:reports,requested_models:requested,billing_policy:{subscription_only:!models.some(m=>m.pi),api_key_fallback:false,pi_api_models:models.filter(m=>m.pi).map(m=>m.id)}};
