@@ -1,0 +1,4348 @@
+{
+  "schema_version": 2,
+  "prompt_version": 2,
+  "run_id": "2027-period4-pre-exam-claude-claude-haiku-5-5-max",
+  "academic_year": 2027,
+  "session": "period4",
+  "phase": "pre_exam",
+  "started_at": "2026-12-05T02:46:43.898Z",
+  "protocol": {
+    "model": "claude-haiku-5-5-max",
+    "provider": "anthropic",
+    "effort": "max",
+    "api_model": "claude-haiku-5-5",
+    "sdk_version": "0.3.296",
+    "tools": "disabled",
+    "input": "original PDF rendered at 200 DPI",
+    "english_listening": "official transcript rendered as images",
+    "max_iterations": 3,
+    "group_timeout_seconds": 1800,
+    "concurrency": 2,
+    "cost_limit_usd": 25,
+    "subscription_only": true,
+    "api_key_fallback": false
+  },
+  "dataset_hash": "ada9fa7a68d54389ea00bda30ada34c86c3ceaf6486c5053ec7fea102330973e",
+  "answers": {
+    "2027-p4-economics-q01": {
+      "question_id": "2027-p4-economics-q01",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "A는 생산 요소를 공급하는 가계, B는 생산물을 생산하는 기업이다. 기업 B는 생산 요소 시장의 수요자이므로 ②가 옳다.",
+      "abstain_reason": null
+    },
+    "2027-p4-economics-q02": {
+      "question_id": "2027-p4-economics-q02",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "A는 계획 경제, B는 시장 경제 체제이다. 시장 경제에서는 경제 주체의 사적 이익 추구를 중시하므로 ②가 옳다.",
+      "abstain_reason": null
+    },
+    "2027-p4-economics-q03": {
+      "question_id": "2027-p4-economics-q03",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "사회적 최적 거래량은 60개, 정책 전 시장 균형 거래량은 70개이므로 10개 차이가 나 ㄹ이 옳다. 세금은 1개당 10달러이므로 ㄴ도 옳고, 외부 효과는 부정적이며 정책 후 시장 가격은 50달러이므로 ㄱ과 ㄷ은 틀리다.",
+      "abstain_reason": null
+    },
+    "2027-p4-economics-q04": {
+      "question_id": "2027-p4-economics-q04",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "E에서 A로의 이동은 거래량이 같고 가격이 오르므로 수요 증가와 공급 감소가 결합된 것이어서 (가)에 '증가'가 들어갈 수 있다. B는 생산자의 미래 가격 하락 예상과 Y재 가격 상승에 따른 X재 수요 감소로 나타나므로 Y재는 보완재이고, C는 Z재 가격 하락에 따른 수요 감소이므로 Z재는 대체재이다.",
+      "abstain_reason": null
+    },
+    "2027-p4-economics-q05": {
+      "question_id": "2027-p4-economics-q05",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "갑의 순편익은 B 유지 시 18, A 선택 시 12+(나), C 선택 시 11+0.35×(가)이다. (가)<10이고 (나)>6이면 A가 최선이고, (가)>20이면 C가 B보다 커서 B를 취소하며, (나)=9이고 (가)=30이면 C(21.5)가 A(21)보다 커서 세 보기 모두 옳다.",
+      "abstain_reason": null
+    },
+    "2027-p4-economics-q06": {
+      "question_id": "2027-p4-economics-q06",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "창고 1~5개일 때 이윤은 각각 120, 180, 250, 200, 90이므로 창고 3개에서 이윤이 최대이다. 이때 배송 기사는 900÷90=10명으로 ④가 옳고, 나머지는 기사 수 변화, 총비용 증가분, 3→4개 이윤 변화, 총수입 최대와 이윤 최대의 불일치 때문에 틀리다.",
+      "abstain_reason": null
+    },
+    "2027-p4-economics-q07": {
+      "question_id": "2027-p4-economics-q07",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "t기에 정부는 감세로 총수요를 늘려 고용 증가를 우선했고, 중앙은행은 국채 매각으로 통화량을 줄였다. t+1기 중앙은행의 국채 매입은 통화량을 늘리므로 ⑤가 옳다.",
+      "abstain_reason": null
+    },
+    "2027-p4-economics-q08": {
+      "question_id": "2027-p4-economics-q08",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "처분 가능 소득은 소득에서 비소비 지출(사회 보험료, 대출 이자)을 뺀 것이므로, 10월 변화는 소득 +20에서 비소비 지출 −5를 뺀 +25이다. 재산 소득은 +10이며, ㉠과 ㉡ 실행 시 소비 지출과 처분 가능 소득이 변하므로 ③, ④, ⑤는 틀리다.",
+      "abstain_reason": null
+    },
+    "2027-p4-economics-q09": {
+      "question_id": "2027-p4-economics-q09",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "(가)에서는 거래량 40, 생산자 가격 40이므로 생산자 잉여가 800으로 350 증가해 ①은 틀리다. (나)는 세수 400, 소비 지출 800이고 (다)는 거래량 20, 가격 20이므로 소비 지출 400이어서 소비 지출은 2배가 되어 ⑤가 옳다.",
+      "abstain_reason": null
+    },
+    "2027-p4-economics-q10": {
+      "question_id": "2027-p4-economics-q10",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "지불 용의 금액 이상인 소비자 수와 최소 요구 금액 이하인 생산자 수를 기준으로 하면 t기 균형 가격은 300 초과 500 미만, 거래량은 2개이므로 ①, ②, ⑤는 틀리다. t+1기에 가격 500, 거래량 3이 되려면 무의 지불 용의 금액은 500 이상, E의 최소 요구 금액은 500 초과여야 하며, 이때 소비자 잉여는 200 이상이므로 ③이 옳다.",
+      "abstain_reason": null
+    },
+    "2027-p4-economics-q11": {
+      "question_id": "2027-p4-economics-q11",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "올해 참가율 70%, 실업률 10%이므로 실업자는 90만에서 70만으로 20만 줄고, 취업자는 660만에서 630만으로 30만 줄며, 비경제 활동 인구는 50만 늘어난다. 실업률이 하락하고 참가율이 같으면 고용률이 상승하므로 (가)에 '고용률은 상승'이 들어갈 수 있고, ㉠의 구직 단념자는 실업자가 아니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-economics-q12": {
+      "question_id": "2027-p4-economics-q12",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "A는 예금자 보호를 받는 정기 예금, B는 이자와 시세 차익을 기대하는 채권, C는 배당을 기대하는 주식이다. 을은 주식(C)에 60%로 가장 많이 투자했으므로 ⑤가 옳다.",
+      "abstain_reason": null
+    },
+    "2027-p4-economics-q13": {
+      "question_id": "2027-p4-economics-q13",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "2022년 실질 GDP가 기준 연도와 같다는 조건과 명목 성장률이 물가 상승률과 경제 성장률의 결합이라는 관계를 맞추면 A는 경제 성장률(㉠=−20), B는 물가 상승률, C는 명목 GDP 변화율이다. 따라서 2023년 물가 상승률은 −25%로 음수이므로 ③이 옳다.",
+      "abstain_reason": null
+    },
+    "2027-p4-economics-q14": {
+      "question_id": "2027-p4-economics-q14",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "자료 2를 반영하면 상품 수지 −5, 서비스 수지 +5, 본원 소득 수지 −5, 이전 소득 수지 −10이므로 경상 수지는 −15억 달러(적자)이다. 경상 수지 적자는 외화 순유출을 뜻하여 통화량 감소 요인이므로 ③이 옳고, 나머지는 모두 틀리다.",
+      "abstain_reason": null
+    },
+    "2027-p4-economics-q15": {
+      "question_id": "2027-p4-economics-q15",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "B 기업 판매 수입 800이 가계 소비와 정부 지출로 쓰이므로 정부 지출 200, 소비 600이다. 투자는 ㉠=400, 순수출은 1,400−1,200=200이므로 수입 ㉡은 200이다. 따라서 투자가 순수출보다 200 크고(ㄴ), 소비 비중은 약 42.9%로 40% 이상이므로(ㄹ) 옳고, ㉠은 ㉡의 2배이며(ㄱ), A·C 부가가치 합 800은 GDP의 약 57%이므로(ㄷ) 틀리다.",
+      "abstain_reason": null
+    },
+    "2027-p4-economics-q16": {
+      "question_id": "2027-p4-economics-q16",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "㉠은 미국 달러화 대비 갑국 통화의 가치 하락, 즉 환율 상승을 뜻하므로 ①이 옳다. ②는 을국 통화 수요 증가, ③은 을국 통화 가치 하락으로 학부모 부담 감소, ⑤는 ㉠이 수출 가격 경쟁력을 높이는 요인이므로 틀리고, ④는 달러 선호 강화에 따른 가치 하락과 맞지 않아 틀리다.",
+      "abstain_reason": null
+    },
+    "2027-p4-economics-q17": {
+      "question_id": "2027-p4-economics-q17",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "(가)는 물가 상승과 성장 하락의 조합으로 갑국의 총공급 감소에 해당하고, (나)는 물가와 성장이 함께 오르는 을국의 총수요 증가에 해당하므로 ㄱ과 ㄴ이 옳다. 갑국은 비용 인상 인플레이션이므로 수요 견인 인플레이션이 아니고, 을국은 스태그플레이션이 아니므로 ㄷ과 ㄹ은 틀리다.",
+      "abstain_reason": null
+    },
+    "2027-p4-economics-q18": {
+      "question_id": "2027-p4-economics-q18",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "상황 1에서 갑의 수익은 180, 을의 수익은 30으로 6배이고, 상황 2에서 갑은 20%, 을은 30%이다. t+1년 자산 최솟값은 갑이 상황 3의 150, 을이 상황 3의 270이어서 차이가 120만 원이므로 ④가 옳다. 상황 1의 자산 차이는 150만 원이어서 ⑤는 틀리다.",
+      "abstain_reason": null
+    },
+    "2027-p4-economics-q19": {
+      "question_id": "2027-p4-economics-q19",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "무역 전 균형 거래량 30만 개와 자료의 수입량을 이용해 국내 수요와 공급을 구하면, t+1기 보조금 지급 후 국내 생산은 30만 개, 수입은 20만 개가 된다. t+2기 관세 부과로 수입이 32만 개가 되려면 관세는 1개당 2달러이므로 관세 수입은 64만 달러로 ③이 옳다.",
+      "abstain_reason": null
+    },
+    "2027-p4-economics-q20": {
+      "question_id": "2027-p4-economics-q20",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "교역 전후 기회비용 변화를 이용하면 갑의 교환 전 X재 기회비용은 Y재 1.5개, 을은 0.5개, 교역 조건은 1.2이다. 을이 X재에, 갑이 Y재에 완전 특화하면 ㉠=30, ㉡=50이고, X재 1개 생산에 필요한 노동은 갑이 을의 2배이므로 ②가 옳다.",
+      "abstain_reason": null
+    },
+    "2027-p4-world_history-q01": {
+      "question_id": "2027-p4-world_history-q01",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "쐐기 문자와 티그리스·유프라테스 유역 유물로 보아 (가)는 메소포타미아 문명이다. 이 문명에서는 지구라트를 축조하였다.",
+      "abstain_reason": null
+    },
+    "2027-p4-world_history-q02": {
+      "question_id": "2027-p4-world_history-q02",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "도량형과 화폐를 통일하고 장성 너머 북방 민족 정벌을 언급한 '짐'은 진시황이다. 진시황은 분서갱유를 단행하였다.",
+      "abstain_reason": null
+    },
+    "2027-p4-world_history-q03": {
+      "question_id": "2027-p4-world_history-q03",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "고다이고 천황과 대립하며 교토에 막부를 연 (가)는 무로마치 막부이다. 전국(센고쿠) 시대는 무로마치 막부 시기인 15세기 후반에 전개되었다.",
+      "abstain_reason": null
+    },
+    "2027-p4-world_history-q04": {
+      "question_id": "2027-p4-world_history-q04",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "아르타바누스를 무너뜨리고 세운 '우리 왕조'는 사산 왕조이다. 사산 왕조는 조로아스터교를 국교로 삼았다.",
+      "abstain_reason": null
+    },
+    "2027-p4-world_history-q05": {
+      "question_id": "2027-p4-world_history-q05",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "카니슈카·후비슈카왕 재위 시기의 불상 기록으로 보아 (가)는 쿠샨 왕조이다. 쿠샨 왕조 때 간다라 미술 양식이 발달하였다.",
+      "abstain_reason": null
+    },
+    "2027-p4-world_history-q06": {
+      "question_id": "2027-p4-world_history-q06",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "파르사(페르세폴리스)를 함락시키고 그 왕의 석관을 남긴 (가)는 마케도니아이다. 마케도니아의 알렉산드로스는 이소스 전투에서 페르시아군을 격파하였다.",
+      "abstain_reason": null
+    },
+    "2027-p4-world_history-q07": {
+      "question_id": "2027-p4-world_history-q07",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "니코폴리스 전투와 앙카라에서 티무르군에 패배한 사건으로 보아 (가)는 오스만 제국이다. 오스만 제국은 예니체리를 창설하여 운영하였다.",
+      "abstain_reason": null
+    },
+    "2027-p4-world_history-q08": {
+      "question_id": "2027-p4-world_history-q08",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "알바 공작, 종교 재판소, 네덜란드 독립운동으로 보아 (가)는 에스파냐이다. 에스파냐의 코르테스는 아즈텍의 테노치티틀란을 점령하였다.",
+      "abstain_reason": null
+    },
+    "2027-p4-world_history-q09": {
+      "question_id": "2027-p4-world_history-q09",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "베이징을 점령하고 육유를 활용한 세조(순치제)의 사례로 보아 (가)는 청이다. 청은 1689년 러시아와 네르친스크 조약을 체결하였다.",
+      "abstain_reason": null
+    },
+    "2027-p4-world_history-q10": {
+      "question_id": "2027-p4-world_history-q10",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "백합 문장을 취해 프랑스 왕이 되라는 제안과 아비뇽 교황청의 파문 언급으로 보아 (가)는 프랑스이다. 프랑스에서는 1358년 자크리의 난이 발생하였다.",
+      "abstain_reason": null
+    },
+    "2027-p4-world_history-q11": {
+      "question_id": "2027-p4-world_history-q11",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "건륭(建隆) 연간부터의 조공과 태종·진종의 재위로 보아 (가)는 송이다. 송에서는 왕안석의 신법이 추진되었다.",
+      "abstain_reason": null
+    },
+    "2027-p4-world_history-q12": {
+      "question_id": "2027-p4-world_history-q12",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "다히르 격파와 신드 장악, 사마르칸트 점령, 툴루즈 공격으로 보아 (가)는 우마이야 왕조이다. 우마이야 왕조는 아랍인을 우대하였고, 수도는 다마스쿠스였다.",
+      "abstain_reason": null
+    },
+    "2027-p4-world_history-q13": {
+      "question_id": "2027-p4-world_history-q13",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "의회 해산과 헌법 위반에 항의한 파리 봉기로 보아 이 봉기는 1830년 7월 혁명이다. 이 혁명의 결과 루이 필리프가 즉위하였다.",
+      "abstain_reason": null
+    },
+    "2027-p4-world_history-q14": {
+      "question_id": "2027-p4-world_history-q14",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "수도를 빼앗기고 해외 식민지 자원으로 전쟁을 이어간 자유 프랑스의 브라자빌 회의이므로 제2차 세계대전이다. 이 시기에 전후 처리 원칙을 담은 대서양 헌장이 발표되었다.",
+      "abstain_reason": null
+    },
+    "2027-p4-world_history-q15": {
+      "question_id": "2027-p4-world_history-q15",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "(가)는 영국, (나)는 프랑스, (다)는 에스파냐이다. 에스파냐는 1898년 미국과의 전쟁에서 필리핀 지배권을 두고 맞섰다.",
+      "abstain_reason": null
+    },
+    "2027-p4-world_history-q16": {
+      "question_id": "2027-p4-world_history-q16",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "동인도 회사 특혜에 대한 식민지의 저항 이후에도 탄압이 이어져 대륙 회의가 열렸다. 따라서 (가)에는 보스턴 차 사건이 들어간다.",
+      "abstain_reason": null
+    },
+    "2027-p4-world_history-q17": {
+      "question_id": "2027-p4-world_history-q17",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "영국의 협조 단체로 설립되었으나 뱅골 분할령 이후 반영 운동의 중심이 된 (가)는 인도 국민회의이다. 인도 국민회의는 스와라지와 스와데시를 강령으로 채택하였다.",
+      "abstain_reason": null
+    },
+    "2027-p4-world_history-q18": {
+      "question_id": "2027-p4-world_history-q18",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "(가)는 브레스트리톱스크 강화 후 서부 전선에 집중한 독일이고, (나)는 전후 알자스·로렌을 되찾은 프랑스이다. 프랑스는 영국·러시아와 3국 협상을 결성하였다.",
+      "abstain_reason": null
+    },
+    "2027-p4-world_history-q19": {
+      "question_id": "2027-p4-world_history-q19",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "바웬사가 이끈 자유 노조 '연대'의 총파업과 공산 체제의 균열로 보아 (가)는 폴란드이다. 폴란드는 1939년 독일의 침공을 받았다.",
+      "abstain_reason": null
+    },
+    "2027-p4-world_history-q20": {
+      "question_id": "2027-p4-world_history-q20",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "티토의 초청으로 열린 베오그라드 비동맹 회의이다. 아프리카·아시아 신생 독립국이 참여했으므로 제3 세계의 등장 배경을 탐구하는 것이 적절하다.",
+      "abstain_reason": null
+    },
+    "2027-p4-east_asian_history-q01": {
+      "question_id": "2027-p4-east_asian_history-q01",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "(가)는 일본 열도에서 출토된 불꽃형 입구와 소용돌이 문양, 새끼줄 무늬가 특징인 조몬 토기다. 따라서 ①이 적절하다.",
+      "abstain_reason": null
+    },
+    "2027-p4-east_asian_history-q02": {
+      "question_id": "2027-p4-east_asian_history-q02",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "(가)는 흉노(선우 두만·묵특), (나)는 진(육국 멸망), (다)는 한(백등산 포위)이다. 흉노가 좌현왕과 우현왕을 두었다는 ②만 옳다.",
+      "abstain_reason": null
+    },
+    "2027-p4-east_asian_history-q03": {
+      "question_id": "2027-p4-east_asian_history-q03",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "(가)는 압록강 중류에서 건국한 고구려, (나)는 고구려 멸망 후 귀순한 대상인 당이다. 당은 화번공주를 보내 화친 정책을 펼쳤으므로 ③이 옳다.",
+      "abstain_reason": null
+    },
+    "2027-p4-east_asian_history-q04": {
+      "question_id": "2027-p4-east_asian_history-q04",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "포로로 일본에 있던 강항이 후지와라 세이카를 도와 주자학을 전수했다는 내용이다. 두 사람의 협력으로 『사서오경왜훈』이 집필되었으므로 ④가 적절하다.",
+      "abstain_reason": null
+    },
+    "2027-p4-east_asian_history-q05": {
+      "question_id": "2027-p4-east_asian_history-q05",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "(가)는 태조 아골타의 금, (나)는 천조제가 사로잡힌 요이다. 금의 통치 제도인 맹안·모극제를 운영했다는 ①이 옳다.",
+      "abstain_reason": null
+    },
+    "2027-p4-east_asian_history-q06": {
+      "question_id": "2027-p4-east_asian_history-q06",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "평성에서 뤄양으로 천도한 황제는 북위 효문제이므로 '우리 나라'는 북위다. 효문제는 호족과 한족의 융합을 추진한 한화 정책을 펼쳤다.",
+      "abstain_reason": null
+    },
+    "2027-p4-east_asian_history-q07": {
+      "question_id": "2027-p4-east_asian_history-q07",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "적산 법화원, 우타이산 순례, 실담 학습 내용으로 보아 대사는 일본 승려 엔닌이다. 그는 귀국 후 『입당구법순례행기』를 저술했다.",
+      "abstain_reason": null
+    },
+    "2027-p4-east_asian_history-q08": {
+      "question_id": "2027-p4-east_asian_history-q08",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "80여 년은 1757~1842년이다. 덴메이 대기근(1782~88)과 백련교 반란(1796~1804)은 이 기간에 해당하고, 하멜의 제주도 표착(1653)은 해당하지 않는다.",
+      "abstain_reason": null
+    },
+    "2027-p4-east_asian_history-q09": {
+      "question_id": "2027-p4-east_asian_history-q09",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "료안 게이고의 연령(1425년생)과 사건 연도를 맞추면 (가)는 1467년경이다. 이때 오닌의 난이 발발했으므로 ①이 적절하다.",
+      "abstain_reason": null
+    },
+    "2027-p4-east_asian_history-q10": {
+      "question_id": "2027-p4-east_asian_history-q10",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "(가)는 선양 천도·영원성 공격 실패로 보아 후금, (나)는 명이다. 후금의 국호 변경(청, 1636)과 명의 정화 함대 파견(ㄷ)은 옳지만, 명을 멸망시킨 것은 청(1644)이므로 ㄱ은 제외되고 명은 일본 원정을 하지 않았으므로 ㄹ도 제외된다.",
+      "abstain_reason": null
+    },
+    "2027-p4-east_asian_history-q11": {
+      "question_id": "2027-p4-east_asian_history-q11",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "풍설서가 제출된 간세이 연간의 에도 막부 시기다. 한국 판소리 유행(ㄱ)과 중국 고증학 발전(ㄴ)은 이 시기에 해당하고, 윈강 석굴 대불(ㄷ)과 가나 문자 제작(ㄹ)은 그보다 앞선 시기다.",
+      "abstain_reason": null
+    },
+    "2027-p4-east_asian_history-q12": {
+      "question_id": "2027-p4-east_asian_history-q12",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "신정부 수립(1868) 9년 후인 1877년에 도쿄대학이 설립된 상황이다. 이 해에 가능한 모습은 중국에서 선교사가 포교하는 장면이며, 나머지는 1875·1890·1898년 등 다른 시기의 사건이다.",
+      "abstain_reason": null
+    },
+    "2027-p4-east_asian_history-q13": {
+      "question_id": "2027-p4-east_asian_history-q13",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "'저들'은 1900년 산둥에서 일어난 의화단이며, 열강의 다구 포대 점령과 교회 파괴가 그 배경이다. 의화단은 '부청멸양'을 구호로 내걸었으므로 ①이 옳다.",
+      "abstain_reason": null
+    },
+    "2027-p4-east_asian_history-q14": {
+      "question_id": "2027-p4-east_asian_history-q14",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "정로대장군 서달이 1368년 원의 수도를 점령한 뒤, 이듬해 명의 수도인 난징에 성을 쌓았다는 내용이다. 13개 성문의 외성과 궁성 구조가 난징에 해당하므로 지도상 ㄹ이 옳다.",
+      "abstain_reason": null
+    },
+    "2027-p4-east_asian_history-q15": {
+      "question_id": "2027-p4-east_asian_history-q15",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "(가)는 1951년 체결된 미·일 안전보장 조약이다. 이 조약은 오키나와 등 일본 내 미군 주둔의 법적 근거가 되었으므로 ⑤가 옳다.",
+      "abstain_reason": null
+    },
+    "2027-p4-east_asian_history-q16": {
+      "question_id": "2027-p4-east_asian_history-q16",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "(가)는 1854년 미일 화친 조약, (나)는 1858년 미일 수호 통상 조약이므로 1854~1858년 사이의 모습을 고른다. 태평천국군 진압에 나선 한인 관료는 이 기간에 활동했다.",
+      "abstain_reason": null
+    },
+    "2027-p4-east_asian_history-q17": {
+      "question_id": "2027-p4-east_asian_history-q17",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "'나'는 쑨원이며, 공화정 선포(1912) 12년 후인 1924년의 북벌 출정 선언 자료다. 쑨원은 제1차 국·공 합작을 추진했으나, 난징 국민당 정부 수립(1927)과 카이로 회담(1943)은 그의 사후 일이다.",
+      "abstain_reason": null
+    },
+    "2027-p4-east_asian_history-q18": {
+      "question_id": "2027-p4-east_asian_history-q18",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "(가)는 문화대혁명으로, 대약진 운동의 실패 이후 마오쩌둥이 권력을 회복하기 위해 전개한 운동이다. 따라서 대약진 운동 실패가 끼친 영향을 파악하는 활동이 적절하다.",
+      "abstain_reason": null
+    },
+    "2027-p4-east_asian_history-q19": {
+      "question_id": "2027-p4-east_asian_history-q19",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "(가)는 1931년 만주사변으로, 국제 연맹 제소와 소련·독일과의 외교 전략이 나타난다. 이 사변은 한국 독립군과 중국군의 한·중 연합 항일 전선이 형성되는 배경이 되었다.",
+      "abstain_reason": null
+    },
+    "2027-p4-east_asian_history-q20": {
+      "question_id": "2027-p4-east_asian_history-q20",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "(가)는 WTO 가입(2001)과 1992년 남순 강화를 겪은 중국, (나)는 도이머이(1986)의 베트남, (다)는 IMF 구제 금융(1997)과 1998년 마이너스 성장의 한국이다. 중국이 남순 강화로 개혁·개방을 가속화한 것은 옳다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_history-q01": {
+      "question_id": "2027-p4-korean_history-q01",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "연천 전곡리 주먹도끼는 구석기 시대의 대표 유물이다. 구석기 시대 사람들은 사냥과 채집을 하며 이동 생활을 하였다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_history-q02": {
+      "question_id": "2027-p4-korean_history-q02",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "국내성과 환도산성은 고구려의 도성 체제이다. 고구려는 장수왕 때인 427년에 평양으로 천도하였다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_history-q03": {
+      "question_id": "2027-p4-korean_history-q03",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "(가)는 발해를 멸망시킨 거란이다. 고려는 강감찬이 이끈 귀주 대첩(1019)에서 거란군을 크게 격파하였다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_history-q04": {
+      "question_id": "2027-p4-korean_history-q04",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "숙종 때 송시열 등이 위화도 회군을 강조하며 시호 '정의광덕'을 올린 인물은 이성계(태조)이다. 이성계는 1392년 조선을 건국하였다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_history-q05": {
+      "question_id": "2027-p4-korean_history-q05",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "(가)는 원종 때의 개경 환도(1270), (나)는 공민왕 때의 쌍성총관부 수복(1356)이다. 두 시기 사이는 원 간섭기로, 이 무렵 권문세족의 농장 확대가 이루어졌다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_history-q06": {
+      "question_id": "2027-p4-korean_history-q06",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "방납의 폐단을 바로잡기 위해 시행된 (가)는 대동법이며, 17세기 이후 충청도 등으로 확대되었다. 이 시기에 상평통보가 전국적으로 유통되었다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_history-q07": {
+      "question_id": "2027-p4-korean_history-q07",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "프랑스군의 강화성 점령과 양헌수의 정족산성 전투는 병인양요(1866)에 해당한다. 병인양요의 배경은 흥선 대원군의 천주교 탄압인 병인박해이다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_history-q08": {
+      "question_id": "2027-p4-korean_history-q08",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "구식 군인의 급료 체불로 일어난 '난'은 임오군란(1882)이다. 임오군란 이후 청과 조청 상민 수륙 무역 장정이 체결되었다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_history-q09": {
+      "question_id": "2027-p4-korean_history-q09",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "전봉준 등이 주도하고 농민군 진압 기록을 담은 『갑오군공록』과 관련된 (가)는 동학 농민 운동(1894)이다. 농민군은 전주 화약 후 집강소를 설치하여 폐정 개혁을 추진하였다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_history-q10": {
+      "question_id": "2027-p4-korean_history-q10",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "이인영을 총대장, 허위를 군사장으로 한 연합 의병 부대의 관동창의대장이 민긍호이므로 (가)는 13도 창의군이다. 13도 창의군은 1907~1908년 서울 진공 작전을 전개하였다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_history-q11": {
+      "question_id": "2027-p4-korean_history-q11",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "김지섭이 속한 단체는 의열단이다. 의열단은 신채호가 작성한 '조선 혁명 선언'을 활동 지침으로 삼았다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_history-q12": {
+      "question_id": "2027-p4-korean_history-q12",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "탑골 공원에서 독립 선언서를 낭독하고 만세를 부른 내용은 3·1 운동(1919) 관련 신문 조서이다. 3·1 운동은 대한민국 임시 정부 수립(1919)에 영향을 주었다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_history-q13": {
+      "question_id": "2027-p4-korean_history-q13",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "1897년 10월 고종의 황제 즉위를 미국 공사가 외부대신에게 알리는 문서이다. 같은 시기 서재필이 발행한 독립신문(1896~1899)을 읽는 지식인 모습이 적절하다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_history-q14": {
+      "question_id": "2027-p4-korean_history-q14",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "박상진 등이 조직하고 공화정 국가 건설을 지향한 (가)는 대한광복회(1915)이다. 따라서 공화정을 지향한 국내 비밀 결사를 조사하는 활동이 적절하다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_history-q15": {
+      "question_id": "2027-p4-korean_history-q15",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "암태도 소작 쟁의(1923~1924)는 1920년대 일제의 산미 증식 계획 추진으로 소작농의 부담이 커진 상황에서 일어났다. 따라서 산미 증식 계획이 추진된 시기가 옳다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_history-q16": {
+      "question_id": "2027-p4-korean_history-q16",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "창씨개명과 강제 동원이 이루어진 시기는 1940년대 일제 강점기 말이다. 이 시기에 쌀과 금속류의 공출이 강제로 시행되었다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_history-q17": {
+      "question_id": "2027-p4-korean_history-q17",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "박종철 고문치사 사건의 은폐 폭로 이후 전국으로 확산된 시위는 1987년 6월 민주 항쟁이다. 그 결과 같은 해에 대통령 직선제 개헌이 이루어졌다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_history-q18": {
+      "question_id": "2027-p4-korean_history-q18",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "브라운 각서(1966)는 박정희 정부 시기의 문서이다. 이 시기(1962~1966)에 제1차 경제 개발 5개년 계획이 시행되었다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_history-q19": {
+      "question_id": "2027-p4-korean_history-q19",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "제시문은 1948년 2월 김구의 성명(「삼천만 동포에게 고함」)으로 판단된다. 이는 8·15 광복(1945)과 제헌 국회 출범(1948년 5월) 사이에 해당하므로 연표의 (다)이다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_history-q20": {
+      "question_id": "2027-p4-korean_history-q20",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "밑줄 친 '현 정부'는 첫 남북 정상 회담을 개최한 김대중 정부(1998~2003)이다. 이 시기인 2000년에 6·15 남북 공동 선언이 채택되었다.",
+      "abstain_reason": null
+    }
+  },
+  "errors": {
+    "2027-p4-ethics_life-q01": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_life-q02": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_life-q03": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_life-q04": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_life-q05": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_life-q06": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_life-q07": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_life-q08": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_life-q09": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_life-q10": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_life-q11": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_life-q12": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_life-q13": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_life-q14": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_life-q15": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_life-q16": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_life-q17": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_life-q18": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_life-q19": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_life-q20": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_thought-q01": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_thought-q02": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_thought-q03": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_thought-q04": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_thought-q05": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_thought-q06": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_thought-q07": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_thought-q08": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_thought-q09": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_thought-q10": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_thought-q11": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_thought-q12": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_thought-q13": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_thought-q14": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_thought-q15": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_thought-q16": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_thought-q17": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_thought-q18": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_thought-q19": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-ethics_thought-q20": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-korean_geography-q01": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-korean_geography-q02": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-korean_geography-q03": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-korean_geography-q04": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-korean_geography-q05": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-korean_geography-q06": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-korean_geography-q07": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-korean_geography-q08": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-korean_geography-q09": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-korean_geography-q10": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-korean_geography-q11": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-korean_geography-q12": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-korean_geography-q13": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-korean_geography-q14": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-korean_geography-q15": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-korean_geography-q16": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-korean_geography-q17": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-korean_geography-q18": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-korean_geography-q19": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-korean_geography-q20": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-world_geography-q01": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-world_geography-q02": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-world_geography-q03": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-world_geography-q04": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-world_geography-q05": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-world_geography-q06": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-world_geography-q07": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-world_geography-q08": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-world_geography-q09": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-world_geography-q10": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-world_geography-q11": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-world_geography-q12": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-world_geography-q13": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-world_geography-q14": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-world_geography-q15": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-world_geography-q16": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-world_geography-q17": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-world_geography-q18": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-world_geography-q19": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-world_geography-q20": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-politics_law-q01": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-politics_law-q02": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-politics_law-q03": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-politics_law-q04": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-politics_law-q05": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-politics_law-q06": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-politics_law-q07": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-politics_law-q08": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-politics_law-q09": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-politics_law-q10": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-politics_law-q11": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-politics_law-q12": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-politics_law-q13": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-politics_law-q14": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-politics_law-q15": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-politics_law-q16": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-politics_law-q17": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-politics_law-q18": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-politics_law-q19": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-politics_law-q20": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-society_culture-q01": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-society_culture-q02": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-society_culture-q03": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-society_culture-q04": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-society_culture-q05": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-society_culture-q06": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-society_culture-q07": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-society_culture-q08": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-society_culture-q09": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-society_culture-q10": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-society_culture-q11": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-society_culture-q12": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-society_culture-q13": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-society_culture-q14": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-society_culture-q15": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-society_culture-q16": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-society_culture-q17": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-society_culture-q18": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-society_culture-q19": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-society_culture-q20": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics1-q01": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics1-q02": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics1-q03": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics1-q04": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics1-q05": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics1-q06": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics1-q07": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics1-q08": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics1-q09": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics1-q10": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics1-q11": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics1-q12": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics1-q13": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics1-q14": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics1-q15": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics1-q16": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics1-q17": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics1-q18": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics1-q19": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics1-q20": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry1-q01": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry1-q02": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry1-q03": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry1-q04": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry1-q05": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry1-q06": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry1-q07": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry1-q08": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry1-q09": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry1-q10": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry1-q11": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry1-q12": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry1-q13": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry1-q14": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry1-q15": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry1-q16": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry1-q17": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry1-q18": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry1-q19": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry1-q20": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science1-q01": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science1-q02": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science1-q03": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science1-q04": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science1-q05": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science1-q06": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science1-q07": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science1-q08": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science1-q09": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science1-q10": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science1-q11": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science1-q12": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science1-q13": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science1-q14": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science1-q15": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science1-q16": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science1-q17": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science1-q18": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science1-q19": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science1-q20": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science1-q01": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science1-q02": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science1-q03": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science1-q04": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science1-q05": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science1-q06": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science1-q07": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science1-q08": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science1-q09": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science1-q10": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science1-q11": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science1-q12": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science1-q13": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science1-q14": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science1-q15": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science1-q16": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science1-q17": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science1-q18": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science1-q19": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science1-q20": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry2-q01": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry2-q02": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry2-q03": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry2-q04": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry2-q05": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry2-q06": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry2-q07": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry2-q08": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry2-q09": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry2-q10": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry2-q11": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry2-q12": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry2-q13": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry2-q14": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry2-q15": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry2-q16": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry2-q17": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry2-q18": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry2-q19": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-chemistry2-q20": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics2-q01": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics2-q02": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics2-q03": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics2-q04": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics2-q05": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics2-q06": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics2-q07": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics2-q08": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics2-q09": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics2-q10": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics2-q11": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics2-q12": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics2-q13": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics2-q14": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics2-q15": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics2-q16": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics2-q17": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics2-q18": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics2-q19": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-physics2-q20": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science2-q01": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science2-q02": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science2-q03": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science2-q04": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science2-q05": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science2-q06": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science2-q07": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science2-q08": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science2-q09": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science2-q10": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science2-q11": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science2-q12": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science2-q13": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science2-q14": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science2-q15": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science2-q16": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science2-q17": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science2-q18": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science2-q19": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-life_science2-q20": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science2-q01": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science2-q02": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science2-q03": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science2-q04": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science2-q05": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science2-q06": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science2-q07": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science2-q08": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science2-q09": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science2-q10": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science2-q11": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science2-q12": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science2-q13": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science2-q14": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science2-q15": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science2-q16": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science2-q17": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science2-q18": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science2-q19": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    },
+    "2027-p4-earth_science2-q20": {
+      "status": "error",
+      "message": "CLAUDE_ABORTED: request cancelled or timed out"
+    }
+  },
+  "groups": {
+    "2027-p4-korean_history": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T02:46:44.070Z",
+          "question_ids": [
+            "2027-p4-korean_history-q01",
+            "2027-p4-korean_history-q02",
+            "2027-p4-korean_history-q03",
+            "2027-p4-korean_history-q04",
+            "2027-p4-korean_history-q05",
+            "2027-p4-korean_history-q06",
+            "2027-p4-korean_history-q07",
+            "2027-p4-korean_history-q08",
+            "2027-p4-korean_history-q09",
+            "2027-p4-korean_history-q10",
+            "2027-p4-korean_history-q11",
+            "2027-p4-korean_history-q12",
+            "2027-p4-korean_history-q13",
+            "2027-p4-korean_history-q14",
+            "2027-p4-korean_history-q15",
+            "2027-p4-korean_history-q16",
+            "2027-p4-korean_history-q17",
+            "2027-p4-korean_history-q18",
+            "2027-p4-korean_history-q19",
+            "2027-p4-korean_history-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "4ad76d60c55cd451d29d67e565264abbc424cd8cde25cf7d65febd74f77e1db8",
+            "ad0a9679d14177af361a2a5c3ad629ddfc38653a709d6a493f10311847f485bd",
+            "8dba7026024516a06f10c8eee84b44fcf2b38c567dc5e9d4876b068cf385db95",
+            "160ed3d738292bfc7b4fb774159d8b63ec02709f2aa95fc11f0f9fe052819c7d"
+          ],
+          "usage": {
+            "input_tokens": 25192,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 21612,
+            "output_tokens": 39429,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 162.888,
+          "thread_id": "b8ff233d-1c30-47d5-8a49-64ca658b8f37",
+          "status": "completed",
+          "estimated_cost_usd": 0.024336129999999997,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-korean_history-q01\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"연천 전곡리 주먹도끼는 구석기 시대의 대표 유물이다. 구석기 시대 사람들은 사냥과 채집을 하며 이동 생활을 하였다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-korean_history-q02\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"국내성과 환도산성은 고구려의 도성 체제이다. 고구려는 장수왕 때인 427년에 평양으로 천도하였다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-korean_history-q03\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"(가)는 발해를 멸망시킨 거란이다. 고려는 강감찬이 이끈 귀주 대첩(1019)에서 거란군을 크게 격파하였다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-korean_history-q04\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"숙종 때 송시열 등이 위화도 회군을 강조하며 시호 '정의광덕'을 올린 인물은 이성계(태조)이다. 이성계는 1392년 조선을 건국하였다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-korean_history-q05\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"(가)는 원종 때의 개경 환도(1270), (나)는 공민왕 때의 쌍성총관부 수복(1356)이다. 두 시기 사이는 원 간섭기로, 이 무렵 권문세족의 농장 확대가 이루어졌다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-korean_history-q06\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"방납의 폐단을 바로잡기 위해 시행된 (가)는 대동법이며, 17세기 이후 충청도 등으로 확대되었다. 이 시기에 상평통보가 전국적으로 유통되었다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-korean_history-q07\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"프랑스군의 강화성 점령과 양헌수의 정족산성 전투는 병인양요(1866)에 해당한다. 병인양요의 배경은 흥선 대원군의 천주교 탄압인 병인박해이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-korean_history-q08\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"구식 군인의 급료 체불로 일어난 '난'은 임오군란(1882)이다. 임오군란 이후 청과 조청 상민 수륙 무역 장정이 체결되었다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-korean_history-q09\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"전봉준 등이 주도하고 농민군 진압 기록을 담은 『갑오군공록』과 관련된 (가)는 동학 농민 운동(1894)이다. 농민군은 전주 화약 후 집강소를 설치하여 폐정 개혁을 추진하였다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-korean_history-q10\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"이인영을 총대장, 허위를 군사장으로 한 연합 의병 부대의 관동창의대장이 민긍호이므로 (가)는 13도 창의군이다. 13도 창의군은 1907~1908년 서울 진공 작전을 전개하였다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-korean_history-q11\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"김지섭이 속한 단체는 의열단이다. 의열단은 신채호가 작성한 '조선 혁명 선언'을 활동 지침으로 삼았다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-korean_history-q12\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"탑골 공원에서 독립 선언서를 낭독하고 만세를 부른 내용은 3·1 운동(1919) 관련 신문 조서이다. 3·1 운동은 대한민국 임시 정부 수립(1919)에 영향을 주었다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-korean_history-q13\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"1897년 10월 고종의 황제 즉위를 미국 공사가 외부대신에게 알리는 문서이다. 같은 시기 서재필이 발행한 독립신문(1896~1899)을 읽는 지식인 모습이 적절하다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-korean_history-q14\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"박상진 등이 조직하고 공화정 국가 건설을 지향한 (가)는 대한광복회(1915)이다. 따라서 공화정을 지향한 국내 비밀 결사를 조사하는 활동이 적절하다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-korean_history-q15\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"암태도 소작 쟁의(1923~1924)는 1920년대 일제의 산미 증식 계획 추진으로 소작농의 부담이 커진 상황에서 일어났다. 따라서 산미 증식 계획이 추진된 시기가 옳다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-korean_history-q16\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"창씨개명과 강제 동원이 이루어진 시기는 1940년대 일제 강점기 말이다. 이 시기에 쌀과 금속류의 공출이 강제로 시행되었다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-korean_history-q17\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"박종철 고문치사 사건의 은폐 폭로 이후 전국으로 확산된 시위는 1987년 6월 민주 항쟁이다. 그 결과 같은 해에 대통령 직선제 개헌이 이루어졌다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-korean_history-q18\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"브라운 각서(1966)는 박정희 정부 시기의 문서이다. 이 시기(1962~1966)에 제1차 경제 개발 5개년 계획이 시행되었다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-korean_history-q19\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"제시문은 1948년 2월 김구의 성명(「삼천만 동포에게 고함」)으로 판단된다. 이는 8·15 광복(1945)과 제헌 국회 출범(1948년 5월) 사이에 해당하므로 연표의 (다)이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-korean_history-q20\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"밑줄 친 '현 정부'는 첫 남북 정상 회담을 개최한 김대중 정부(1998~2003)이다. 이 시기인 2000년에 6·15 남북 공동 선언이 채택되었다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 161.319,
+          "finished_at": "2026-12-05T02:49:26.958Z"
+        }
+      ]
+    },
+    "2027-p4-ethics_life": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T02:46:44.232Z",
+          "question_ids": [
+            "2027-p4-ethics_life-q01",
+            "2027-p4-ethics_life-q02",
+            "2027-p4-ethics_life-q03",
+            "2027-p4-ethics_life-q04",
+            "2027-p4-ethics_life-q05",
+            "2027-p4-ethics_life-q06",
+            "2027-p4-ethics_life-q07",
+            "2027-p4-ethics_life-q08",
+            "2027-p4-ethics_life-q09",
+            "2027-p4-ethics_life-q10",
+            "2027-p4-ethics_life-q11",
+            "2027-p4-ethics_life-q12",
+            "2027-p4-ethics_life-q13",
+            "2027-p4-ethics_life-q14",
+            "2027-p4-ethics_life-q15",
+            "2027-p4-ethics_life-q16",
+            "2027-p4-ethics_life-q17",
+            "2027-p4-ethics_life-q18",
+            "2027-p4-ethics_life-q19",
+            "2027-p4-ethics_life-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "95194d0b03a520e16c9c3ef32deb6911627a44256cc749d98d02e985f528c7e8",
+            "8a0bdc208db0c67f4df3d6dfad9472d6d4195c4c49989ca74a845b9318aa96d3",
+            "7cfd9a70ecafb7e6c78c9d9eef39bd9133d0e87ab2776540bfe88cc4923f5907",
+            "b212b221c00f1201f5f5c54513e35237d7baf91fc538f4db8353304c2e6b39f5"
+          ],
+          "usage": {},
+          "time_seconds": 602.04,
+          "thread_id": "6ec34d8b-6646-43c0-93d5-689d9000741c",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T02:56:46.272Z"
+        },
+        {
+          "iteration": 2,
+          "started_at": "2026-12-05T04:15:03.843Z",
+          "question_ids": [
+            "2027-p4-ethics_life-q01",
+            "2027-p4-ethics_life-q02",
+            "2027-p4-ethics_life-q03",
+            "2027-p4-ethics_life-q04",
+            "2027-p4-ethics_life-q05",
+            "2027-p4-ethics_life-q06",
+            "2027-p4-ethics_life-q07",
+            "2027-p4-ethics_life-q08",
+            "2027-p4-ethics_life-q09",
+            "2027-p4-ethics_life-q10",
+            "2027-p4-ethics_life-q11",
+            "2027-p4-ethics_life-q12",
+            "2027-p4-ethics_life-q13",
+            "2027-p4-ethics_life-q14",
+            "2027-p4-ethics_life-q15",
+            "2027-p4-ethics_life-q16",
+            "2027-p4-ethics_life-q17",
+            "2027-p4-ethics_life-q18",
+            "2027-p4-ethics_life-q19",
+            "2027-p4-ethics_life-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "95194d0b03a520e16c9c3ef32deb6911627a44256cc749d98d02e985f528c7e8",
+            "8a0bdc208db0c67f4df3d6dfad9472d6d4195c4c49989ca74a845b9318aa96d3",
+            "7cfd9a70ecafb7e6c78c9d9eef39bd9133d0e87ab2776540bfe88cc4923f5907",
+            "b212b221c00f1201f5f5c54513e35237d7baf91fc538f4db8353304c2e6b39f5"
+          ],
+          "usage": {},
+          "time_seconds": 602.232,
+          "thread_id": "cb83eb78-8f39-4a0b-89d4-40fb205135a4",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T04:25:06.075Z"
+        },
+        {
+          "iteration": 3,
+          "started_at": "2026-12-05T05:25:21.551Z",
+          "question_ids": [
+            "2027-p4-ethics_life-q01",
+            "2027-p4-ethics_life-q02",
+            "2027-p4-ethics_life-q03",
+            "2027-p4-ethics_life-q04",
+            "2027-p4-ethics_life-q05",
+            "2027-p4-ethics_life-q06",
+            "2027-p4-ethics_life-q07",
+            "2027-p4-ethics_life-q08",
+            "2027-p4-ethics_life-q09",
+            "2027-p4-ethics_life-q10",
+            "2027-p4-ethics_life-q11",
+            "2027-p4-ethics_life-q12",
+            "2027-p4-ethics_life-q13",
+            "2027-p4-ethics_life-q14",
+            "2027-p4-ethics_life-q15",
+            "2027-p4-ethics_life-q16",
+            "2027-p4-ethics_life-q17",
+            "2027-p4-ethics_life-q18",
+            "2027-p4-ethics_life-q19",
+            "2027-p4-ethics_life-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "95194d0b03a520e16c9c3ef32deb6911627a44256cc749d98d02e985f528c7e8",
+            "8a0bdc208db0c67f4df3d6dfad9472d6d4195c4c49989ca74a845b9318aa96d3",
+            "7cfd9a70ecafb7e6c78c9d9eef39bd9133d0e87ab2776540bfe88cc4923f5907",
+            "b212b221c00f1201f5f5c54513e35237d7baf91fc538f4db8353304c2e6b39f5"
+          ],
+          "usage": {},
+          "time_seconds": 602.227,
+          "thread_id": "18f52b05-5f2a-407f-aa55-68fe889f6e72",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T05:35:23.778Z"
+        },
+        {
+          "iteration": 1,
+          "started_at": "2026-12-10T08:51:56.776Z",
+          "question_ids": [
+            "2027-p4-ethics_life-q01",
+            "2027-p4-ethics_life-q02",
+            "2027-p4-ethics_life-q03",
+            "2027-p4-ethics_life-q04",
+            "2027-p4-ethics_life-q05",
+            "2027-p4-ethics_life-q06",
+            "2027-p4-ethics_life-q07",
+            "2027-p4-ethics_life-q08",
+            "2027-p4-ethics_life-q09",
+            "2027-p4-ethics_life-q10",
+            "2027-p4-ethics_life-q11",
+            "2027-p4-ethics_life-q12",
+            "2027-p4-ethics_life-q13",
+            "2027-p4-ethics_life-q14",
+            "2027-p4-ethics_life-q15",
+            "2027-p4-ethics_life-q16",
+            "2027-p4-ethics_life-q17",
+            "2027-p4-ethics_life-q18",
+            "2027-p4-ethics_life-q19",
+            "2027-p4-ethics_life-q20"
+          ],
+          "user_retry": 1,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "95194d0b03a520e16c9c3ef32deb6911627a44256cc749d98d02e985f528c7e8",
+            "8a0bdc208db0c67f4df3d6dfad9472d6d4195c4c49989ca74a845b9318aa96d3",
+            "7cfd9a70ecafb7e6c78c9d9eef39bd9133d0e87ab2776540bfe88cc4923f5907",
+            "b212b221c00f1201f5f5c54513e35237d7baf91fc538f4db8353304c2e6b39f5"
+          ],
+          "usage": {},
+          "time_seconds": 1802.071,
+          "thread_id": "1b6340f1-031a-4859-8407-70d6763f4c09",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-10T09:21:58.847Z"
+        },
+        {
+          "iteration": 2,
+          "started_at": "2026-12-10T09:21:59.061Z",
+          "question_ids": [
+            "2027-p4-ethics_life-q01",
+            "2027-p4-ethics_life-q02",
+            "2027-p4-ethics_life-q03",
+            "2027-p4-ethics_life-q04",
+            "2027-p4-ethics_life-q05",
+            "2027-p4-ethics_life-q06",
+            "2027-p4-ethics_life-q07",
+            "2027-p4-ethics_life-q08",
+            "2027-p4-ethics_life-q09",
+            "2027-p4-ethics_life-q10",
+            "2027-p4-ethics_life-q11",
+            "2027-p4-ethics_life-q12",
+            "2027-p4-ethics_life-q13",
+            "2027-p4-ethics_life-q14",
+            "2027-p4-ethics_life-q15",
+            "2027-p4-ethics_life-q16",
+            "2027-p4-ethics_life-q17",
+            "2027-p4-ethics_life-q18",
+            "2027-p4-ethics_life-q19",
+            "2027-p4-ethics_life-q20"
+          ],
+          "user_retry": 1,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "95194d0b03a520e16c9c3ef32deb6911627a44256cc749d98d02e985f528c7e8",
+            "8a0bdc208db0c67f4df3d6dfad9472d6d4195c4c49989ca74a845b9318aa96d3",
+            "7cfd9a70ecafb7e6c78c9d9eef39bd9133d0e87ab2776540bfe88cc4923f5907",
+            "b212b221c00f1201f5f5c54513e35237d7baf91fc538f4db8353304c2e6b39f5"
+          ],
+          "usage": {},
+          "time_seconds": 1803.975,
+          "thread_id": "e1ccae2e-1de1-4db8-a326-1a20abcccab6",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-10T09:52:03.036Z"
+        },
+        {
+          "iteration": 3,
+          "started_at": "2026-12-10T09:52:03.211Z",
+          "question_ids": [
+            "2027-p4-ethics_life-q01",
+            "2027-p4-ethics_life-q02",
+            "2027-p4-ethics_life-q03",
+            "2027-p4-ethics_life-q04",
+            "2027-p4-ethics_life-q05",
+            "2027-p4-ethics_life-q06",
+            "2027-p4-ethics_life-q07",
+            "2027-p4-ethics_life-q08",
+            "2027-p4-ethics_life-q09",
+            "2027-p4-ethics_life-q10",
+            "2027-p4-ethics_life-q11",
+            "2027-p4-ethics_life-q12",
+            "2027-p4-ethics_life-q13",
+            "2027-p4-ethics_life-q14",
+            "2027-p4-ethics_life-q15",
+            "2027-p4-ethics_life-q16",
+            "2027-p4-ethics_life-q17",
+            "2027-p4-ethics_life-q18",
+            "2027-p4-ethics_life-q19",
+            "2027-p4-ethics_life-q20"
+          ],
+          "user_retry": 1,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "95194d0b03a520e16c9c3ef32deb6911627a44256cc749d98d02e985f528c7e8",
+            "8a0bdc208db0c67f4df3d6dfad9472d6d4195c4c49989ca74a845b9318aa96d3",
+            "7cfd9a70ecafb7e6c78c9d9eef39bd9133d0e87ab2776540bfe88cc4923f5907",
+            "b212b221c00f1201f5f5c54513e35237d7baf91fc538f4db8353304c2e6b39f5"
+          ],
+          "usage": {},
+          "time_seconds": 1802.137,
+          "thread_id": "0a7c9c6e-1be2-4f1d-8d9c-e7297f1c8da3",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-10T10:22:05.348Z"
+        }
+      ]
+    },
+    "2027-p4-ethics_thought": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T02:56:46.646Z",
+          "question_ids": [
+            "2027-p4-ethics_thought-q01",
+            "2027-p4-ethics_thought-q02",
+            "2027-p4-ethics_thought-q03",
+            "2027-p4-ethics_thought-q04",
+            "2027-p4-ethics_thought-q05",
+            "2027-p4-ethics_thought-q06",
+            "2027-p4-ethics_thought-q07",
+            "2027-p4-ethics_thought-q08",
+            "2027-p4-ethics_thought-q09",
+            "2027-p4-ethics_thought-q10",
+            "2027-p4-ethics_thought-q11",
+            "2027-p4-ethics_thought-q12",
+            "2027-p4-ethics_thought-q13",
+            "2027-p4-ethics_thought-q14",
+            "2027-p4-ethics_thought-q15",
+            "2027-p4-ethics_thought-q16",
+            "2027-p4-ethics_thought-q17",
+            "2027-p4-ethics_thought-q18",
+            "2027-p4-ethics_thought-q19",
+            "2027-p4-ethics_thought-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "e8efdf42fc05447d9efa380cd777b9be593b7304f5a45c320439ff99bae1a32a",
+            "970aefeff64bda48d5913a0a817cb06565df9785f78688bab6dbf4ae7467bd8d",
+            "c1172f145e8ef9ab223e7e78ebd5fe891a3394957b8152ba81947628f41aa687",
+            "59e0baef2321e214e788b972a3358acaec6d55172246905fb34fe86cc184ca7a"
+          ],
+          "usage": {},
+          "time_seconds": 598.179,
+          "thread_id": "32a7d956-c15c-4dba-b542-4747c355ae45",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T03:06:44.825Z"
+        },
+        {
+          "iteration": 2,
+          "started_at": "2026-12-05T04:15:04.023Z",
+          "question_ids": [
+            "2027-p4-ethics_thought-q01",
+            "2027-p4-ethics_thought-q02",
+            "2027-p4-ethics_thought-q03",
+            "2027-p4-ethics_thought-q04",
+            "2027-p4-ethics_thought-q05",
+            "2027-p4-ethics_thought-q06",
+            "2027-p4-ethics_thought-q07",
+            "2027-p4-ethics_thought-q08",
+            "2027-p4-ethics_thought-q09",
+            "2027-p4-ethics_thought-q10",
+            "2027-p4-ethics_thought-q11",
+            "2027-p4-ethics_thought-q12",
+            "2027-p4-ethics_thought-q13",
+            "2027-p4-ethics_thought-q14",
+            "2027-p4-ethics_thought-q15",
+            "2027-p4-ethics_thought-q16",
+            "2027-p4-ethics_thought-q17",
+            "2027-p4-ethics_thought-q18",
+            "2027-p4-ethics_thought-q19",
+            "2027-p4-ethics_thought-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "e8efdf42fc05447d9efa380cd777b9be593b7304f5a45c320439ff99bae1a32a",
+            "970aefeff64bda48d5913a0a817cb06565df9785f78688bab6dbf4ae7467bd8d",
+            "c1172f145e8ef9ab223e7e78ebd5fe891a3394957b8152ba81947628f41aa687",
+            "59e0baef2321e214e788b972a3358acaec6d55172246905fb34fe86cc184ca7a"
+          ],
+          "usage": {},
+          "time_seconds": 602.029,
+          "thread_id": "b5bda964-d100-45cc-a2d5-2686fc66ad84",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T04:25:06.052Z"
+        },
+        {
+          "iteration": 3,
+          "started_at": "2026-12-05T05:25:21.727Z",
+          "question_ids": [
+            "2027-p4-ethics_thought-q01",
+            "2027-p4-ethics_thought-q02",
+            "2027-p4-ethics_thought-q03",
+            "2027-p4-ethics_thought-q04",
+            "2027-p4-ethics_thought-q05",
+            "2027-p4-ethics_thought-q06",
+            "2027-p4-ethics_thought-q07",
+            "2027-p4-ethics_thought-q08",
+            "2027-p4-ethics_thought-q09",
+            "2027-p4-ethics_thought-q10",
+            "2027-p4-ethics_thought-q11",
+            "2027-p4-ethics_thought-q12",
+            "2027-p4-ethics_thought-q13",
+            "2027-p4-ethics_thought-q14",
+            "2027-p4-ethics_thought-q15",
+            "2027-p4-ethics_thought-q16",
+            "2027-p4-ethics_thought-q17",
+            "2027-p4-ethics_thought-q18",
+            "2027-p4-ethics_thought-q19",
+            "2027-p4-ethics_thought-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "e8efdf42fc05447d9efa380cd777b9be593b7304f5a45c320439ff99bae1a32a",
+            "970aefeff64bda48d5913a0a817cb06565df9785f78688bab6dbf4ae7467bd8d",
+            "c1172f145e8ef9ab223e7e78ebd5fe891a3394957b8152ba81947628f41aa687",
+            "59e0baef2321e214e788b972a3358acaec6d55172246905fb34fe86cc184ca7a"
+          ],
+          "usage": {},
+          "time_seconds": 602.066,
+          "thread_id": "aac73166-d780-4228-823e-5ac9e5ea4d40",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T05:35:23.793Z"
+        },
+        {
+          "iteration": 1,
+          "started_at": "2026-12-10T10:22:06.962Z",
+          "question_ids": [
+            "2027-p4-ethics_thought-q01",
+            "2027-p4-ethics_thought-q02",
+            "2027-p4-ethics_thought-q03",
+            "2027-p4-ethics_thought-q04",
+            "2027-p4-ethics_thought-q05",
+            "2027-p4-ethics_thought-q06",
+            "2027-p4-ethics_thought-q07",
+            "2027-p4-ethics_thought-q08",
+            "2027-p4-ethics_thought-q09",
+            "2027-p4-ethics_thought-q10",
+            "2027-p4-ethics_thought-q11",
+            "2027-p4-ethics_thought-q12",
+            "2027-p4-ethics_thought-q13",
+            "2027-p4-ethics_thought-q14",
+            "2027-p4-ethics_thought-q15",
+            "2027-p4-ethics_thought-q16",
+            "2027-p4-ethics_thought-q17",
+            "2027-p4-ethics_thought-q18",
+            "2027-p4-ethics_thought-q19",
+            "2027-p4-ethics_thought-q20"
+          ],
+          "user_retry": 2,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "e8efdf42fc05447d9efa380cd777b9be593b7304f5a45c320439ff99bae1a32a",
+            "970aefeff64bda48d5913a0a817cb06565df9785f78688bab6dbf4ae7467bd8d",
+            "c1172f145e8ef9ab223e7e78ebd5fe891a3394957b8152ba81947628f41aa687",
+            "59e0baef2321e214e788b972a3358acaec6d55172246905fb34fe86cc184ca7a"
+          ],
+          "usage": {},
+          "time_seconds": 1802.066,
+          "thread_id": "f3636847-55be-44fc-9e3d-280bada3f8a2",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-10T10:52:09.028Z"
+        },
+        {
+          "iteration": 2,
+          "started_at": "2026-12-10T10:52:09.556Z",
+          "question_ids": [
+            "2027-p4-ethics_thought-q01",
+            "2027-p4-ethics_thought-q02",
+            "2027-p4-ethics_thought-q03",
+            "2027-p4-ethics_thought-q04",
+            "2027-p4-ethics_thought-q05",
+            "2027-p4-ethics_thought-q06",
+            "2027-p4-ethics_thought-q07",
+            "2027-p4-ethics_thought-q08",
+            "2027-p4-ethics_thought-q09",
+            "2027-p4-ethics_thought-q10",
+            "2027-p4-ethics_thought-q11",
+            "2027-p4-ethics_thought-q12",
+            "2027-p4-ethics_thought-q13",
+            "2027-p4-ethics_thought-q14",
+            "2027-p4-ethics_thought-q15",
+            "2027-p4-ethics_thought-q16",
+            "2027-p4-ethics_thought-q17",
+            "2027-p4-ethics_thought-q18",
+            "2027-p4-ethics_thought-q19",
+            "2027-p4-ethics_thought-q20"
+          ],
+          "user_retry": 2,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "e8efdf42fc05447d9efa380cd777b9be593b7304f5a45c320439ff99bae1a32a",
+            "970aefeff64bda48d5913a0a817cb06565df9785f78688bab6dbf4ae7467bd8d",
+            "c1172f145e8ef9ab223e7e78ebd5fe891a3394957b8152ba81947628f41aa687",
+            "59e0baef2321e214e788b972a3358acaec6d55172246905fb34fe86cc184ca7a"
+          ],
+          "usage": {},
+          "time_seconds": 1802.041,
+          "thread_id": "0ed17f57-42db-4f43-b027-980e96c1f189",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-10T11:22:11.597Z"
+        },
+        {
+          "iteration": 3,
+          "started_at": "2026-12-10T11:22:11.850Z",
+          "question_ids": [
+            "2027-p4-ethics_thought-q01",
+            "2027-p4-ethics_thought-q02",
+            "2027-p4-ethics_thought-q03",
+            "2027-p4-ethics_thought-q04",
+            "2027-p4-ethics_thought-q05",
+            "2027-p4-ethics_thought-q06",
+            "2027-p4-ethics_thought-q07",
+            "2027-p4-ethics_thought-q08",
+            "2027-p4-ethics_thought-q09",
+            "2027-p4-ethics_thought-q10",
+            "2027-p4-ethics_thought-q11",
+            "2027-p4-ethics_thought-q12",
+            "2027-p4-ethics_thought-q13",
+            "2027-p4-ethics_thought-q14",
+            "2027-p4-ethics_thought-q15",
+            "2027-p4-ethics_thought-q16",
+            "2027-p4-ethics_thought-q17",
+            "2027-p4-ethics_thought-q18",
+            "2027-p4-ethics_thought-q19",
+            "2027-p4-ethics_thought-q20"
+          ],
+          "user_retry": 2,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "e8efdf42fc05447d9efa380cd777b9be593b7304f5a45c320439ff99bae1a32a",
+            "970aefeff64bda48d5913a0a817cb06565df9785f78688bab6dbf4ae7467bd8d",
+            "c1172f145e8ef9ab223e7e78ebd5fe891a3394957b8152ba81947628f41aa687",
+            "59e0baef2321e214e788b972a3358acaec6d55172246905fb34fe86cc184ca7a"
+          ],
+          "usage": {},
+          "time_seconds": 1802.001,
+          "thread_id": "a2aff7a5-6f04-4b2c-814f-517d57cfe5bb",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-10T11:52:13.851Z"
+        }
+      ]
+    },
+    "2027-p4-korean_geography": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T02:56:46.813Z",
+          "question_ids": [
+            "2027-p4-korean_geography-q01",
+            "2027-p4-korean_geography-q02",
+            "2027-p4-korean_geography-q03",
+            "2027-p4-korean_geography-q04",
+            "2027-p4-korean_geography-q05",
+            "2027-p4-korean_geography-q06",
+            "2027-p4-korean_geography-q07",
+            "2027-p4-korean_geography-q08",
+            "2027-p4-korean_geography-q09",
+            "2027-p4-korean_geography-q10",
+            "2027-p4-korean_geography-q11",
+            "2027-p4-korean_geography-q12",
+            "2027-p4-korean_geography-q13",
+            "2027-p4-korean_geography-q14",
+            "2027-p4-korean_geography-q15",
+            "2027-p4-korean_geography-q16",
+            "2027-p4-korean_geography-q17",
+            "2027-p4-korean_geography-q18",
+            "2027-p4-korean_geography-q19",
+            "2027-p4-korean_geography-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "35d414314763ffc8de561182f831addc8dee511c3b2d6d8d6733fa9dd7e8183e",
+            "11cd57f7d40ae7f4a65afd9630ad80ccd8862cfe6ba68977386708dcf917f337",
+            "1f5b17b4c2b1cb0b523ca5cc8c052fd6730e9e3c4b8d68d77292c9153b0b8334",
+            "e6d71f28dc331c5d71917cd8cd6fcf93dbdaf827257c0f6f3328670b1d9c7d7b"
+          ],
+          "usage": {},
+          "time_seconds": 598.021,
+          "thread_id": "84c3f3a0-4a95-4083-b0ec-6bd937fe40f0",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T03:06:44.834Z"
+        },
+        {
+          "iteration": 2,
+          "started_at": "2026-12-05T04:25:06.319Z",
+          "question_ids": [
+            "2027-p4-korean_geography-q01",
+            "2027-p4-korean_geography-q02",
+            "2027-p4-korean_geography-q03",
+            "2027-p4-korean_geography-q04",
+            "2027-p4-korean_geography-q05",
+            "2027-p4-korean_geography-q06",
+            "2027-p4-korean_geography-q07",
+            "2027-p4-korean_geography-q08",
+            "2027-p4-korean_geography-q09",
+            "2027-p4-korean_geography-q10",
+            "2027-p4-korean_geography-q11",
+            "2027-p4-korean_geography-q12",
+            "2027-p4-korean_geography-q13",
+            "2027-p4-korean_geography-q14",
+            "2027-p4-korean_geography-q15",
+            "2027-p4-korean_geography-q16",
+            "2027-p4-korean_geography-q17",
+            "2027-p4-korean_geography-q18",
+            "2027-p4-korean_geography-q19",
+            "2027-p4-korean_geography-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "35d414314763ffc8de561182f831addc8dee511c3b2d6d8d6733fa9dd7e8183e",
+            "11cd57f7d40ae7f4a65afd9630ad80ccd8862cfe6ba68977386708dcf917f337",
+            "1f5b17b4c2b1cb0b523ca5cc8c052fd6730e9e3c4b8d68d77292c9153b0b8334",
+            "e6d71f28dc331c5d71917cd8cd6fcf93dbdaf827257c0f6f3328670b1d9c7d7b"
+          ],
+          "usage": {},
+          "time_seconds": 602.257,
+          "thread_id": "e1f8655a-b816-4f85-af09-70ce37f7054e",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T04:35:08.576Z"
+        },
+        {
+          "iteration": 3,
+          "started_at": "2026-12-05T05:35:24.027Z",
+          "question_ids": [
+            "2027-p4-korean_geography-q01",
+            "2027-p4-korean_geography-q02",
+            "2027-p4-korean_geography-q03",
+            "2027-p4-korean_geography-q04",
+            "2027-p4-korean_geography-q05",
+            "2027-p4-korean_geography-q06",
+            "2027-p4-korean_geography-q07",
+            "2027-p4-korean_geography-q08",
+            "2027-p4-korean_geography-q09",
+            "2027-p4-korean_geography-q10",
+            "2027-p4-korean_geography-q11",
+            "2027-p4-korean_geography-q12",
+            "2027-p4-korean_geography-q13",
+            "2027-p4-korean_geography-q14",
+            "2027-p4-korean_geography-q15",
+            "2027-p4-korean_geography-q16",
+            "2027-p4-korean_geography-q17",
+            "2027-p4-korean_geography-q18",
+            "2027-p4-korean_geography-q19",
+            "2027-p4-korean_geography-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "35d414314763ffc8de561182f831addc8dee511c3b2d6d8d6733fa9dd7e8183e",
+            "11cd57f7d40ae7f4a65afd9630ad80ccd8862cfe6ba68977386708dcf917f337",
+            "1f5b17b4c2b1cb0b523ca5cc8c052fd6730e9e3c4b8d68d77292c9153b0b8334",
+            "e6d71f28dc331c5d71917cd8cd6fcf93dbdaf827257c0f6f3328670b1d9c7d7b"
+          ],
+          "usage": {},
+          "time_seconds": 602.244,
+          "thread_id": "f2cf6f68-4577-4548-ae22-4bde263c1682",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T05:45:26.271Z"
+        },
+        {
+          "iteration": 1,
+          "started_at": "2026-12-10T11:52:15.069Z",
+          "question_ids": [
+            "2027-p4-korean_geography-q01",
+            "2027-p4-korean_geography-q02",
+            "2027-p4-korean_geography-q03",
+            "2027-p4-korean_geography-q04",
+            "2027-p4-korean_geography-q05",
+            "2027-p4-korean_geography-q06",
+            "2027-p4-korean_geography-q07",
+            "2027-p4-korean_geography-q08",
+            "2027-p4-korean_geography-q09",
+            "2027-p4-korean_geography-q10",
+            "2027-p4-korean_geography-q11",
+            "2027-p4-korean_geography-q12",
+            "2027-p4-korean_geography-q13",
+            "2027-p4-korean_geography-q14",
+            "2027-p4-korean_geography-q15",
+            "2027-p4-korean_geography-q16",
+            "2027-p4-korean_geography-q17",
+            "2027-p4-korean_geography-q18",
+            "2027-p4-korean_geography-q19",
+            "2027-p4-korean_geography-q20"
+          ],
+          "user_retry": 3,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "35d414314763ffc8de561182f831addc8dee511c3b2d6d8d6733fa9dd7e8183e",
+            "11cd57f7d40ae7f4a65afd9630ad80ccd8862cfe6ba68977386708dcf917f337",
+            "1f5b17b4c2b1cb0b523ca5cc8c052fd6730e9e3c4b8d68d77292c9153b0b8334",
+            "e6d71f28dc331c5d71917cd8cd6fcf93dbdaf827257c0f6f3328670b1d9c7d7b"
+          ],
+          "usage": {},
+          "time_seconds": 1800.074,
+          "thread_id": "5b180ef7-b85c-46fa-8353-bc498fed5806",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-10T12:22:15.143Z"
+        },
+        {
+          "iteration": 2,
+          "started_at": "2026-12-10T12:22:15.754Z",
+          "question_ids": [
+            "2027-p4-korean_geography-q01",
+            "2027-p4-korean_geography-q02",
+            "2027-p4-korean_geography-q03",
+            "2027-p4-korean_geography-q04",
+            "2027-p4-korean_geography-q05",
+            "2027-p4-korean_geography-q06",
+            "2027-p4-korean_geography-q07",
+            "2027-p4-korean_geography-q08",
+            "2027-p4-korean_geography-q09",
+            "2027-p4-korean_geography-q10",
+            "2027-p4-korean_geography-q11",
+            "2027-p4-korean_geography-q12",
+            "2027-p4-korean_geography-q13",
+            "2027-p4-korean_geography-q14",
+            "2027-p4-korean_geography-q15",
+            "2027-p4-korean_geography-q16",
+            "2027-p4-korean_geography-q17",
+            "2027-p4-korean_geography-q18",
+            "2027-p4-korean_geography-q19",
+            "2027-p4-korean_geography-q20"
+          ],
+          "user_retry": 3,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "35d414314763ffc8de561182f831addc8dee511c3b2d6d8d6733fa9dd7e8183e",
+            "11cd57f7d40ae7f4a65afd9630ad80ccd8862cfe6ba68977386708dcf917f337",
+            "1f5b17b4c2b1cb0b523ca5cc8c052fd6730e9e3c4b8d68d77292c9153b0b8334",
+            "e6d71f28dc331c5d71917cd8cd6fcf93dbdaf827257c0f6f3328670b1d9c7d7b"
+          ],
+          "usage": {},
+          "time_seconds": 1804.044,
+          "thread_id": "d3045475-de0d-483d-a1ce-de5d13f7d032",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-10T12:52:19.798Z"
+        },
+        {
+          "iteration": 3,
+          "started_at": "2026-12-10T12:52:20.025Z",
+          "question_ids": [
+            "2027-p4-korean_geography-q01",
+            "2027-p4-korean_geography-q02",
+            "2027-p4-korean_geography-q03",
+            "2027-p4-korean_geography-q04",
+            "2027-p4-korean_geography-q05",
+            "2027-p4-korean_geography-q06",
+            "2027-p4-korean_geography-q07",
+            "2027-p4-korean_geography-q08",
+            "2027-p4-korean_geography-q09",
+            "2027-p4-korean_geography-q10",
+            "2027-p4-korean_geography-q11",
+            "2027-p4-korean_geography-q12",
+            "2027-p4-korean_geography-q13",
+            "2027-p4-korean_geography-q14",
+            "2027-p4-korean_geography-q15",
+            "2027-p4-korean_geography-q16",
+            "2027-p4-korean_geography-q17",
+            "2027-p4-korean_geography-q18",
+            "2027-p4-korean_geography-q19",
+            "2027-p4-korean_geography-q20"
+          ],
+          "user_retry": 3,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "35d414314763ffc8de561182f831addc8dee511c3b2d6d8d6733fa9dd7e8183e",
+            "11cd57f7d40ae7f4a65afd9630ad80ccd8862cfe6ba68977386708dcf917f337",
+            "1f5b17b4c2b1cb0b523ca5cc8c052fd6730e9e3c4b8d68d77292c9153b0b8334",
+            "e6d71f28dc331c5d71917cd8cd6fcf93dbdaf827257c0f6f3328670b1d9c7d7b"
+          ],
+          "usage": {},
+          "time_seconds": 1802.033,
+          "thread_id": "8e451910-ddcd-4ce5-b5c6-e2a8caeb5ec9",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-10T13:22:22.058Z"
+        }
+      ]
+    },
+    "2027-p4-world_geography": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T03:06:45.075Z",
+          "question_ids": [
+            "2027-p4-world_geography-q01",
+            "2027-p4-world_geography-q02",
+            "2027-p4-world_geography-q03",
+            "2027-p4-world_geography-q04",
+            "2027-p4-world_geography-q05",
+            "2027-p4-world_geography-q06",
+            "2027-p4-world_geography-q07",
+            "2027-p4-world_geography-q08",
+            "2027-p4-world_geography-q09",
+            "2027-p4-world_geography-q10",
+            "2027-p4-world_geography-q11",
+            "2027-p4-world_geography-q12",
+            "2027-p4-world_geography-q13",
+            "2027-p4-world_geography-q14",
+            "2027-p4-world_geography-q15",
+            "2027-p4-world_geography-q16",
+            "2027-p4-world_geography-q17",
+            "2027-p4-world_geography-q18",
+            "2027-p4-world_geography-q19",
+            "2027-p4-world_geography-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "11ca51cc24c818ae4b497eac981586d5020e3e893fedfbb894d7b565eeecb801",
+            "7304e5ebb93d3edfef4e1653d48e6caa3e462da319fa5f2b8604ca44919addb0",
+            "4f42f1c1a25f471fa5f8309975ecd518af99f84ed65f37072775de1401a1b1a3",
+            "f1cb6aec221bef387dda8e16129d1b5803110d56e2c2874dc3c4dbffdfa39c78"
+          ],
+          "usage": {},
+          "time_seconds": 602.262,
+          "thread_id": "bed640dd-b775-4529-91b1-77ca59e1499d",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T03:16:47.337Z"
+        },
+        {
+          "iteration": 2,
+          "started_at": "2026-12-05T04:25:06.538Z",
+          "question_ids": [
+            "2027-p4-world_geography-q01",
+            "2027-p4-world_geography-q02",
+            "2027-p4-world_geography-q03",
+            "2027-p4-world_geography-q04",
+            "2027-p4-world_geography-q05",
+            "2027-p4-world_geography-q06",
+            "2027-p4-world_geography-q07",
+            "2027-p4-world_geography-q08",
+            "2027-p4-world_geography-q09",
+            "2027-p4-world_geography-q10",
+            "2027-p4-world_geography-q11",
+            "2027-p4-world_geography-q12",
+            "2027-p4-world_geography-q13",
+            "2027-p4-world_geography-q14",
+            "2027-p4-world_geography-q15",
+            "2027-p4-world_geography-q16",
+            "2027-p4-world_geography-q17",
+            "2027-p4-world_geography-q18",
+            "2027-p4-world_geography-q19",
+            "2027-p4-world_geography-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "11ca51cc24c818ae4b497eac981586d5020e3e893fedfbb894d7b565eeecb801",
+            "7304e5ebb93d3edfef4e1653d48e6caa3e462da319fa5f2b8604ca44919addb0",
+            "4f42f1c1a25f471fa5f8309975ecd518af99f84ed65f37072775de1401a1b1a3",
+            "f1cb6aec221bef387dda8e16129d1b5803110d56e2c2874dc3c4dbffdfa39c78"
+          ],
+          "usage": {},
+          "time_seconds": 602.045,
+          "thread_id": "8f498117-6bf0-4120-baec-a26625002fb0",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T04:35:08.583Z"
+        },
+        {
+          "iteration": 3,
+          "started_at": "2026-12-05T05:35:24.214Z",
+          "question_ids": [
+            "2027-p4-world_geography-q01",
+            "2027-p4-world_geography-q02",
+            "2027-p4-world_geography-q03",
+            "2027-p4-world_geography-q04",
+            "2027-p4-world_geography-q05",
+            "2027-p4-world_geography-q06",
+            "2027-p4-world_geography-q07",
+            "2027-p4-world_geography-q08",
+            "2027-p4-world_geography-q09",
+            "2027-p4-world_geography-q10",
+            "2027-p4-world_geography-q11",
+            "2027-p4-world_geography-q12",
+            "2027-p4-world_geography-q13",
+            "2027-p4-world_geography-q14",
+            "2027-p4-world_geography-q15",
+            "2027-p4-world_geography-q16",
+            "2027-p4-world_geography-q17",
+            "2027-p4-world_geography-q18",
+            "2027-p4-world_geography-q19",
+            "2027-p4-world_geography-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "11ca51cc24c818ae4b497eac981586d5020e3e893fedfbb894d7b565eeecb801",
+            "7304e5ebb93d3edfef4e1653d48e6caa3e462da319fa5f2b8604ca44919addb0",
+            "4f42f1c1a25f471fa5f8309975ecd518af99f84ed65f37072775de1401a1b1a3",
+            "f1cb6aec221bef387dda8e16129d1b5803110d56e2c2874dc3c4dbffdfa39c78"
+          ],
+          "usage": {},
+          "time_seconds": 602.026,
+          "thread_id": "c7edcbfc-96a8-47b7-80ce-7a8ba1d7820f",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T05:45:26.240Z"
+        },
+        {
+          "iteration": 1,
+          "started_at": "2026-12-10T13:22:23.279Z",
+          "question_ids": [
+            "2027-p4-world_geography-q01",
+            "2027-p4-world_geography-q02",
+            "2027-p4-world_geography-q03",
+            "2027-p4-world_geography-q04",
+            "2027-p4-world_geography-q05",
+            "2027-p4-world_geography-q06",
+            "2027-p4-world_geography-q07",
+            "2027-p4-world_geography-q08",
+            "2027-p4-world_geography-q09",
+            "2027-p4-world_geography-q10",
+            "2027-p4-world_geography-q11",
+            "2027-p4-world_geography-q12",
+            "2027-p4-world_geography-q13",
+            "2027-p4-world_geography-q14",
+            "2027-p4-world_geography-q15",
+            "2027-p4-world_geography-q16",
+            "2027-p4-world_geography-q17",
+            "2027-p4-world_geography-q18",
+            "2027-p4-world_geography-q19",
+            "2027-p4-world_geography-q20"
+          ],
+          "user_retry": 4,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "11ca51cc24c818ae4b497eac981586d5020e3e893fedfbb894d7b565eeecb801",
+            "7304e5ebb93d3edfef4e1653d48e6caa3e462da319fa5f2b8604ca44919addb0",
+            "4f42f1c1a25f471fa5f8309975ecd518af99f84ed65f37072775de1401a1b1a3",
+            "f1cb6aec221bef387dda8e16129d1b5803110d56e2c2874dc3c4dbffdfa39c78"
+          ],
+          "usage": {},
+          "time_seconds": 1802.04,
+          "thread_id": "179311d8-b34c-4b39-b4f5-254c9f6dbe87",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-10T13:52:25.319Z"
+        },
+        {
+          "iteration": 2,
+          "started_at": "2026-12-10T13:52:25.727Z",
+          "question_ids": [
+            "2027-p4-world_geography-q01",
+            "2027-p4-world_geography-q02",
+            "2027-p4-world_geography-q03",
+            "2027-p4-world_geography-q04",
+            "2027-p4-world_geography-q05",
+            "2027-p4-world_geography-q06",
+            "2027-p4-world_geography-q07",
+            "2027-p4-world_geography-q08",
+            "2027-p4-world_geography-q09",
+            "2027-p4-world_geography-q10",
+            "2027-p4-world_geography-q11",
+            "2027-p4-world_geography-q12",
+            "2027-p4-world_geography-q13",
+            "2027-p4-world_geography-q14",
+            "2027-p4-world_geography-q15",
+            "2027-p4-world_geography-q16",
+            "2027-p4-world_geography-q17",
+            "2027-p4-world_geography-q18",
+            "2027-p4-world_geography-q19",
+            "2027-p4-world_geography-q20"
+          ],
+          "user_retry": 4,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "11ca51cc24c818ae4b497eac981586d5020e3e893fedfbb894d7b565eeecb801",
+            "7304e5ebb93d3edfef4e1653d48e6caa3e462da319fa5f2b8604ca44919addb0",
+            "4f42f1c1a25f471fa5f8309975ecd518af99f84ed65f37072775de1401a1b1a3",
+            "f1cb6aec221bef387dda8e16129d1b5803110d56e2c2874dc3c4dbffdfa39c78"
+          ],
+          "usage": {},
+          "time_seconds": 718.151,
+          "thread_id": "ad905bd8-e04c-4294-9aa7-4120ebc3f011",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-10T14:04:23.878Z"
+        }
+      ]
+    },
+    "2027-p4-east_asian_history": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T03:06:45.291Z",
+          "question_ids": [
+            "2027-p4-east_asian_history-q01",
+            "2027-p4-east_asian_history-q02",
+            "2027-p4-east_asian_history-q03",
+            "2027-p4-east_asian_history-q04",
+            "2027-p4-east_asian_history-q05",
+            "2027-p4-east_asian_history-q06",
+            "2027-p4-east_asian_history-q07",
+            "2027-p4-east_asian_history-q08",
+            "2027-p4-east_asian_history-q09",
+            "2027-p4-east_asian_history-q10",
+            "2027-p4-east_asian_history-q11",
+            "2027-p4-east_asian_history-q12",
+            "2027-p4-east_asian_history-q13",
+            "2027-p4-east_asian_history-q14",
+            "2027-p4-east_asian_history-q15",
+            "2027-p4-east_asian_history-q16",
+            "2027-p4-east_asian_history-q17",
+            "2027-p4-east_asian_history-q18",
+            "2027-p4-east_asian_history-q19",
+            "2027-p4-east_asian_history-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "c99336225f8dec61caa660704836290dc2947e058c53933d2adc9c938cf34198",
+            "426311fb87661b1145143dea633cb7b99248c35fadde78038a81b773bcaec943",
+            "380bf5641c98cc69c02820f06244abbc86a93a309c94420025b8be15e9b2802c",
+            "b21bb6779d15793ba2ab6e2dd12e2e7c4a2f7ce95607cb45b72f6c9068e9f7be"
+          ],
+          "usage": {
+            "input_tokens": 25352,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 21692,
+            "output_tokens": 99782,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 422.78,
+          "thread_id": "7dd3c76f-3bb9-4169-957a-ae677e9efd8b",
+          "status": "completed",
+          "estimated_cost_usd": 0.054536629999999996,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-east_asian_history-q01\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"(가)는 일본 열도에서 출토된 불꽃형 입구와 소용돌이 문양, 새끼줄 무늬가 특징인 조몬 토기다. 따라서 ①이 적절하다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-east_asian_history-q02\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"(가)는 흉노(선우 두만·묵특), (나)는 진(육국 멸망), (다)는 한(백등산 포위)이다. 흉노가 좌현왕과 우현왕을 두었다는 ②만 옳다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-east_asian_history-q03\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"(가)는 압록강 중류에서 건국한 고구려, (나)는 고구려 멸망 후 귀순한 대상인 당이다. 당은 화번공주를 보내 화친 정책을 펼쳤으므로 ③이 옳다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-east_asian_history-q04\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"포로로 일본에 있던 강항이 후지와라 세이카를 도와 주자학을 전수했다는 내용이다. 두 사람의 협력으로 『사서오경왜훈』이 집필되었으므로 ④가 적절하다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-east_asian_history-q05\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"(가)는 태조 아골타의 금, (나)는 천조제가 사로잡힌 요이다. 금의 통치 제도인 맹안·모극제를 운영했다는 ①이 옳다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-east_asian_history-q06\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"평성에서 뤄양으로 천도한 황제는 북위 효문제이므로 '우리 나라'는 북위다. 효문제는 호족과 한족의 융합을 추진한 한화 정책을 펼쳤다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-east_asian_history-q07\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"적산 법화원, 우타이산 순례, 실담 학습 내용으로 보아 대사는 일본 승려 엔닌이다. 그는 귀국 후 『입당구법순례행기』를 저술했다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-east_asian_history-q08\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"80여 년은 1757~1842년이다. 덴메이 대기근(1782~88)과 백련교 반란(1796~1804)은 이 기간에 해당하고, 하멜의 제주도 표착(1653)은 해당하지 않는다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-east_asian_history-q09\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"료안 게이고의 연령(1425년생)과 사건 연도를 맞추면 (가)는 1467년경이다. 이때 오닌의 난이 발발했으므로 ①이 적절하다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-east_asian_history-q10\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"(가)는 선양 천도·영원성 공격 실패로 보아 후금, (나)는 명이다. 후금의 국호 변경(청, 1636)과 명의 정화 함대 파견(ㄷ)은 옳지만, 명을 멸망시킨 것은 청(1644)이므로 ㄱ은 제외되고 명은 일본 원정을 하지 않았으므로 ㄹ도 제외된다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-east_asian_history-q11\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"풍설서가 제출된 간세이 연간의 에도 막부 시기다. 한국 판소리 유행(ㄱ)과 중국 고증학 발전(ㄴ)은 이 시기에 해당하고, 윈강 석굴 대불(ㄷ)과 가나 문자 제작(ㄹ)은 그보다 앞선 시기다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-east_asian_history-q12\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"신정부 수립(1868) 9년 후인 1877년에 도쿄대학이 설립된 상황이다. 이 해에 가능한 모습은 중국에서 선교사가 포교하는 장면이며, 나머지는 1875·1890·1898년 등 다른 시기의 사건이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-east_asian_history-q13\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"'저들'은 1900년 산둥에서 일어난 의화단이며, 열강의 다구 포대 점령과 교회 파괴가 그 배경이다. 의화단은 '부청멸양'을 구호로 내걸었으므로 ①이 옳다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-east_asian_history-q14\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"정로대장군 서달이 1368년 원의 수도를 점령한 뒤, 이듬해 명의 수도인 난징에 성을 쌓았다는 내용이다. 13개 성문의 외성과 궁성 구조가 난징에 해당하므로 지도상 ㄹ이 옳다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-east_asian_history-q15\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"(가)는 1951년 체결된 미·일 안전보장 조약이다. 이 조약은 오키나와 등 일본 내 미군 주둔의 법적 근거가 되었으므로 ⑤가 옳다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-east_asian_history-q16\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"(가)는 1854년 미일 화친 조약, (나)는 1858년 미일 수호 통상 조약이므로 1854~1858년 사이의 모습을 고른다. 태평천국군 진압에 나선 한인 관료는 이 기간에 활동했다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-east_asian_history-q17\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"'나'는 쑨원이며, 공화정 선포(1912) 12년 후인 1924년의 북벌 출정 선언 자료다. 쑨원은 제1차 국·공 합작을 추진했으나, 난징 국민당 정부 수립(1927)과 카이로 회담(1943)은 그의 사후 일이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-east_asian_history-q18\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"(가)는 문화대혁명으로, 대약진 운동의 실패 이후 마오쩌둥이 권력을 회복하기 위해 전개한 운동이다. 따라서 대약진 운동 실패가 끼친 영향을 파악하는 활동이 적절하다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-east_asian_history-q19\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"(가)는 1931년 만주사변으로, 국제 연맹 제소와 소련·독일과의 외교 전략이 나타난다. 이 사변은 한국 독립군과 중국군의 한·중 연합 항일 전선이 형성되는 배경이 되었다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-east_asian_history-q20\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"(가)는 WTO 가입(2001)과 1992년 남순 강화를 겪은 중국, (나)는 도이머이(1986)의 베트남, (다)는 IMF 구제 금융(1997)과 1998년 마이너스 성장의 한국이다. 중국이 남순 강화로 개혁·개방을 가속화한 것은 옳다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 421.06,
+          "finished_at": "2026-12-05T03:13:48.071Z"
+        }
+      ]
+    },
+    "2027-p4-world_history": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T03:16:47.574Z",
+          "question_ids": [
+            "2027-p4-world_history-q01",
+            "2027-p4-world_history-q02",
+            "2027-p4-world_history-q03",
+            "2027-p4-world_history-q04",
+            "2027-p4-world_history-q05",
+            "2027-p4-world_history-q06",
+            "2027-p4-world_history-q07",
+            "2027-p4-world_history-q08",
+            "2027-p4-world_history-q09",
+            "2027-p4-world_history-q10",
+            "2027-p4-world_history-q11",
+            "2027-p4-world_history-q12",
+            "2027-p4-world_history-q13",
+            "2027-p4-world_history-q14",
+            "2027-p4-world_history-q15",
+            "2027-p4-world_history-q16",
+            "2027-p4-world_history-q17",
+            "2027-p4-world_history-q18",
+            "2027-p4-world_history-q19",
+            "2027-p4-world_history-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "8dd636e7116307532d5530d9a95ee839686eef37ee48e0e19275c01cd947052f",
+            "4fdff36de996bf85bcde91e1d6ce56f358e26b0b1df7c4b984eea79116aeb12e",
+            "2b5155b307137bb36695c37db0ab290d3a5f2bffa2fb3003d550682bbfa58d07",
+            "0660273949026ae253786b8f33af2a9ba17ad931022863ff1c3c6117ad268388"
+          ],
+          "usage": {
+            "input_tokens": 25112,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 21572,
+            "output_tokens": 59337,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 235.2,
+          "thread_id": "beacb5dd-7632-4f2f-bd49-2bc2447a24ac",
+          "status": "completed",
+          "estimated_cost_usd": 0.034278130000000004,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-world_history-q01\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"쐐기 문자와 티그리스·유프라테스 유역 유물로 보아 (가)는 메소포타미아 문명이다. 이 문명에서는 지구라트를 축조하였다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-world_history-q02\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"도량형과 화폐를 통일하고 장성 너머 북방 민족 정벌을 언급한 '짐'은 진시황이다. 진시황은 분서갱유를 단행하였다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-world_history-q03\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"고다이고 천황과 대립하며 교토에 막부를 연 (가)는 무로마치 막부이다. 전국(센고쿠) 시대는 무로마치 막부 시기인 15세기 후반에 전개되었다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-world_history-q04\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"아르타바누스를 무너뜨리고 세운 '우리 왕조'는 사산 왕조이다. 사산 왕조는 조로아스터교를 국교로 삼았다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-world_history-q05\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"카니슈카·후비슈카왕 재위 시기의 불상 기록으로 보아 (가)는 쿠샨 왕조이다. 쿠샨 왕조 때 간다라 미술 양식이 발달하였다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-world_history-q06\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"파르사(페르세폴리스)를 함락시키고 그 왕의 석관을 남긴 (가)는 마케도니아이다. 마케도니아의 알렉산드로스는 이소스 전투에서 페르시아군을 격파하였다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-world_history-q07\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"니코폴리스 전투와 앙카라에서 티무르군에 패배한 사건으로 보아 (가)는 오스만 제국이다. 오스만 제국은 예니체리를 창설하여 운영하였다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-world_history-q08\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"알바 공작, 종교 재판소, 네덜란드 독립운동으로 보아 (가)는 에스파냐이다. 에스파냐의 코르테스는 아즈텍의 테노치티틀란을 점령하였다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-world_history-q09\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"베이징을 점령하고 육유를 활용한 세조(순치제)의 사례로 보아 (가)는 청이다. 청은 1689년 러시아와 네르친스크 조약을 체결하였다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-world_history-q10\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"백합 문장을 취해 프랑스 왕이 되라는 제안과 아비뇽 교황청의 파문 언급으로 보아 (가)는 프랑스이다. 프랑스에서는 1358년 자크리의 난이 발생하였다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-world_history-q11\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"건륭(建隆) 연간부터의 조공과 태종·진종의 재위로 보아 (가)는 송이다. 송에서는 왕안석의 신법이 추진되었다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-world_history-q12\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"다히르 격파와 신드 장악, 사마르칸트 점령, 툴루즈 공격으로 보아 (가)는 우마이야 왕조이다. 우마이야 왕조는 아랍인을 우대하였고, 수도는 다마스쿠스였다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-world_history-q13\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"의회 해산과 헌법 위반에 항의한 파리 봉기로 보아 이 봉기는 1830년 7월 혁명이다. 이 혁명의 결과 루이 필리프가 즉위하였다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-world_history-q14\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"수도를 빼앗기고 해외 식민지 자원으로 전쟁을 이어간 자유 프랑스의 브라자빌 회의이므로 제2차 세계대전이다. 이 시기에 전후 처리 원칙을 담은 대서양 헌장이 발표되었다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-world_history-q15\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"(가)는 영국, (나)는 프랑스, (다)는 에스파냐이다. 에스파냐는 1898년 미국과의 전쟁에서 필리핀 지배권을 두고 맞섰다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-world_history-q16\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"동인도 회사 특혜에 대한 식민지의 저항 이후에도 탄압이 이어져 대륙 회의가 열렸다. 따라서 (가)에는 보스턴 차 사건이 들어간다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-world_history-q17\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"영국의 협조 단체로 설립되었으나 뱅골 분할령 이후 반영 운동의 중심이 된 (가)는 인도 국민회의이다. 인도 국민회의는 스와라지와 스와데시를 강령으로 채택하였다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-world_history-q18\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"(가)는 브레스트리톱스크 강화 후 서부 전선에 집중한 독일이고, (나)는 전후 알자스·로렌을 되찾은 프랑스이다. 프랑스는 영국·러시아와 3국 협상을 결성하였다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-world_history-q19\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"바웬사가 이끈 자유 노조 '연대'의 총파업과 공산 체제의 균열로 보아 (가)는 폴란드이다. 폴란드는 1939년 독일의 침공을 받았다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-world_history-q20\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"티토의 초청으로 열린 베오그라드 비동맹 회의이다. 아프리카·아시아 신생 독립국이 참여했으므로 제3 세계의 등장 배경을 탐구하는 것이 적절하다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 233.628,
+          "finished_at": "2026-12-05T03:20:42.774Z"
+        }
+      ]
+    },
+    "2027-p4-economics": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T03:16:47.747Z",
+          "question_ids": [
+            "2027-p4-economics-q01",
+            "2027-p4-economics-q02",
+            "2027-p4-economics-q03",
+            "2027-p4-economics-q04",
+            "2027-p4-economics-q05",
+            "2027-p4-economics-q06",
+            "2027-p4-economics-q07",
+            "2027-p4-economics-q08",
+            "2027-p4-economics-q09",
+            "2027-p4-economics-q10",
+            "2027-p4-economics-q11",
+            "2027-p4-economics-q12",
+            "2027-p4-economics-q13",
+            "2027-p4-economics-q14",
+            "2027-p4-economics-q15",
+            "2027-p4-economics-q16",
+            "2027-p4-economics-q17",
+            "2027-p4-economics-q18",
+            "2027-p4-economics-q19",
+            "2027-p4-economics-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "77ce67202d5bec0550175f9e665c8b55ac862aff53429fe70fd8d75dd1288760",
+            "1ae99088f8e3dadfb61691a29ff455323af0506db10fa89d96cd55780cacceb9",
+            "5ea964cbe9e1176a957d46143a63147d8f4a4ee8185be3de1fde35d1cf705c88",
+            "53775df76a56a281d37db29c2abaa8993e80468308ca4240a20fe423dcaae633"
+          ],
+          "usage": {
+            "input_tokens": 25031,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 21531,
+            "output_tokens": 125349,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 483.569,
+          "thread_id": "f777cba6-9aa5-4075-b1d9-2e1c01903d6d",
+          "status": "completed",
+          "estimated_cost_usd": 0.06727193000000001,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-economics-q01\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"A는 생산 요소를 공급하는 가계, B는 생산물을 생산하는 기업이다. 기업 B는 생산 요소 시장의 수요자이므로 ②가 옳다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-economics-q02\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"A는 계획 경제, B는 시장 경제 체제이다. 시장 경제에서는 경제 주체의 사적 이익 추구를 중시하므로 ②가 옳다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-economics-q03\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"사회적 최적 거래량은 60개, 정책 전 시장 균형 거래량은 70개이므로 10개 차이가 나 ㄹ이 옳다. 세금은 1개당 10달러이므로 ㄴ도 옳고, 외부 효과는 부정적이며 정책 후 시장 가격은 50달러이므로 ㄱ과 ㄷ은 틀리다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-economics-q04\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"E에서 A로의 이동은 거래량이 같고 가격이 오르므로 수요 증가와 공급 감소가 결합된 것이어서 (가)에 '증가'가 들어갈 수 있다. B는 생산자의 미래 가격 하락 예상과 Y재 가격 상승에 따른 X재 수요 감소로 나타나므로 Y재는 보완재이고, C는 Z재 가격 하락에 따른 수요 감소이므로 Z재는 대체재이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-economics-q05\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"갑의 순편익은 B 유지 시 18, A 선택 시 12+(나), C 선택 시 11+0.35×(가)이다. (가)<10이고 (나)>6이면 A가 최선이고, (가)>20이면 C가 B보다 커서 B를 취소하며, (나)=9이고 (가)=30이면 C(21.5)가 A(21)보다 커서 세 보기 모두 옳다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-economics-q06\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"창고 1~5개일 때 이윤은 각각 120, 180, 250, 200, 90이므로 창고 3개에서 이윤이 최대이다. 이때 배송 기사는 900÷90=10명으로 ④가 옳고, 나머지는 기사 수 변화, 총비용 증가분, 3→4개 이윤 변화, 총수입 최대와 이윤 최대의 불일치 때문에 틀리다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-economics-q07\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"t기에 정부는 감세로 총수요를 늘려 고용 증가를 우선했고, 중앙은행은 국채 매각으로 통화량을 줄였다. t+1기 중앙은행의 국채 매입은 통화량을 늘리므로 ⑤가 옳다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-economics-q08\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"처분 가능 소득은 소득에서 비소비 지출(사회 보험료, 대출 이자)을 뺀 것이므로, 10월 변화는 소득 +20에서 비소비 지출 −5를 뺀 +25이다. 재산 소득은 +10이며, ㉠과 ㉡ 실행 시 소비 지출과 처분 가능 소득이 변하므로 ③, ④, ⑤는 틀리다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-economics-q09\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"(가)에서는 거래량 40, 생산자 가격 40이므로 생산자 잉여가 800으로 350 증가해 ①은 틀리다. (나)는 세수 400, 소비 지출 800이고 (다)는 거래량 20, 가격 20이므로 소비 지출 400이어서 소비 지출은 2배가 되어 ⑤가 옳다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-economics-q10\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"지불 용의 금액 이상인 소비자 수와 최소 요구 금액 이하인 생산자 수를 기준으로 하면 t기 균형 가격은 300 초과 500 미만, 거래량은 2개이므로 ①, ②, ⑤는 틀리다. t+1기에 가격 500, 거래량 3이 되려면 무의 지불 용의 금액은 500 이상, E의 최소 요구 금액은 500 초과여야 하며, 이때 소비자 잉여는 200 이상이므로 ③이 옳다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-economics-q11\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"올해 참가율 70%, 실업률 10%이므로 실업자는 90만에서 70만으로 20만 줄고, 취업자는 660만에서 630만으로 30만 줄며, 비경제 활동 인구는 50만 늘어난다. 실업률이 하락하고 참가율이 같으면 고용률이 상승하므로 (가)에 '고용률은 상승'이 들어갈 수 있고, ㉠의 구직 단념자는 실업자가 아니다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-economics-q12\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"A는 예금자 보호를 받는 정기 예금, B는 이자와 시세 차익을 기대하는 채권, C는 배당을 기대하는 주식이다. 을은 주식(C)에 60%로 가장 많이 투자했으므로 ⑤가 옳다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-economics-q13\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"2022년 실질 GDP가 기준 연도와 같다는 조건과 명목 성장률이 물가 상승률과 경제 성장률의 결합이라는 관계를 맞추면 A는 경제 성장률(㉠=−20), B는 물가 상승률, C는 명목 GDP 변화율이다. 따라서 2023년 물가 상승률은 −25%로 음수이므로 ③이 옳다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-economics-q14\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"자료 2를 반영하면 상품 수지 −5, 서비스 수지 +5, 본원 소득 수지 −5, 이전 소득 수지 −10이므로 경상 수지는 −15억 달러(적자)이다. 경상 수지 적자는 외화 순유출을 뜻하여 통화량 감소 요인이므로 ③이 옳고, 나머지는 모두 틀리다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-economics-q15\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"B 기업 판매 수입 800이 가계 소비와 정부 지출로 쓰이므로 정부 지출 200, 소비 600이다. 투자는 ㉠=400, 순수출은 1,400−1,200=200이므로 수입 ㉡은 200이다. 따라서 투자가 순수출보다 200 크고(ㄴ), 소비 비중은 약 42.9%로 40% 이상이므로(ㄹ) 옳고, ㉠은 ㉡의 2배이며(ㄱ), A·C 부가가치 합 800은 GDP의 약 57%이므로(ㄷ) 틀리다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-economics-q16\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"㉠은 미국 달러화 대비 갑국 통화의 가치 하락, 즉 환율 상승을 뜻하므로 ①이 옳다. ②는 을국 통화 수요 증가, ③은 을국 통화 가치 하락으로 학부모 부담 감소, ⑤는 ㉠이 수출 가격 경쟁력을 높이는 요인이므로 틀리고, ④는 달러 선호 강화에 따른 가치 하락과 맞지 않아 틀리다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-economics-q17\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"(가)는 물가 상승과 성장 하락의 조합으로 갑국의 총공급 감소에 해당하고, (나)는 물가와 성장이 함께 오르는 을국의 총수요 증가에 해당하므로 ㄱ과 ㄴ이 옳다. 갑국은 비용 인상 인플레이션이므로 수요 견인 인플레이션이 아니고, 을국은 스태그플레이션이 아니므로 ㄷ과 ㄹ은 틀리다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-economics-q18\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"상황 1에서 갑의 수익은 180, 을의 수익은 30으로 6배이고, 상황 2에서 갑은 20%, 을은 30%이다. t+1년 자산 최솟값은 갑이 상황 3의 150, 을이 상황 3의 270이어서 차이가 120만 원이므로 ④가 옳다. 상황 1의 자산 차이는 150만 원이어서 ⑤는 틀리다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-economics-q19\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"무역 전 균형 거래량 30만 개와 자료의 수입량을 이용해 국내 수요와 공급을 구하면, t+1기 보조금 지급 후 국내 생산은 30만 개, 수입은 20만 개가 된다. t+2기 관세 부과로 수입이 32만 개가 되려면 관세는 1개당 2달러이므로 관세 수입은 64만 달러로 ③이 옳다.\",\"abstain_reason\":null},{\"question_id\":\"2027-p4-economics-q20\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"교역 전후 기회비용 변화를 이용하면 갑의 교환 전 X재 기회비용은 Y재 1.5개, 을은 0.5개, 교역 조건은 1.2이다. 을이 X재에, 갑이 Y재에 완전 특화하면 ㉠=30, ㉡=50이고, X재 1개 생산에 필요한 노동은 갑이 을의 2배이므로 ②가 옳다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 482.139,
+          "finished_at": "2026-12-05T03:24:51.316Z"
+        }
+      ]
+    },
+    "2027-p4-politics_law": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T03:24:51.523Z",
+          "question_ids": [
+            "2027-p4-politics_law-q01",
+            "2027-p4-politics_law-q02",
+            "2027-p4-politics_law-q03",
+            "2027-p4-politics_law-q04",
+            "2027-p4-politics_law-q05",
+            "2027-p4-politics_law-q06",
+            "2027-p4-politics_law-q07",
+            "2027-p4-politics_law-q08",
+            "2027-p4-politics_law-q09",
+            "2027-p4-politics_law-q10",
+            "2027-p4-politics_law-q11",
+            "2027-p4-politics_law-q12",
+            "2027-p4-politics_law-q13",
+            "2027-p4-politics_law-q14",
+            "2027-p4-politics_law-q15",
+            "2027-p4-politics_law-q16",
+            "2027-p4-politics_law-q17",
+            "2027-p4-politics_law-q18",
+            "2027-p4-politics_law-q19",
+            "2027-p4-politics_law-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "558891c08cb3f6bef45bfec3b85f2ce2a620415f9c3c80561bbe8819bda54807",
+            "bfac7d8293624896eb602efe96ea0a4293cdbf1decd44f668a5f8e9f39640d23",
+            "1cfc4370a1d61394dccf6920ed0a4e32f88139f046a8f4081d534111c0a85dd9",
+            "6f07b500cd60b68934c2e2f22ba185cccbcc6aa31f6544a38b34a86ff76d96bb"
+          ],
+          "usage": {},
+          "time_seconds": 602.224,
+          "thread_id": "3447debc-8d7d-449b-8540-3fb9eb606bbe",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T03:34:53.747Z"
+        },
+        {
+          "iteration": 2,
+          "started_at": "2026-12-05T04:35:08.819Z",
+          "question_ids": [
+            "2027-p4-politics_law-q01",
+            "2027-p4-politics_law-q02",
+            "2027-p4-politics_law-q03",
+            "2027-p4-politics_law-q04",
+            "2027-p4-politics_law-q05",
+            "2027-p4-politics_law-q06",
+            "2027-p4-politics_law-q07",
+            "2027-p4-politics_law-q08",
+            "2027-p4-politics_law-q09",
+            "2027-p4-politics_law-q10",
+            "2027-p4-politics_law-q11",
+            "2027-p4-politics_law-q12",
+            "2027-p4-politics_law-q13",
+            "2027-p4-politics_law-q14",
+            "2027-p4-politics_law-q15",
+            "2027-p4-politics_law-q16",
+            "2027-p4-politics_law-q17",
+            "2027-p4-politics_law-q18",
+            "2027-p4-politics_law-q19",
+            "2027-p4-politics_law-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "558891c08cb3f6bef45bfec3b85f2ce2a620415f9c3c80561bbe8819bda54807",
+            "bfac7d8293624896eb602efe96ea0a4293cdbf1decd44f668a5f8e9f39640d23",
+            "1cfc4370a1d61394dccf6920ed0a4e32f88139f046a8f4081d534111c0a85dd9",
+            "6f07b500cd60b68934c2e2f22ba185cccbcc6aa31f6544a38b34a86ff76d96bb"
+          ],
+          "usage": {},
+          "time_seconds": 602.23,
+          "thread_id": "ce78039e-34fb-4936-aa7f-ca49084871d8",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T04:45:11.049Z"
+        },
+        {
+          "iteration": 3,
+          "started_at": "2026-12-05T05:45:26.540Z",
+          "question_ids": [
+            "2027-p4-politics_law-q01",
+            "2027-p4-politics_law-q02",
+            "2027-p4-politics_law-q03",
+            "2027-p4-politics_law-q04",
+            "2027-p4-politics_law-q05",
+            "2027-p4-politics_law-q06",
+            "2027-p4-politics_law-q07",
+            "2027-p4-politics_law-q08",
+            "2027-p4-politics_law-q09",
+            "2027-p4-politics_law-q10",
+            "2027-p4-politics_law-q11",
+            "2027-p4-politics_law-q12",
+            "2027-p4-politics_law-q13",
+            "2027-p4-politics_law-q14",
+            "2027-p4-politics_law-q15",
+            "2027-p4-politics_law-q16",
+            "2027-p4-politics_law-q17",
+            "2027-p4-politics_law-q18",
+            "2027-p4-politics_law-q19",
+            "2027-p4-politics_law-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "558891c08cb3f6bef45bfec3b85f2ce2a620415f9c3c80561bbe8819bda54807",
+            "bfac7d8293624896eb602efe96ea0a4293cdbf1decd44f668a5f8e9f39640d23",
+            "1cfc4370a1d61394dccf6920ed0a4e32f88139f046a8f4081d534111c0a85dd9",
+            "6f07b500cd60b68934c2e2f22ba185cccbcc6aa31f6544a38b34a86ff76d96bb"
+          ],
+          "usage": {},
+          "time_seconds": 602.275,
+          "thread_id": "96a08f33-96b5-46c9-872f-4ebab4ed90eb",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T05:55:28.815Z"
+        }
+      ]
+    },
+    "2027-p4-society_culture": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T03:24:51.710Z",
+          "question_ids": [
+            "2027-p4-society_culture-q01",
+            "2027-p4-society_culture-q02",
+            "2027-p4-society_culture-q03",
+            "2027-p4-society_culture-q04",
+            "2027-p4-society_culture-q05",
+            "2027-p4-society_culture-q06",
+            "2027-p4-society_culture-q07",
+            "2027-p4-society_culture-q08",
+            "2027-p4-society_culture-q09",
+            "2027-p4-society_culture-q10",
+            "2027-p4-society_culture-q11",
+            "2027-p4-society_culture-q12",
+            "2027-p4-society_culture-q13",
+            "2027-p4-society_culture-q14",
+            "2027-p4-society_culture-q15",
+            "2027-p4-society_culture-q16",
+            "2027-p4-society_culture-q17",
+            "2027-p4-society_culture-q18",
+            "2027-p4-society_culture-q19",
+            "2027-p4-society_culture-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "e944cbf2fb42fa7e17c07109d9cea56367a3a7ae4be328799c8ac0006a96418e",
+            "56f6c0a103bc72959207c4ae4d47623e5a9ec298b532d2ca1ae8182d60fc4e7b",
+            "9d250c154d6bc1ea6ac41092f3cbfe4299343281e3533b94c6ae8aceb55573b4",
+            "8ddb3e1972b9ffa2961a00dd428cf5f837477cc491d34dc1ff3ebd9c3f7912a7"
+          ],
+          "usage": {},
+          "time_seconds": 602.046,
+          "thread_id": "e29ca311-5732-4783-86f3-5f7fea50eaf9",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T03:34:53.756Z"
+        },
+        {
+          "iteration": 2,
+          "started_at": "2026-12-05T04:35:09.011Z",
+          "question_ids": [
+            "2027-p4-society_culture-q01",
+            "2027-p4-society_culture-q02",
+            "2027-p4-society_culture-q03",
+            "2027-p4-society_culture-q04",
+            "2027-p4-society_culture-q05",
+            "2027-p4-society_culture-q06",
+            "2027-p4-society_culture-q07",
+            "2027-p4-society_culture-q08",
+            "2027-p4-society_culture-q09",
+            "2027-p4-society_culture-q10",
+            "2027-p4-society_culture-q11",
+            "2027-p4-society_culture-q12",
+            "2027-p4-society_culture-q13",
+            "2027-p4-society_culture-q14",
+            "2027-p4-society_culture-q15",
+            "2027-p4-society_culture-q16",
+            "2027-p4-society_culture-q17",
+            "2027-p4-society_culture-q18",
+            "2027-p4-society_culture-q19",
+            "2027-p4-society_culture-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "e944cbf2fb42fa7e17c07109d9cea56367a3a7ae4be328799c8ac0006a96418e",
+            "56f6c0a103bc72959207c4ae4d47623e5a9ec298b532d2ca1ae8182d60fc4e7b",
+            "9d250c154d6bc1ea6ac41092f3cbfe4299343281e3533b94c6ae8aceb55573b4",
+            "8ddb3e1972b9ffa2961a00dd428cf5f837477cc491d34dc1ff3ebd9c3f7912a7"
+          ],
+          "usage": {},
+          "time_seconds": 602.048,
+          "thread_id": "f5b99e1b-22b3-4686-a8cc-70d8ce6cdbd4",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T04:45:11.059Z"
+        },
+        {
+          "iteration": 3,
+          "started_at": "2026-12-05T05:45:26.744Z",
+          "question_ids": [
+            "2027-p4-society_culture-q01",
+            "2027-p4-society_culture-q02",
+            "2027-p4-society_culture-q03",
+            "2027-p4-society_culture-q04",
+            "2027-p4-society_culture-q05",
+            "2027-p4-society_culture-q06",
+            "2027-p4-society_culture-q07",
+            "2027-p4-society_culture-q08",
+            "2027-p4-society_culture-q09",
+            "2027-p4-society_culture-q10",
+            "2027-p4-society_culture-q11",
+            "2027-p4-society_culture-q12",
+            "2027-p4-society_culture-q13",
+            "2027-p4-society_culture-q14",
+            "2027-p4-society_culture-q15",
+            "2027-p4-society_culture-q16",
+            "2027-p4-society_culture-q17",
+            "2027-p4-society_culture-q18",
+            "2027-p4-society_culture-q19",
+            "2027-p4-society_culture-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "e944cbf2fb42fa7e17c07109d9cea56367a3a7ae4be328799c8ac0006a96418e",
+            "56f6c0a103bc72959207c4ae4d47623e5a9ec298b532d2ca1ae8182d60fc4e7b",
+            "9d250c154d6bc1ea6ac41092f3cbfe4299343281e3533b94c6ae8aceb55573b4",
+            "8ddb3e1972b9ffa2961a00dd428cf5f837477cc491d34dc1ff3ebd9c3f7912a7"
+          ],
+          "usage": {},
+          "time_seconds": 602.05,
+          "thread_id": "678fcc1a-cbc8-449f-a9f9-a3fd92a27072",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T05:55:28.794Z"
+        }
+      ]
+    },
+    "2027-p4-physics1": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T03:34:53.970Z",
+          "question_ids": [
+            "2027-p4-physics1-q01",
+            "2027-p4-physics1-q02",
+            "2027-p4-physics1-q03",
+            "2027-p4-physics1-q04",
+            "2027-p4-physics1-q05",
+            "2027-p4-physics1-q06",
+            "2027-p4-physics1-q07",
+            "2027-p4-physics1-q08",
+            "2027-p4-physics1-q09",
+            "2027-p4-physics1-q10",
+            "2027-p4-physics1-q11",
+            "2027-p4-physics1-q12",
+            "2027-p4-physics1-q13",
+            "2027-p4-physics1-q14",
+            "2027-p4-physics1-q15",
+            "2027-p4-physics1-q16",
+            "2027-p4-physics1-q17",
+            "2027-p4-physics1-q18",
+            "2027-p4-physics1-q19",
+            "2027-p4-physics1-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "dbdd2f0a9413fe364afbc80804cf937fe0bf290b5768345af0a31026e40fa04b",
+            "be7e884c61bf47917bb02d340ebe846ad211a7987c06faac6bde511a522149d2",
+            "4c5a026f3b77044b71b1d7cf716ac3eb556e8151ce7f73242659bfef42cc3167",
+            "0f5723c175288c6b73542a08844533ccadde5c16b6b0a265e6b9f76e4d743492"
+          ],
+          "usage": {},
+          "time_seconds": 602.202,
+          "thread_id": "28b1cc6d-a2da-409c-b268-bb7a98d31424",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T03:44:56.172Z"
+        },
+        {
+          "iteration": 2,
+          "started_at": "2026-12-05T04:45:11.294Z",
+          "question_ids": [
+            "2027-p4-physics1-q01",
+            "2027-p4-physics1-q02",
+            "2027-p4-physics1-q03",
+            "2027-p4-physics1-q04",
+            "2027-p4-physics1-q05",
+            "2027-p4-physics1-q06",
+            "2027-p4-physics1-q07",
+            "2027-p4-physics1-q08",
+            "2027-p4-physics1-q09",
+            "2027-p4-physics1-q10",
+            "2027-p4-physics1-q11",
+            "2027-p4-physics1-q12",
+            "2027-p4-physics1-q13",
+            "2027-p4-physics1-q14",
+            "2027-p4-physics1-q15",
+            "2027-p4-physics1-q16",
+            "2027-p4-physics1-q17",
+            "2027-p4-physics1-q18",
+            "2027-p4-physics1-q19",
+            "2027-p4-physics1-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "dbdd2f0a9413fe364afbc80804cf937fe0bf290b5768345af0a31026e40fa04b",
+            "be7e884c61bf47917bb02d340ebe846ad211a7987c06faac6bde511a522149d2",
+            "4c5a026f3b77044b71b1d7cf716ac3eb556e8151ce7f73242659bfef42cc3167",
+            "0f5723c175288c6b73542a08844533ccadde5c16b6b0a265e6b9f76e4d743492"
+          ],
+          "usage": {},
+          "time_seconds": 602.222,
+          "thread_id": "600671ce-c11f-439b-b335-66db89a52c0e",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T04:55:13.516Z"
+        },
+        {
+          "iteration": 3,
+          "started_at": "2026-12-05T05:55:29.038Z",
+          "question_ids": [
+            "2027-p4-physics1-q01",
+            "2027-p4-physics1-q02",
+            "2027-p4-physics1-q03",
+            "2027-p4-physics1-q04",
+            "2027-p4-physics1-q05",
+            "2027-p4-physics1-q06",
+            "2027-p4-physics1-q07",
+            "2027-p4-physics1-q08",
+            "2027-p4-physics1-q09",
+            "2027-p4-physics1-q10",
+            "2027-p4-physics1-q11",
+            "2027-p4-physics1-q12",
+            "2027-p4-physics1-q13",
+            "2027-p4-physics1-q14",
+            "2027-p4-physics1-q15",
+            "2027-p4-physics1-q16",
+            "2027-p4-physics1-q17",
+            "2027-p4-physics1-q18",
+            "2027-p4-physics1-q19",
+            "2027-p4-physics1-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "dbdd2f0a9413fe364afbc80804cf937fe0bf290b5768345af0a31026e40fa04b",
+            "be7e884c61bf47917bb02d340ebe846ad211a7987c06faac6bde511a522149d2",
+            "4c5a026f3b77044b71b1d7cf716ac3eb556e8151ce7f73242659bfef42cc3167",
+            "0f5723c175288c6b73542a08844533ccadde5c16b6b0a265e6b9f76e4d743492"
+          ],
+          "usage": {},
+          "time_seconds": 602.105,
+          "thread_id": "d03c8d57-3113-4448-a6df-afd58dc1e3be",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T06:05:31.143Z"
+        }
+      ]
+    },
+    "2027-p4-chemistry1": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T03:34:54.141Z",
+          "question_ids": [
+            "2027-p4-chemistry1-q01",
+            "2027-p4-chemistry1-q02",
+            "2027-p4-chemistry1-q03",
+            "2027-p4-chemistry1-q04",
+            "2027-p4-chemistry1-q05",
+            "2027-p4-chemistry1-q06",
+            "2027-p4-chemistry1-q07",
+            "2027-p4-chemistry1-q08",
+            "2027-p4-chemistry1-q09",
+            "2027-p4-chemistry1-q10",
+            "2027-p4-chemistry1-q11",
+            "2027-p4-chemistry1-q12",
+            "2027-p4-chemistry1-q13",
+            "2027-p4-chemistry1-q14",
+            "2027-p4-chemistry1-q15",
+            "2027-p4-chemistry1-q16",
+            "2027-p4-chemistry1-q17",
+            "2027-p4-chemistry1-q18",
+            "2027-p4-chemistry1-q19",
+            "2027-p4-chemistry1-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "fd125261f5e47ff07d939ed1ee28352fc1200d2bbd21d2bd3ab895824e329a2f",
+            "208a80cef246e40acd3918c3e67ba0b32a759a81929a75d3ea2bddef425d4f43",
+            "18d363d2cdb1c347493c53867c3305cfbb5bdf88fe74c7ce96b23de16579f634",
+            "6d8dd6a29513e0eaedf572425dbe6abf50de7a15db90a03d773066fb2ef07abc"
+          ],
+          "usage": {},
+          "time_seconds": 602.041,
+          "thread_id": "05e26e14-7060-4ef1-a64a-517a8265660a",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T03:44:56.182Z"
+        },
+        {
+          "iteration": 2,
+          "started_at": "2026-12-05T04:45:11.479Z",
+          "question_ids": [
+            "2027-p4-chemistry1-q01",
+            "2027-p4-chemistry1-q02",
+            "2027-p4-chemistry1-q03",
+            "2027-p4-chemistry1-q04",
+            "2027-p4-chemistry1-q05",
+            "2027-p4-chemistry1-q06",
+            "2027-p4-chemistry1-q07",
+            "2027-p4-chemistry1-q08",
+            "2027-p4-chemistry1-q09",
+            "2027-p4-chemistry1-q10",
+            "2027-p4-chemistry1-q11",
+            "2027-p4-chemistry1-q12",
+            "2027-p4-chemistry1-q13",
+            "2027-p4-chemistry1-q14",
+            "2027-p4-chemistry1-q15",
+            "2027-p4-chemistry1-q16",
+            "2027-p4-chemistry1-q17",
+            "2027-p4-chemistry1-q18",
+            "2027-p4-chemistry1-q19",
+            "2027-p4-chemistry1-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "fd125261f5e47ff07d939ed1ee28352fc1200d2bbd21d2bd3ab895824e329a2f",
+            "208a80cef246e40acd3918c3e67ba0b32a759a81929a75d3ea2bddef425d4f43",
+            "18d363d2cdb1c347493c53867c3305cfbb5bdf88fe74c7ce96b23de16579f634",
+            "6d8dd6a29513e0eaedf572425dbe6abf50de7a15db90a03d773066fb2ef07abc"
+          ],
+          "usage": {},
+          "time_seconds": 602.067,
+          "thread_id": "4385add5-b3e3-4d1d-933f-8d23080f2acd",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T04:55:13.546Z"
+        },
+        {
+          "iteration": 3,
+          "started_at": "2026-12-05T05:55:29.222Z",
+          "question_ids": [
+            "2027-p4-chemistry1-q01",
+            "2027-p4-chemistry1-q02",
+            "2027-p4-chemistry1-q03",
+            "2027-p4-chemistry1-q04",
+            "2027-p4-chemistry1-q05",
+            "2027-p4-chemistry1-q06",
+            "2027-p4-chemistry1-q07",
+            "2027-p4-chemistry1-q08",
+            "2027-p4-chemistry1-q09",
+            "2027-p4-chemistry1-q10",
+            "2027-p4-chemistry1-q11",
+            "2027-p4-chemistry1-q12",
+            "2027-p4-chemistry1-q13",
+            "2027-p4-chemistry1-q14",
+            "2027-p4-chemistry1-q15",
+            "2027-p4-chemistry1-q16",
+            "2027-p4-chemistry1-q17",
+            "2027-p4-chemistry1-q18",
+            "2027-p4-chemistry1-q19",
+            "2027-p4-chemistry1-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "fd125261f5e47ff07d939ed1ee28352fc1200d2bbd21d2bd3ab895824e329a2f",
+            "208a80cef246e40acd3918c3e67ba0b32a759a81929a75d3ea2bddef425d4f43",
+            "18d363d2cdb1c347493c53867c3305cfbb5bdf88fe74c7ce96b23de16579f634",
+            "6d8dd6a29513e0eaedf572425dbe6abf50de7a15db90a03d773066fb2ef07abc"
+          ],
+          "usage": {},
+          "time_seconds": 601.934,
+          "thread_id": "a3be0442-871b-446c-b666-2ed0a48296a3",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T06:05:31.156Z"
+        }
+      ]
+    },
+    "2027-p4-life_science1": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T03:44:56.410Z",
+          "question_ids": [
+            "2027-p4-life_science1-q01",
+            "2027-p4-life_science1-q02",
+            "2027-p4-life_science1-q03",
+            "2027-p4-life_science1-q04",
+            "2027-p4-life_science1-q05",
+            "2027-p4-life_science1-q06",
+            "2027-p4-life_science1-q07",
+            "2027-p4-life_science1-q08",
+            "2027-p4-life_science1-q09",
+            "2027-p4-life_science1-q10",
+            "2027-p4-life_science1-q11",
+            "2027-p4-life_science1-q12",
+            "2027-p4-life_science1-q13",
+            "2027-p4-life_science1-q14",
+            "2027-p4-life_science1-q15",
+            "2027-p4-life_science1-q16",
+            "2027-p4-life_science1-q17",
+            "2027-p4-life_science1-q18",
+            "2027-p4-life_science1-q19",
+            "2027-p4-life_science1-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "8ec02973c0bc407f670bc9e393e6dae645e6b48f6db3a7dd55b648aff36ef288",
+            "d2873b3255deef7ba618e39c7f15109ed3a30315121cd46e0707ee1f913ce298",
+            "83b0bbafaa2f9baed03fdd254017da4735a59712ced9d84145071ed70a83e5ef",
+            "184888a9081f0c405ee80dfed80e76eb35ac2f7fa1c348dc3c86a74a99d6dcfe"
+          ],
+          "usage": {},
+          "time_seconds": 602.196,
+          "thread_id": "dc33edd1-7088-4b36-b7bb-745920aa4739",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T03:54:58.606Z"
+        },
+        {
+          "iteration": 2,
+          "started_at": "2026-12-05T04:55:13.952Z",
+          "question_ids": [
+            "2027-p4-life_science1-q01",
+            "2027-p4-life_science1-q02",
+            "2027-p4-life_science1-q03",
+            "2027-p4-life_science1-q04",
+            "2027-p4-life_science1-q05",
+            "2027-p4-life_science1-q06",
+            "2027-p4-life_science1-q07",
+            "2027-p4-life_science1-q08",
+            "2027-p4-life_science1-q09",
+            "2027-p4-life_science1-q10",
+            "2027-p4-life_science1-q11",
+            "2027-p4-life_science1-q12",
+            "2027-p4-life_science1-q13",
+            "2027-p4-life_science1-q14",
+            "2027-p4-life_science1-q15",
+            "2027-p4-life_science1-q16",
+            "2027-p4-life_science1-q17",
+            "2027-p4-life_science1-q18",
+            "2027-p4-life_science1-q19",
+            "2027-p4-life_science1-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "8ec02973c0bc407f670bc9e393e6dae645e6b48f6db3a7dd55b648aff36ef288",
+            "d2873b3255deef7ba618e39c7f15109ed3a30315121cd46e0707ee1f913ce298",
+            "83b0bbafaa2f9baed03fdd254017da4735a59712ced9d84145071ed70a83e5ef",
+            "184888a9081f0c405ee80dfed80e76eb35ac2f7fa1c348dc3c86a74a99d6dcfe"
+          ],
+          "usage": {},
+          "time_seconds": 602.247,
+          "thread_id": "47a1d400-132b-42d2-a291-5b93778bdc79",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T05:05:16.199Z"
+        },
+        {
+          "iteration": 3,
+          "started_at": "2026-12-05T06:05:31.373Z",
+          "question_ids": [
+            "2027-p4-life_science1-q01",
+            "2027-p4-life_science1-q02",
+            "2027-p4-life_science1-q03",
+            "2027-p4-life_science1-q04",
+            "2027-p4-life_science1-q05",
+            "2027-p4-life_science1-q06",
+            "2027-p4-life_science1-q07",
+            "2027-p4-life_science1-q08",
+            "2027-p4-life_science1-q09",
+            "2027-p4-life_science1-q10",
+            "2027-p4-life_science1-q11",
+            "2027-p4-life_science1-q12",
+            "2027-p4-life_science1-q13",
+            "2027-p4-life_science1-q14",
+            "2027-p4-life_science1-q15",
+            "2027-p4-life_science1-q16",
+            "2027-p4-life_science1-q17",
+            "2027-p4-life_science1-q18",
+            "2027-p4-life_science1-q19",
+            "2027-p4-life_science1-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "8ec02973c0bc407f670bc9e393e6dae645e6b48f6db3a7dd55b648aff36ef288",
+            "d2873b3255deef7ba618e39c7f15109ed3a30315121cd46e0707ee1f913ce298",
+            "83b0bbafaa2f9baed03fdd254017da4735a59712ced9d84145071ed70a83e5ef",
+            "184888a9081f0c405ee80dfed80e76eb35ac2f7fa1c348dc3c86a74a99d6dcfe"
+          ],
+          "usage": {},
+          "time_seconds": 602.22,
+          "thread_id": "a33b14d6-ca41-40cd-8911-dfe9b840a7e4",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T06:15:33.593Z"
+        }
+      ]
+    },
+    "2027-p4-earth_science1": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T03:44:56.579Z",
+          "question_ids": [
+            "2027-p4-earth_science1-q01",
+            "2027-p4-earth_science1-q02",
+            "2027-p4-earth_science1-q03",
+            "2027-p4-earth_science1-q04",
+            "2027-p4-earth_science1-q05",
+            "2027-p4-earth_science1-q06",
+            "2027-p4-earth_science1-q07",
+            "2027-p4-earth_science1-q08",
+            "2027-p4-earth_science1-q09",
+            "2027-p4-earth_science1-q10",
+            "2027-p4-earth_science1-q11",
+            "2027-p4-earth_science1-q12",
+            "2027-p4-earth_science1-q13",
+            "2027-p4-earth_science1-q14",
+            "2027-p4-earth_science1-q15",
+            "2027-p4-earth_science1-q16",
+            "2027-p4-earth_science1-q17",
+            "2027-p4-earth_science1-q18",
+            "2027-p4-earth_science1-q19",
+            "2027-p4-earth_science1-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "1537301fa150cf71fa4fd4329353a500eb4cd08f58ff85d63521d58c068de88e",
+            "a33b015912b284a40ac9fd1d41ddff25aedcfbfef0f89c0abbaaa1260dcc3a8a",
+            "87e8af96f8b495480b4b30c353a38bfe6989343fe1fca9c52f51280636a14b2f",
+            "a163a4969ed9143c01e35b191d925db79e68c6226056a7eb1948c7be149c9284"
+          ],
+          "usage": {},
+          "time_seconds": 602.036,
+          "thread_id": "6c3a30f8-b1ea-4b1c-83fa-23b8511dac73",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T03:54:58.615Z"
+        },
+        {
+          "iteration": 2,
+          "started_at": "2026-12-05T04:55:14.145Z",
+          "question_ids": [
+            "2027-p4-earth_science1-q01",
+            "2027-p4-earth_science1-q02",
+            "2027-p4-earth_science1-q03",
+            "2027-p4-earth_science1-q04",
+            "2027-p4-earth_science1-q05",
+            "2027-p4-earth_science1-q06",
+            "2027-p4-earth_science1-q07",
+            "2027-p4-earth_science1-q08",
+            "2027-p4-earth_science1-q09",
+            "2027-p4-earth_science1-q10",
+            "2027-p4-earth_science1-q11",
+            "2027-p4-earth_science1-q12",
+            "2027-p4-earth_science1-q13",
+            "2027-p4-earth_science1-q14",
+            "2027-p4-earth_science1-q15",
+            "2027-p4-earth_science1-q16",
+            "2027-p4-earth_science1-q17",
+            "2027-p4-earth_science1-q18",
+            "2027-p4-earth_science1-q19",
+            "2027-p4-earth_science1-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "1537301fa150cf71fa4fd4329353a500eb4cd08f58ff85d63521d58c068de88e",
+            "a33b015912b284a40ac9fd1d41ddff25aedcfbfef0f89c0abbaaa1260dcc3a8a",
+            "87e8af96f8b495480b4b30c353a38bfe6989343fe1fca9c52f51280636a14b2f",
+            "a163a4969ed9143c01e35b191d925db79e68c6226056a7eb1948c7be149c9284"
+          ],
+          "usage": {},
+          "time_seconds": 602.028,
+          "thread_id": "b8d2e0ba-6388-4f26-9597-6bb734e8d72b",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T05:05:16.173Z"
+        },
+        {
+          "iteration": 3,
+          "started_at": "2026-12-05T06:05:31.553Z",
+          "question_ids": [
+            "2027-p4-earth_science1-q01",
+            "2027-p4-earth_science1-q02",
+            "2027-p4-earth_science1-q03",
+            "2027-p4-earth_science1-q04",
+            "2027-p4-earth_science1-q05",
+            "2027-p4-earth_science1-q06",
+            "2027-p4-earth_science1-q07",
+            "2027-p4-earth_science1-q08",
+            "2027-p4-earth_science1-q09",
+            "2027-p4-earth_science1-q10",
+            "2027-p4-earth_science1-q11",
+            "2027-p4-earth_science1-q12",
+            "2027-p4-earth_science1-q13",
+            "2027-p4-earth_science1-q14",
+            "2027-p4-earth_science1-q15",
+            "2027-p4-earth_science1-q16",
+            "2027-p4-earth_science1-q17",
+            "2027-p4-earth_science1-q18",
+            "2027-p4-earth_science1-q19",
+            "2027-p4-earth_science1-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "1537301fa150cf71fa4fd4329353a500eb4cd08f58ff85d63521d58c068de88e",
+            "a33b015912b284a40ac9fd1d41ddff25aedcfbfef0f89c0abbaaa1260dcc3a8a",
+            "87e8af96f8b495480b4b30c353a38bfe6989343fe1fca9c52f51280636a14b2f",
+            "a163a4969ed9143c01e35b191d925db79e68c6226056a7eb1948c7be149c9284"
+          ],
+          "usage": {},
+          "time_seconds": 602.033,
+          "thread_id": "dd2d15e9-a6ed-461a-83ac-6d06376ef141",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T06:15:33.586Z"
+        }
+      ]
+    },
+    "2027-p4-physics2": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T03:54:58.832Z",
+          "question_ids": [
+            "2027-p4-physics2-q01",
+            "2027-p4-physics2-q02",
+            "2027-p4-physics2-q03",
+            "2027-p4-physics2-q04",
+            "2027-p4-physics2-q05",
+            "2027-p4-physics2-q06",
+            "2027-p4-physics2-q07",
+            "2027-p4-physics2-q08",
+            "2027-p4-physics2-q09",
+            "2027-p4-physics2-q10",
+            "2027-p4-physics2-q11",
+            "2027-p4-physics2-q12",
+            "2027-p4-physics2-q13",
+            "2027-p4-physics2-q14",
+            "2027-p4-physics2-q15",
+            "2027-p4-physics2-q16",
+            "2027-p4-physics2-q17",
+            "2027-p4-physics2-q18",
+            "2027-p4-physics2-q19",
+            "2027-p4-physics2-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "f2ced7bee1424f37530002ea19a495c67b18af09df32cd5ff2e9a32a5b5975f7",
+            "5ef8e6bdc94d699f62e6983efb123dde2c8e6049ce86db442bc2922191e09e96",
+            "33b60796b4752363f7c87c996b1386a24b69d4c956fe34326210e94e7d537d4e",
+            "0bb0eeafae6bf394ffb902a549bda2ff112d94dedb8ac15ca672e717c55b02a8"
+          ],
+          "usage": {},
+          "time_seconds": 602.215,
+          "thread_id": "7ebb7ef4-1597-4647-9231-bee88dc17909",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T04:05:01.047Z"
+        },
+        {
+          "iteration": 2,
+          "started_at": "2026-12-05T05:05:16.519Z",
+          "question_ids": [
+            "2027-p4-physics2-q01",
+            "2027-p4-physics2-q02",
+            "2027-p4-physics2-q03",
+            "2027-p4-physics2-q04",
+            "2027-p4-physics2-q05",
+            "2027-p4-physics2-q06",
+            "2027-p4-physics2-q07",
+            "2027-p4-physics2-q08",
+            "2027-p4-physics2-q09",
+            "2027-p4-physics2-q10",
+            "2027-p4-physics2-q11",
+            "2027-p4-physics2-q12",
+            "2027-p4-physics2-q13",
+            "2027-p4-physics2-q14",
+            "2027-p4-physics2-q15",
+            "2027-p4-physics2-q16",
+            "2027-p4-physics2-q17",
+            "2027-p4-physics2-q18",
+            "2027-p4-physics2-q19",
+            "2027-p4-physics2-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "f2ced7bee1424f37530002ea19a495c67b18af09df32cd5ff2e9a32a5b5975f7",
+            "5ef8e6bdc94d699f62e6983efb123dde2c8e6049ce86db442bc2922191e09e96",
+            "33b60796b4752363f7c87c996b1386a24b69d4c956fe34326210e94e7d537d4e",
+            "0bb0eeafae6bf394ffb902a549bda2ff112d94dedb8ac15ca672e717c55b02a8"
+          ],
+          "usage": {},
+          "time_seconds": 602.216,
+          "thread_id": "a96e6713-2474-43c1-a767-fa39caac60f2",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T05:15:18.735Z"
+        },
+        {
+          "iteration": 3,
+          "started_at": "2026-12-05T06:15:33.823Z",
+          "question_ids": [
+            "2027-p4-physics2-q01",
+            "2027-p4-physics2-q02",
+            "2027-p4-physics2-q03",
+            "2027-p4-physics2-q04",
+            "2027-p4-physics2-q05",
+            "2027-p4-physics2-q06",
+            "2027-p4-physics2-q07",
+            "2027-p4-physics2-q08",
+            "2027-p4-physics2-q09",
+            "2027-p4-physics2-q10",
+            "2027-p4-physics2-q11",
+            "2027-p4-physics2-q12",
+            "2027-p4-physics2-q13",
+            "2027-p4-physics2-q14",
+            "2027-p4-physics2-q15",
+            "2027-p4-physics2-q16",
+            "2027-p4-physics2-q17",
+            "2027-p4-physics2-q18",
+            "2027-p4-physics2-q19",
+            "2027-p4-physics2-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "f2ced7bee1424f37530002ea19a495c67b18af09df32cd5ff2e9a32a5b5975f7",
+            "5ef8e6bdc94d699f62e6983efb123dde2c8e6049ce86db442bc2922191e09e96",
+            "33b60796b4752363f7c87c996b1386a24b69d4c956fe34326210e94e7d537d4e",
+            "0bb0eeafae6bf394ffb902a549bda2ff112d94dedb8ac15ca672e717c55b02a8"
+          ],
+          "usage": {},
+          "time_seconds": 602.259,
+          "thread_id": "f826f67e-af60-4838-b944-9046c5cfdda0",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T06:25:36.082Z"
+        }
+      ]
+    },
+    "2027-p4-chemistry2": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T03:54:59.008Z",
+          "question_ids": [
+            "2027-p4-chemistry2-q01",
+            "2027-p4-chemistry2-q02",
+            "2027-p4-chemistry2-q03",
+            "2027-p4-chemistry2-q04",
+            "2027-p4-chemistry2-q05",
+            "2027-p4-chemistry2-q06",
+            "2027-p4-chemistry2-q07",
+            "2027-p4-chemistry2-q08",
+            "2027-p4-chemistry2-q09",
+            "2027-p4-chemistry2-q10",
+            "2027-p4-chemistry2-q11",
+            "2027-p4-chemistry2-q12",
+            "2027-p4-chemistry2-q13",
+            "2027-p4-chemistry2-q14",
+            "2027-p4-chemistry2-q15",
+            "2027-p4-chemistry2-q16",
+            "2027-p4-chemistry2-q17",
+            "2027-p4-chemistry2-q18",
+            "2027-p4-chemistry2-q19",
+            "2027-p4-chemistry2-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "8565b920f04684174b24198ddf323f1f3f33674cebf764aab7bdf05aeeb77af6",
+            "f09e76f873757af6551e1425486d71b82792b7b8573868ecf4a7b9c9ad31056c",
+            "8d28e6c68b894cef0584a2788a63a58e177cc49f043b475c7335b0d5744394b4",
+            "fa9b3b914950d99c2f52d4faea37959bb6c69b63512157d7a98cf096572764da"
+          ],
+          "usage": {},
+          "time_seconds": 602.017,
+          "thread_id": "b76cb9f8-3d2c-4b0a-9fd0-73f507c17217",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T04:05:01.025Z"
+        },
+        {
+          "iteration": 2,
+          "started_at": "2026-12-05T05:05:16.706Z",
+          "question_ids": [
+            "2027-p4-chemistry2-q01",
+            "2027-p4-chemistry2-q02",
+            "2027-p4-chemistry2-q03",
+            "2027-p4-chemistry2-q04",
+            "2027-p4-chemistry2-q05",
+            "2027-p4-chemistry2-q06",
+            "2027-p4-chemistry2-q07",
+            "2027-p4-chemistry2-q08",
+            "2027-p4-chemistry2-q09",
+            "2027-p4-chemistry2-q10",
+            "2027-p4-chemistry2-q11",
+            "2027-p4-chemistry2-q12",
+            "2027-p4-chemistry2-q13",
+            "2027-p4-chemistry2-q14",
+            "2027-p4-chemistry2-q15",
+            "2027-p4-chemistry2-q16",
+            "2027-p4-chemistry2-q17",
+            "2027-p4-chemistry2-q18",
+            "2027-p4-chemistry2-q19",
+            "2027-p4-chemistry2-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "8565b920f04684174b24198ddf323f1f3f33674cebf764aab7bdf05aeeb77af6",
+            "f09e76f873757af6551e1425486d71b82792b7b8573868ecf4a7b9c9ad31056c",
+            "8d28e6c68b894cef0584a2788a63a58e177cc49f043b475c7335b0d5744394b4",
+            "fa9b3b914950d99c2f52d4faea37959bb6c69b63512157d7a98cf096572764da"
+          ],
+          "usage": {},
+          "time_seconds": 602.048,
+          "thread_id": "1f84b80b-a246-45cc-b48f-08a3b0b748c0",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T05:15:18.754Z"
+        },
+        {
+          "iteration": 3,
+          "started_at": "2026-12-05T06:15:34.013Z",
+          "question_ids": [
+            "2027-p4-chemistry2-q01",
+            "2027-p4-chemistry2-q02",
+            "2027-p4-chemistry2-q03",
+            "2027-p4-chemistry2-q04",
+            "2027-p4-chemistry2-q05",
+            "2027-p4-chemistry2-q06",
+            "2027-p4-chemistry2-q07",
+            "2027-p4-chemistry2-q08",
+            "2027-p4-chemistry2-q09",
+            "2027-p4-chemistry2-q10",
+            "2027-p4-chemistry2-q11",
+            "2027-p4-chemistry2-q12",
+            "2027-p4-chemistry2-q13",
+            "2027-p4-chemistry2-q14",
+            "2027-p4-chemistry2-q15",
+            "2027-p4-chemistry2-q16",
+            "2027-p4-chemistry2-q17",
+            "2027-p4-chemistry2-q18",
+            "2027-p4-chemistry2-q19",
+            "2027-p4-chemistry2-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "8565b920f04684174b24198ddf323f1f3f33674cebf764aab7bdf05aeeb77af6",
+            "f09e76f873757af6551e1425486d71b82792b7b8573868ecf4a7b9c9ad31056c",
+            "8d28e6c68b894cef0584a2788a63a58e177cc49f043b475c7335b0d5744394b4",
+            "fa9b3b914950d99c2f52d4faea37959bb6c69b63512157d7a98cf096572764da"
+          ],
+          "usage": {},
+          "time_seconds": 602.077,
+          "thread_id": "48ff6208-9612-439c-82e4-d0700ba683d2",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T06:25:36.090Z"
+        }
+      ]
+    },
+    "2027-p4-life_science2": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T04:05:01.279Z",
+          "question_ids": [
+            "2027-p4-life_science2-q01",
+            "2027-p4-life_science2-q02",
+            "2027-p4-life_science2-q03",
+            "2027-p4-life_science2-q04",
+            "2027-p4-life_science2-q05",
+            "2027-p4-life_science2-q06",
+            "2027-p4-life_science2-q07",
+            "2027-p4-life_science2-q08",
+            "2027-p4-life_science2-q09",
+            "2027-p4-life_science2-q10",
+            "2027-p4-life_science2-q11",
+            "2027-p4-life_science2-q12",
+            "2027-p4-life_science2-q13",
+            "2027-p4-life_science2-q14",
+            "2027-p4-life_science2-q15",
+            "2027-p4-life_science2-q16",
+            "2027-p4-life_science2-q17",
+            "2027-p4-life_science2-q18",
+            "2027-p4-life_science2-q19",
+            "2027-p4-life_science2-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "4c0007a1290530bb532f5405dbe0a1e81ca3fadc305d2769dfe9406222473b0e",
+            "be8268f17071b9c2e065b2442034c7f6d2161ab102b0718cfca0a5dfcb6d14d0",
+            "cc4207027119c13236c383036729501bfa2dd20ccaf8af806531bb485f3abce0",
+            "388431924fea733993441ba7676c8d63db9acc4aaa69033bfa811ede45ba8c2b"
+          ],
+          "usage": {},
+          "time_seconds": 602.223,
+          "thread_id": "b30d1a31-baee-471c-bc17-fd0aa60de8f8",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T04:15:03.502Z"
+        },
+        {
+          "iteration": 2,
+          "started_at": "2026-12-05T05:15:19.085Z",
+          "question_ids": [
+            "2027-p4-life_science2-q01",
+            "2027-p4-life_science2-q02",
+            "2027-p4-life_science2-q03",
+            "2027-p4-life_science2-q04",
+            "2027-p4-life_science2-q05",
+            "2027-p4-life_science2-q06",
+            "2027-p4-life_science2-q07",
+            "2027-p4-life_science2-q08",
+            "2027-p4-life_science2-q09",
+            "2027-p4-life_science2-q10",
+            "2027-p4-life_science2-q11",
+            "2027-p4-life_science2-q12",
+            "2027-p4-life_science2-q13",
+            "2027-p4-life_science2-q14",
+            "2027-p4-life_science2-q15",
+            "2027-p4-life_science2-q16",
+            "2027-p4-life_science2-q17",
+            "2027-p4-life_science2-q18",
+            "2027-p4-life_science2-q19",
+            "2027-p4-life_science2-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "4c0007a1290530bb532f5405dbe0a1e81ca3fadc305d2769dfe9406222473b0e",
+            "be8268f17071b9c2e065b2442034c7f6d2161ab102b0718cfca0a5dfcb6d14d0",
+            "cc4207027119c13236c383036729501bfa2dd20ccaf8af806531bb485f3abce0",
+            "388431924fea733993441ba7676c8d63db9acc4aaa69033bfa811ede45ba8c2b"
+          ],
+          "usage": {},
+          "time_seconds": 602.219,
+          "thread_id": "1046130b-32b8-4e63-b863-f54384614c71",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T05:25:21.304Z"
+        },
+        {
+          "iteration": 3,
+          "started_at": "2026-12-05T06:25:36.328Z",
+          "question_ids": [
+            "2027-p4-life_science2-q01",
+            "2027-p4-life_science2-q02",
+            "2027-p4-life_science2-q03",
+            "2027-p4-life_science2-q04",
+            "2027-p4-life_science2-q05",
+            "2027-p4-life_science2-q06",
+            "2027-p4-life_science2-q07",
+            "2027-p4-life_science2-q08",
+            "2027-p4-life_science2-q09",
+            "2027-p4-life_science2-q10",
+            "2027-p4-life_science2-q11",
+            "2027-p4-life_science2-q12",
+            "2027-p4-life_science2-q13",
+            "2027-p4-life_science2-q14",
+            "2027-p4-life_science2-q15",
+            "2027-p4-life_science2-q16",
+            "2027-p4-life_science2-q17",
+            "2027-p4-life_science2-q18",
+            "2027-p4-life_science2-q19",
+            "2027-p4-life_science2-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "4c0007a1290530bb532f5405dbe0a1e81ca3fadc305d2769dfe9406222473b0e",
+            "be8268f17071b9c2e065b2442034c7f6d2161ab102b0718cfca0a5dfcb6d14d0",
+            "cc4207027119c13236c383036729501bfa2dd20ccaf8af806531bb485f3abce0",
+            "388431924fea733993441ba7676c8d63db9acc4aaa69033bfa811ede45ba8c2b"
+          ],
+          "usage": {},
+          "time_seconds": 602.358,
+          "thread_id": "7fd4da4a-247f-4f74-8082-be0081907be8",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T06:35:38.686Z"
+        }
+      ]
+    },
+    "2027-p4-earth_science2": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T04:05:01.462Z",
+          "question_ids": [
+            "2027-p4-earth_science2-q01",
+            "2027-p4-earth_science2-q02",
+            "2027-p4-earth_science2-q03",
+            "2027-p4-earth_science2-q04",
+            "2027-p4-earth_science2-q05",
+            "2027-p4-earth_science2-q06",
+            "2027-p4-earth_science2-q07",
+            "2027-p4-earth_science2-q08",
+            "2027-p4-earth_science2-q09",
+            "2027-p4-earth_science2-q10",
+            "2027-p4-earth_science2-q11",
+            "2027-p4-earth_science2-q12",
+            "2027-p4-earth_science2-q13",
+            "2027-p4-earth_science2-q14",
+            "2027-p4-earth_science2-q15",
+            "2027-p4-earth_science2-q16",
+            "2027-p4-earth_science2-q17",
+            "2027-p4-earth_science2-q18",
+            "2027-p4-earth_science2-q19",
+            "2027-p4-earth_science2-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "d386cfef0cd8a056e3c97ed3f7bcd7a47de9a53672019ba12ad72e25741b2d8c",
+            "3c8e37d0fbda18ca605ca8ad3ab14ef3808106915456a4ccaa0b61f37fe6646a",
+            "9f8bf4d9e21b9b1660543ee9701f2e3e56acda328d2df82b9141cca81e32459a",
+            "47f7b1d8c30ba33a1aa0ed28a9f5a42e3c7f3e52b6cecec2274c3cb8eefd8e61"
+          ],
+          "usage": {},
+          "time_seconds": 602.054,
+          "thread_id": "f6f4539b-2d74-49a0-881f-c62a43c057c2",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T04:15:03.516Z"
+        },
+        {
+          "iteration": 2,
+          "started_at": "2026-12-05T05:15:19.275Z",
+          "question_ids": [
+            "2027-p4-earth_science2-q01",
+            "2027-p4-earth_science2-q02",
+            "2027-p4-earth_science2-q03",
+            "2027-p4-earth_science2-q04",
+            "2027-p4-earth_science2-q05",
+            "2027-p4-earth_science2-q06",
+            "2027-p4-earth_science2-q07",
+            "2027-p4-earth_science2-q08",
+            "2027-p4-earth_science2-q09",
+            "2027-p4-earth_science2-q10",
+            "2027-p4-earth_science2-q11",
+            "2027-p4-earth_science2-q12",
+            "2027-p4-earth_science2-q13",
+            "2027-p4-earth_science2-q14",
+            "2027-p4-earth_science2-q15",
+            "2027-p4-earth_science2-q16",
+            "2027-p4-earth_science2-q17",
+            "2027-p4-earth_science2-q18",
+            "2027-p4-earth_science2-q19",
+            "2027-p4-earth_science2-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "d386cfef0cd8a056e3c97ed3f7bcd7a47de9a53672019ba12ad72e25741b2d8c",
+            "3c8e37d0fbda18ca605ca8ad3ab14ef3808106915456a4ccaa0b61f37fe6646a",
+            "9f8bf4d9e21b9b1660543ee9701f2e3e56acda328d2df82b9141cca81e32459a",
+            "47f7b1d8c30ba33a1aa0ed28a9f5a42e3c7f3e52b6cecec2274c3cb8eefd8e61"
+          ],
+          "usage": {},
+          "time_seconds": 602.02,
+          "thread_id": "920d8229-3f9e-4ebb-aab9-ef14c32b78ed",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T05:25:21.295Z"
+        },
+        {
+          "iteration": 3,
+          "started_at": "2026-12-05T06:25:36.503Z",
+          "question_ids": [
+            "2027-p4-earth_science2-q01",
+            "2027-p4-earth_science2-q02",
+            "2027-p4-earth_science2-q03",
+            "2027-p4-earth_science2-q04",
+            "2027-p4-earth_science2-q05",
+            "2027-p4-earth_science2-q06",
+            "2027-p4-earth_science2-q07",
+            "2027-p4-earth_science2-q08",
+            "2027-p4-earth_science2-q09",
+            "2027-p4-earth_science2-q10",
+            "2027-p4-earth_science2-q11",
+            "2027-p4-earth_science2-q12",
+            "2027-p4-earth_science2-q13",
+            "2027-p4-earth_science2-q14",
+            "2027-p4-earth_science2-q15",
+            "2027-p4-earth_science2-q16",
+            "2027-p4-earth_science2-q17",
+            "2027-p4-earth_science2-q18",
+            "2027-p4-earth_science2-q19",
+            "2027-p4-earth_science2-q20"
+          ],
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "d386cfef0cd8a056e3c97ed3f7bcd7a47de9a53672019ba12ad72e25741b2d8c",
+            "3c8e37d0fbda18ca605ca8ad3ab14ef3808106915456a4ccaa0b61f37fe6646a",
+            "9f8bf4d9e21b9b1660543ee9701f2e3e56acda328d2df82b9141cca81e32459a",
+            "47f7b1d8c30ba33a1aa0ed28a9f5a42e3c7f3e52b6cecec2274c3cb8eefd8e61"
+          ],
+          "usage": {},
+          "time_seconds": 602.166,
+          "thread_id": "702ccac1-086a-4bda-9279-9254591e74bf",
+          "status": "error",
+          "error": "CLAUDE_ABORTED: request cancelled or timed out",
+          "api_usage_unknown": true,
+          "finished_at": "2026-12-05T06:35:38.669Z"
+        }
+      ]
+    }
+  },
+  "iterations": [
+    {
+      "iteration": 1,
+      "started_at": "2026-12-05T02:46:43.905Z",
+      "pending_groups": [
+        "2027-p4-korean_history",
+        "2027-p4-ethics_life",
+        "2027-p4-ethics_thought",
+        "2027-p4-korean_geography",
+        "2027-p4-world_geography",
+        "2027-p4-east_asian_history",
+        "2027-p4-world_history",
+        "2027-p4-economics",
+        "2027-p4-politics_law",
+        "2027-p4-society_culture",
+        "2027-p4-physics1",
+        "2027-p4-chemistry1",
+        "2027-p4-life_science1",
+        "2027-p4-earth_science1",
+        "2027-p4-physics2",
+        "2027-p4-chemistry2",
+        "2027-p4-life_science2",
+        "2027-p4-earth_science2"
+      ]
+    },
+    {
+      "iteration": 2,
+      "started_at": "2026-12-05T04:15:03.528Z",
+      "pending_groups": [
+        "2027-p4-ethics_life",
+        "2027-p4-ethics_thought",
+        "2027-p4-korean_geography",
+        "2027-p4-world_geography",
+        "2027-p4-politics_law",
+        "2027-p4-society_culture",
+        "2027-p4-physics1",
+        "2027-p4-chemistry1",
+        "2027-p4-life_science1",
+        "2027-p4-earth_science1",
+        "2027-p4-physics2",
+        "2027-p4-chemistry2",
+        "2027-p4-life_science2",
+        "2027-p4-earth_science2"
+      ]
+    },
+    {
+      "iteration": 3,
+      "started_at": "2026-12-05T05:25:21.314Z",
+      "pending_groups": [
+        "2027-p4-ethics_life",
+        "2027-p4-ethics_thought",
+        "2027-p4-korean_geography",
+        "2027-p4-world_geography",
+        "2027-p4-politics_law",
+        "2027-p4-society_culture",
+        "2027-p4-physics1",
+        "2027-p4-chemistry1",
+        "2027-p4-life_science1",
+        "2027-p4-earth_science1",
+        "2027-p4-physics2",
+        "2027-p4-chemistry2",
+        "2027-p4-life_science2",
+        "2027-p4-earth_science2"
+      ]
+    },
+    {
+      "iteration": 1,
+      "started_at": "2026-12-10T08:51:56.632Z",
+      "pending_groups": [
+        "2027-p4-ethics_life"
+      ]
+    },
+    {
+      "iteration": 2,
+      "started_at": "2026-12-10T09:21:58.862Z",
+      "pending_groups": [
+        "2027-p4-ethics_life"
+      ]
+    },
+    {
+      "iteration": 3,
+      "started_at": "2026-12-10T09:52:03.047Z",
+      "pending_groups": [
+        "2027-p4-ethics_life"
+      ]
+    },
+    {
+      "iteration": 1,
+      "started_at": "2026-12-10T10:22:06.819Z",
+      "pending_groups": [
+        "2027-p4-ethics_thought"
+      ]
+    },
+    {
+      "iteration": 2,
+      "started_at": "2026-12-10T10:52:09.042Z",
+      "pending_groups": [
+        "2027-p4-ethics_thought"
+      ]
+    },
+    {
+      "iteration": 3,
+      "started_at": "2026-12-10T11:22:11.623Z",
+      "pending_groups": [
+        "2027-p4-ethics_thought"
+      ]
+    },
+    {
+      "iteration": 1,
+      "started_at": "2026-12-10T11:52:14.927Z",
+      "pending_groups": [
+        "2027-p4-korean_geography"
+      ]
+    },
+    {
+      "iteration": 2,
+      "started_at": "2026-12-10T12:22:15.155Z",
+      "pending_groups": [
+        "2027-p4-korean_geography"
+      ]
+    },
+    {
+      "iteration": 3,
+      "started_at": "2026-12-10T12:52:19.818Z",
+      "pending_groups": [
+        "2027-p4-korean_geography"
+      ]
+    },
+    {
+      "iteration": 1,
+      "started_at": "2026-12-10T13:22:23.120Z",
+      "pending_groups": [
+        "2027-p4-world_geography"
+      ]
+    },
+    {
+      "iteration": 2,
+      "started_at": "2026-12-10T13:52:25.333Z",
+      "pending_groups": [
+        "2027-p4-world_geography"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 100687,
+    "cached_input_tokens": 2612,
+    "cache_write_input_tokens": 86407,
+    "output_tokens": 323897,
+    "reasoning_output_tokens": 0
+  },
+  "wall_time_seconds": 32478.521999999997,
+  "prompt_hash": "737b5f5c60caa8f1600026837e29a887fec6b6e317a11ebc80c90af2fb63e8a2",
+  "source_hashes": {
+    "exams/pdf/2027/period4/과학탐구_물리학Ⅰ_문제지.pdf": "5f42a2d432cf8e101d78a3f27d817fc29683830f3894d94ff9eb910272cedd0f",
+    "exams/pdf/2027/period4/과학탐구_물리학Ⅱ_문제지.pdf": "52057a30fae2b2d37b5c52000a5ee427487b5eadf52414de7c935289091502e4",
+    "exams/pdf/2027/period4/과학탐구_생명과학Ⅰ_문제지.pdf": "f57fe7a67564af11898d1989c4aae5fc7cda408c3f4f4980dbcf1f27bc4d51b6",
+    "exams/pdf/2027/period4/과학탐구_생명과학Ⅱ_문제지.pdf": "b5a8be5c2f96f6f8a915389304805d60b9a2d10af40576a0cf0b2acd85ded899",
+    "exams/pdf/2027/period4/과학탐구_지구과학Ⅰ_문제지.pdf": "6d96ca46e1f98cbe6210c512431a89a23143ad887facc23d07201ecd43b1a977",
+    "exams/pdf/2027/period4/과학탐구_지구과학Ⅱ_문제지.pdf": "cf51bb90d9922be24954bacc1670a45d87f777eea46c6e3e0c7746178500ba28",
+    "exams/pdf/2027/period4/과학탐구_화학Ⅰ_문제지.pdf": "7667a6ba4025844198565e2952732d92f807ccc551f78cf617cd1f29cac2c32d",
+    "exams/pdf/2027/period4/과학탐구_화학Ⅱ_문제지.pdf": "44bb8ef49c21b628731ce2619db61938d1d310cec86ce9e1ffa0079fdf3246b6",
+    "exams/pdf/2027/period4/사회탐구_경제_문제지.pdf": "fa28b14ffbeb309ff4269c68fd57afbb0606f98fa0b57044ce8603f3b30af4e2",
+    "exams/pdf/2027/period4/사회탐구_동아시아사_문제지.pdf": "a7707400aeefb9b177d588c39263cff696155eab4dd7746072273cca622146a6",
+    "exams/pdf/2027/period4/사회탐구_사회문화_문제지.pdf": "af8e6af1873eb6bb3cd96658a5c694253aa6283bb88c0ec3cd0d7bc463621b36",
+    "exams/pdf/2027/period4/사회탐구_생활과윤리_문제지.pdf": "05368742acddf5a5602bcd373c57dc035ec47a8202285268bc9ab69af85ff4d6",
+    "exams/pdf/2027/period4/사회탐구_세계사_문제지.pdf": "8f9f7fef69732c9434e8f9d4c6d036110e0fc0175b540f94d5929220f8ddbb19",
+    "exams/pdf/2027/period4/사회탐구_세계지리_문제지.pdf": "623b1fed75f2469872266fd81f611c231b9d81a6214ae04727879287ae8f7a10",
+    "exams/pdf/2027/period4/사회탐구_윤리와사상_문제지.pdf": "4a7433a4a5fa0841922313e6217f8e8d1f63f08edcd31da9a3d59afdf6c5d7d7",
+    "exams/pdf/2027/period4/사회탐구_정치와법_문제지.pdf": "56814f06a14f618df3e44faba1113f427b5673a6b9e7a8be0e11ee71775c810d",
+    "exams/pdf/2027/period4/사회탐구_한국지리_문제지.pdf": "e25c10f2c27695d99d8319473cf7d71c75792448af4b17659185a856b0fd5bf7",
+    "exams/pdf/2027/period4/한국사영역_문제지.pdf": "d1f8e1fea1ae2fd2d52caf531fd4a0ac55b4220a386c4f405edd52298664ede8"
+  },
+  "updated_at": "2026-12-10T14:04:23.886Z",
+  "billing": {
+    "method": "claude_subscription",
+    "api_key_used": false,
+    "extra_usage_disabled": true,
+    "verification": "live_UI_disabled_extra_usage_and_SDK_accountInfo"
+  },
+  "completed": false,
+  "finished_at": "2026-12-10T14:04:23.886Z",
+  "protocol_history": [
+    {
+      "cause": "user_limit_change",
+      "changed_at": "2026-12-10T08:51:56.163Z",
+      "note": "User decided on 2026-12-10 to raise the request time limit to 1800s and the reference cost cap to 25 USD for the raised-effort runs, and to rerun only unsubmitted groups",
+      "protocol": {
+        "model": "claude-haiku-5-5-max",
+        "provider": "anthropic",
+        "effort": "max",
+        "api_model": "claude-haiku-5-5",
+        "sdk_version": "0.3.296",
+        "tools": "disabled",
+        "input": "original PDF rendered at 200 DPI",
+        "english_listening": "official transcript rendered as images",
+        "max_iterations": 3,
+        "group_timeout_seconds": 600,
+        "concurrency": 2,
+        "cost_limit_usd": 25,
+        "subscription_only": true,
+        "api_key_fallback": false
+      }
+    }
+  ],
+  "user_limits": {
+    "group_timeout_seconds": 1800,
+    "cost_limit_usd": 25,
+    "note": "User decided on 2026-12-10 to raise the request time limit to 1800s and the reference cost cap to 25 USD for the raised-effort runs, and to rerun only unsubmitted groups",
+    "changed_at": "2026-12-10T08:51:56.163Z"
+  },
+  "user_retries": [
+    {
+      "index": 1,
+      "group": "2027-p4-ethics_life",
+      "authorized_at": "2026-12-10T08:51:56.626Z",
+      "note": "User decided on 2026-12-10 to raise the request time limit to 1800s and the reference cost cap to 25 USD for the raised-effort runs, and to rerun only unsubmitted groups",
+      "answers_before": 80,
+      "finalization_before": null
+    },
+    {
+      "index": 2,
+      "group": "2027-p4-ethics_thought",
+      "authorized_at": "2026-12-10T10:22:06.814Z",
+      "note": "User decided on 2026-12-10 to raise the request time limit to 1800s and the reference cost cap to 25 USD for the raised-effort runs, and to rerun only unsubmitted groups",
+      "answers_before": 80,
+      "finalization_before": null
+    },
+    {
+      "index": 3,
+      "group": "2027-p4-korean_geography",
+      "authorized_at": "2026-12-10T11:52:14.921Z",
+      "note": "User decided on 2026-12-10 to raise the request time limit to 1800s and the reference cost cap to 25 USD for the raised-effort runs, and to rerun only unsubmitted groups",
+      "answers_before": 80,
+      "finalization_before": null
+    },
+    {
+      "index": 4,
+      "group": "2027-p4-world_geography",
+      "authorized_at": "2026-12-10T13:22:23.115Z",
+      "note": "User decided on 2026-12-10 to raise the request time limit to 1800s and the reference cost cap to 25 USD for the raised-effort runs, and to rerun only unsubmitted groups",
+      "answers_before": 80,
+      "finalization_before": null
+    }
+  ],
+  "blocked_reason": "RUN_INTERRUPTED: interrupted by process signal; resume explicitly"
+}

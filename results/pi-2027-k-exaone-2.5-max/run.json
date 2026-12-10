@@ -1,0 +1,2443 @@
+{
+  "schema_version": 2,
+  "prompt_version": 3,
+  "run_id": "2027-pre-exam-pi-k-exaone-2.5-max",
+  "academic_year": 2027,
+  "phase": "pre_exam",
+  "started_at": "2026-12-05T02:08:03.869Z",
+  "protocol": {
+    "model": "k-exaone-2.5-max",
+    "provider": "lgai",
+    "effort": "max",
+    "sdk_version": "Pi CLI 0.87.1",
+    "tools": "disabled",
+    "input": "frozen text transcription of the original PDF, format version 1",
+    "english_listening": "official transcript transcribed as text",
+    "max_iterations": 3,
+    "group_timeout_seconds": 2400,
+    "concurrency": 2,
+    "cost_limit_usd": 25,
+    "subscription_only": false,
+    "api_key_fallback": false,
+    "agent": "Pi",
+    "api_model": "k-exaone_v2.5",
+    "api_base_url": "https://api.exaone.ai/v1",
+    "max_output_tokens": 65536,
+    "effort_semantics": "max",
+    "output_format": "prompted JSON; no tools",
+    "image_resize": false,
+    "min_request_interval_ms": 2000,
+    "route_hash": "993657fc91fead9b9d97b6fb4adb079e325190f9e5a8905ef45d4c6778f66923",
+    "transcript_manifest_hash": "a5d46d79a703d2e59b4d08e616e82a96203413d6a7535f1878ecaa48d76556df",
+    "batch_max_questions": 6,
+    "recovery_policy": "one_split_recovery_pass"
+  },
+  "dataset_hash": "4c69e03b69b31b050d595a2b9905e1c2f7a1e425f2a90ed9cce44315833bd086",
+  "answers": {
+    "2027-math-common-q19": {
+      "question_id": "2027-math-common-q19",
+      "decision": "answered",
+      "answer": 31,
+      "explanation": "$f'(x)=3(x+2)(x-4)$이므로 극값은 $f(-2)=31$, $f(4)=-77$이다. 수평선 $y=k$와 곡선이 서로 다른 두 점에서 만나려면 극값에서 접해야 하므로 $k=31$ 또는 $-77$이고, $k>0$이므로 $k=31$이다.",
+      "abstain_reason": null
+    },
+    "2027-math-common-q20": {
+      "question_id": "2027-math-common-q20",
+      "decision": "answered",
+      "answer": 169,
+      "explanation": "대칭성에서 $x_1+x_2=2b$, $y_2=-y_1$이다. 두 점을 잇는 직선의 기울기는 $(x_1+x_2)-2(b+1)=-2$이므로 $p=-2$. 기울기 합 조건은 $r=x_1/b$로 두면 $\\frac{4(1-r)^2}{r(2-r)}=\\frac{100}{11}$이고, 정리하면 $36r^2-72r+11=0$이다. $x_1<b$이므로 $r=1/6$, 즉 $q=1/6$. 이때 $y_1=2(b-x_1)=5b/3$이고, $\\sin(\\pi/6)=1/2$에서 $a/2=y_1$이므로 $a=10b/3$, 따라서 $h(9)=30$이다. 따라서 $6(p+q+h(9))=6(-2+1/6+30)=169$.",
+      "abstain_reason": null
+    },
+    "2027-math-common-q21": {
+      "question_id": "2027-math-common-q21",
+      "decision": "answered",
+      "answer": 135,
+      "explanation": "임계점을 $p<q$, $M=f(p)$, $m=f(q)$, $d=q-p$라 두면 $M-m=\\frac{d^3}{2}$이다. $g'$의 점프는 왼쪽 영값 쪽에서 $m f'(r)$, 오른쪽 영값 쪽에서 $-M f'(s)$이고, (가)의 양수 $36$은 $M<0$인 경우에서 생긴다. (나)의 영점 집합 조건과 $f(2)=0$을 이용하면 $p=-1$, $q=\\frac{1}{3}$, $s=1$, $M=-9$가 되어 $f(x)=-9+(x+1)^2(x-1)$이다. 따라서 $f(5)=-9+6^2(4)=135$.",
+      "abstain_reason": null
+    },
+    "2027-math-common-q22": {
+      "question_id": "2027-math-common-q22",
+      "decision": "answered",
+      "answer": 98,
+      "explanation": "$a_n=a_{n+6}=a_{n+9}$에서 $a_{n+3}=a_n$이므로 $x=a_1$, $y=a_2$, $z=a_3$라 두면 주기는 3이다. 주어진 합 조건은 $3x+3y+2z=11$과 $7x+7y+6z=26$이므로 $x+y=\\frac{7}{2}$, $z=\\frac{1}{4}$이다. 로그 조건은 $12\\log_2 x+12\\log_2 y+11\\log_2 z=-10$, 즉 $(xy)^{12}z^{11}=2^{-10}$이고, $z=2^{-2}$이므로 $xy=2$. 구하는 값은 $\\frac{14}{xy}+\\frac{13}{yz}+\\frac{13}{zx}=\\frac{13(x+y)+14z}{xyz}=98$이다.",
+      "abstain_reason": null
+    },
+    "2027-math-common-q13": {
+      "question_id": "2027-math-common-q13",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "ㄱ에서 $g(0)=\\int_0^2 |-x+1|dx=1$이므로 참이다. ㄴ은 $f(x)=x^2-4x$일 때 $f(x)+3$의 부호가 $x=1$에서 바뀌며 양쪽 상수항의 기여가 상쇄되어 주어진 등식이 성립한다. ㄷ은 $\\alpha=f(1)=-3$일 때도 $g(\\alpha)$가 같은 식이 되므로 $\\alpha<f(1)$이라는 결론이 성립하지 않는다. 따라서 옳은 것은 ㄱ, ㄴ이다.",
+      "abstain_reason": null
+    },
+    "2027-math-common-q14": {
+      "question_id": "2027-math-common-q14",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "점 $Q$는 $(-1,2)$인데, $g(-1)=2$이고 기울기 $-1/6$인 직선도 이 점을 지난다. 무게중심 조건에서 $R=(3/2,8)$이므로 $g(3/2)=\\log_a(7/2)+2=8$, 즉 $\\log_a(7/2)=6$이다. 따라서 $a^6=7/2$이다.",
+      "abstain_reason": null
+    },
+    "2027-math-common-q15": {
+      "question_id": "2027-math-common-q15",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "$f(x)=x(x-1)(x-4)$의 부호에서 $\\delta(u)=\\lim_{t\\to u+}\\frac{f(t)}{|f(t)|}$는 $u=0$에서 $+1$, $u=1$에서 $-1$, $u=4$에서 $+1$이고 각 구간에서는 일정하다. 따라서 $g(u)=2(u-3)\\delta(u)$는 $u=1$과 $u=4$에서 왼쪽과 오른쪽 값이 달라지며, $u=0$은 오른쪽 극한과 함수값이 같아 $x^2=u\\ge0$에서는 연속이다. $u=1,4$에 각각 대응하는 $x=\\pm1,\\pm2$가 불연속점이므로 $n=4$이고, 세 번째 값은 $a_3=1$이다. $g(1)=2(1-3)(-1)=4$이므로 $n+g(a_3)=8$이다.",
+      "abstain_reason": null
+    },
+    "2027-math-common-q16": {
+      "question_id": "2027-math-common-q16",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "$5^x=\\left(\\frac{1}{25}\\right)^{x-3}=5^{-2(x-3)}$이므로 지수를 비교하면 $x=-2x+6$이다. 따라서 $3x=6$에서 $x=2$이다.",
+      "abstain_reason": null
+    },
+    "2027-math-common-q17": {
+      "question_id": "2027-math-common-q17",
+      "decision": "answered",
+      "answer": 20,
+      "explanation": "$f'(x)=6x^2+1$이므로 $f(x)=2x^3+x+C$이다. $f(1)=3+C=5$에서 $C=2$이고, 따라서 $f(2)=16+2+2=20$이다.",
+      "abstain_reason": null
+    },
+    "2027-math-common-q18": {
+      "question_id": "2027-math-common-q18",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "좌변은 $2(1+2+3+4+5)+5a=30+5a$이고, 우변은 $1^2+2^2+3^2+4^2+5^2=55$이다. 따라서 $30+5a=55$이므로 $a=5$이다.",
+      "abstain_reason": null
+    },
+    "2027-math-common-q07": {
+      "question_id": "2027-math-common-q07",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "조건에서 $f'(x)=3x^2+2ax-3a$이고 $x=1$에서 극값을 가지므로 $f'(1)=3-a=0$, 즉 $a=3$이다. 그러면 $f'(x)=3(x+3)(x-1)$이므로 $x=1$은 극소점이고 $x=-3$이 극대점이다. 따라서 극댓값은 $f(-3)=(-3)^3+3(-3)^2-9(-3)+1=28$이다.",
+      "abstain_reason": null
+    },
+    "2027-math-common-q08": {
+      "question_id": "2027-math-common-q08",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "$a=\\log_2(3^2)=2\\log_2 3$이고, $b=\\log_3 2+\\frac{1}{\\log_8 3}=\\log_3 2+\\log_3 8=4\\log_3 2$이다. 따라서 $ab=2\\cdot4\\cdot(\\log_2 3)(\\log_3 2)=8$이다.",
+      "abstain_reason": null
+    },
+    "2027-math-common-q09": {
+      "question_id": "2027-math-common-q09",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "$v(t)=3(t-1)(t-5)$이다. 따라서 $t=0$에서 $t=1$까지는 점 P가 양의 방향으로, $t=1$에서 $t=2$까지는 음의 방향으로 움직인다. 속도의 원시함수 $V(t)=t^3-9t^2+15t$에 대하여 $V(0)=0$, $V(1)=7$, $V(2)=2$이므로 이동거리는 $7+5=12$이다.",
+      "abstain_reason": null
+    },
+    "2027-math-common-q10": {
+      "question_id": "2027-math-common-q10",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "외접원의 넓이가 $17\\pi$이므로 반지름은 $R=\\sqrt{17}$이고, $\\cos C=\\frac{1}{3}$에서 $\\sin C=\\frac{2\\sqrt{2}}{3}$이다. 사인법칙과 주어진 비에서 $BC:CA=3:4$이므로 $BC=3k$, $CA=4k$라 하고, $AB=2R\\sin C=\\frac{4\\sqrt{34}}{3}$ 및 코사인법칙 $AB^2=17k^2$을 이용하면 $k\\sqrt{17}=\\frac{4\\sqrt{34}}{3}$, 즉 $k=\\frac{4\\sqrt{2}}{3}$이므로 $BC=3k=4\\sqrt{2}$이다.",
+      "abstain_reason": null
+    },
+    "2027-math-common-q11": {
+      "question_id": "2027-math-common-q11",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "점 $(1,f(1))$을 지나는 접선 $y=7x-11$에서 $f(1)=7-11=-4$이다. 곡선 $y=x^2f(x)$의 $x=1$에서의 접선의 기울기는 미분하면 $2f(1)+f'(1)$이고, 이 값이 $7$이므로 $2(-4)+f'(1)=7$이다. 따라서 $f'(1)=15$이다.",
+      "abstain_reason": null
+    },
+    "2027-math-common-q12": {
+      "question_id": "2027-math-common-q12",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "등차수열의 첫째항을 $a$, 공차를 $d$라 하면 $a_3=a+2d$, $a_8=a+7d$, $S_3=3a+3d$, $S_8=8a+28d$이다. $S_3=S_8+15$에서 $a+5d=-3$이고, $a_3=|a_8|$에 대입하면 $-3-3d=|-3+2d|$이므로 $d=-6$, $a=27$이다. 따라서 $a_4=a+3d=9$이고, $S_4=S_3+a_4=(3a+3d)+9=72$이다.",
+      "abstain_reason": null
+    },
+    "2027-korean-language_media-q43": {
+      "question_id": "2027-korean-language_media-q43",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "㉤의 ‘-거든’은 앞선 아쉬움의 이유나 배경을 제시하는 기능을 한다. 편지를 잘못 보관해 변색되었다는 사정을 통해 보존 상자의 필요성을 말하는 것이지, 편지가 변색되는 과정 자체를 설명하는 것은 아니다.",
+      "abstain_reason": null
+    },
+    "2027-korean-language_media-q44": {
+      "question_id": "2027-korean-language_media-q44",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "보라는 학급 대화방에서 ‘△△산’을 검색하여 그 산에 가 본 학급 친구를 찾으려 했다. 방문 시기를 확인하기 위한 검색이 아니었으며, 이후 경호를 이 방에 초대해 물어보자고 제안하는 데 그친다.",
+      "abstain_reason": null
+    },
+    "2027-korean-language_media-q45": {
+      "question_id": "2027-korean-language_media-q45",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "태훈은 등산 안내 센터의 등산 용품 대여와 탐방 프로그램 같은 서비스가 외국인에게도 제공된다고 말한 뒤, 산에서 연상되는 구름 그림에 그 내용을 넣자고 했다. 실제로 (나)의 오른쪽 구름 안에 해당 서비스 항목들이 제시되어 있다.",
+      "abstain_reason": null
+    },
+    "2027-math-common-q01": {
+      "question_id": "2027-math-common-q01",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "$\\sqrt[3]{32}=32^{\\frac{1}{3}}=(2^5)^{\\frac{1}{3}}=2^{\\frac{5}{3}}$이고, $4^{-\\frac{1}{3}}=(2^2)^{-\\frac{1}{3}}=2^{-\\frac{2}{3}}$이므로 곱은 $2^{\\frac{5}{3}-\\frac{2}{3}}=2^1=2$이다.",
+      "abstain_reason": null
+    },
+    "2027-math-common-q02": {
+      "question_id": "2027-math-common-q02",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "주어진 극한은 $x=1$에서의 미분계수 $f'(1)$이다. $f'(x)=8x^3+2$이므로 $f'(1)=8+2=10$이다.",
+      "abstain_reason": null
+    },
+    "2027-math-common-q03": {
+      "question_id": "2027-math-common-q03",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "양의 공비를 $r$이라 하면 $a_5=a_1r^4=r^4$, $a_3=r^2$이다. 조건 $a_5=3a_3$에서 $r^4=3r^2$이고 $r>0$이므로 $r^2=3$이다. 따라서 $a_7=a_1r^6=(r^2)^3=3^3=27$이다.",
+      "abstain_reason": null
+    },
+    "2027-math-common-q04": {
+      "question_id": "2027-math-common-q04",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "그래프에서 $x$가 $0$에 왼쪽에서 접근할 때의 좌극한값은 $3$이고, $x$가 $1$에 오른쪽에서 접근할 때의 우극한값은 $1$이다. 따라서 두 극한의 합은 $3+1=4$이다.",
+      "abstain_reason": null
+    },
+    "2027-math-common-q05": {
+      "question_id": "2027-math-common-q05",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "$F$가 $f$의 한 부정적분이므로 $F'(x)=f(x)$이다. 따라서 $\\int_0^2 f(x)dx=F(2)-F(0)$이고, $F(2)=8-4+2=6$, $F(0)=0$이므로 적분값은 $6$이다.",
+      "abstain_reason": null
+    },
+    "2027-math-common-q06": {
+      "question_id": "2027-math-common-q06",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "사인함수 $\\sin\\left(\\frac{2\\pi x}{k}\\right)$의 주기는 $k$이고, 주어진 주기가 $8$이므로 $k=8$이다. 이때 최댓값은 사인 부분이 $1$일 때 $3+k=3+8=11$이다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q25": {
+      "question_id": "2027-korean-common-q25",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "교사는 전어의 점진적 움직임에서 생기를 잃은 언어를, 돌연한 반전에서 새로운 발상과 생명력의 회복과 시의 아름다움을 읽어 냈다. ③의 ‘참신함에 대한 기대를 벗어난 언어의 상태’는 반전을 통한 참신성과 생명력 회복이라는 설명에 어긋난다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q26": {
+      "question_id": "2027-korean-common-q26",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "ⓐ는 유리가 지닌 ‘가리면서도 보여 주는’ 모순적 욕구, 즉 차단과 투과가 공존하는 미묘한 마음이다. ⓑ는 거울이 정확하게 비추면서도 좌우를 뒤집는 속성과 관련되며, ‘대상을 그대로 보려는 의지’나 ‘알 수 없는 대상에 대한 동경’으로 정리할 수 없다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q27": {
+      "question_id": "2027-korean-common-q27",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "[A]는 처음에는 ‘그’의 행동과 주변을 서술하는 시점에서 시작하지만, 곧 ‘내가 없어진 까닭’과 같은 인물 자신의 내면적·1인칭적 시선으로 초점이 옮겨 간다. 외적 갈등이나 과거 회상, 주변 인물과의 친밀한 관계를 제시하는 부분은 아니다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q28": {
+      "question_id": "2027-korean-common-q28",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "㉠은 버스 바퀴에 실린 움직임을 통해 시간의 흐름을 감각하는 장면이고, ㉡은 부상 부위에서 오는 고통의 원인을 추측하는 장면이며, ㉢은 중단했던 생각을 이어 감을 보여 준다. ㉣도 무의식중에 드러난 미소를 나타낸다. 반면 ㉤은 텅 빈 거리에서 느끼는 당혹감일 뿐, 기억된 일의 반복에 대한 의아함이 아니다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q29": {
+      "question_id": "2027-korean-common-q29",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "ⓐ의 인체 해부도는 기관지의 구조를 추상적으로는 알 수 있어도, 그가 겪는 고통의 실체나 의문을 구체적으로 해소해 주지 못한다. ⓑ의 화면은 거리와 사물을 비추는 매개물로서, 그 화면 속에 이동하는 ‘그’의 외적 형상을 포착해 보여 준다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q30": {
+      "question_id": "2027-korean-common-q30",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "‘내일의 필름’을 향한 창문은 새로운 삶에 대한 상상적 가능성을 암시하지만, 지문은 ‘상상력의 한도 내에서’ 자아와 상황을 새롭게 그릴 수 있다고 말한다. 따라서 상상력의 한계를 뛰어넘어야만 새로운 삶의 방식을 찾을 수 있다는 식의 해석은 적절하지 않다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q31": {
+      "question_id": "2027-korean-common-q31",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "(가)는 후반부의 '갖가지 악기 소리에 천지가 진동하니'와 같은 표현에서 청각적 이미지를 활용하여 관아 행사의 고조된 분위기를 드러낸다. 다른 선택지의 명암 대비, 반복을 통한 일체감, 의인화된 대상과의 대화 등은 해당 작품의 표현 특징으로 확인하기 어렵다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q32": {
+      "question_id": "2027-korean-common-q32",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "㉡의 '가마를 끄는 말이 편토록 명령하니'는 가마를 끄는 말을 배려하거나 운행을 조정한 표현에 가깝고, 여정 중 들른 장소에서 이동 수단을 바꾸어 동행하는 이들이 쉬도록 지시했다는 내용은 본문에 없다. 나머지 설명은 각 구절의 맥락과 자연스럽게 부합한다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q33": {
+      "question_id": "2027-korean-common-q33",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "(다)의 '남풍이 건듯 불어 문을 열고 방에 드네'는 문을 열고 들어오는 주체를 남풍으로 설정하여 자연 현상에 능동성과 행위 주체로서의 존재감을 부여한 표현이다. 따라서 ⓑ를 여는 장면을 자연 현상의 의인화로 이해하는 ④가 가장 적절하다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q34": {
+      "question_id": "2027-korean-common-q34",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "(가)의 '백련화 한 가지'는 달빛 자체를 빗댄 표현이라 단정할 수 없고, '경외감'보다는 미적 감상과 흥취에 가깝다. 또한 (나)의 기러기는 풍경과 단순히 대비되어 화자와 동일시된다기보다는 고향 소식을 전하는 매개이자 애상적 정서를 환기하는 소재로 이해하는 것이 적절하다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q19": {
+      "question_id": "2027-korean-common-q19",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "ⓐ는 떠나려는/머무르려는 어머니를 설득하려는 자식의 애절한 눈물이고, ⓑ는 간절한 권유를 받아들인 끝에 허락하며 흘린 눈물이다. ⓓ는 무고를 안타까워하는 탄식, ⓔ는 죄인의 처지를 딱하게 여기는 한숨이어서 다른 설명과 구별된다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q20": {
+      "question_id": "2027-korean-common-q20",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "최형은 범한이 화씨 집안의 일에 사사건건 끼어든 것을 꾸짖어 끌어낸 것이지, 그에게 화씨 가문과의 친족 관계를 캐물은 것이 아니다. 또한 범한의 언행은 자신의 말을 정상적으로 가로막았다기보다, 최형의 질책과 격분해 벌어진 월권으로 보는 것이 타당하다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q21": {
+      "question_id": "2027-korean-common-q21",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "최형은 화진의 자백을 진실로 확신한 것이 아니라, 오히려 앞서 무고임을 알아차리고 거짓 자백의 가능성까지 걱정하며 부당한 판결을 망설인 인물이다. 그런데도 그를 즉각 풀어주지 못하고 옥에 가두는 소극적 처신을 보여, 이 점이 화진의 위기를 길고 불안하게 만든다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q22": {
+      "question_id": "2027-korean-common-q22",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "(가)에서는 ‘이다지도 욕될까’, ‘무슨 기쁨을 바라 살아왔던가’처럼 스스로를 향한 물음의 형식을 통해 지난 삶을 반성하고 있다. 이는 대상의 속성을 단순히 묘사하는 데 그치지 않고 화자 자신의 내면을 성찰하는 태도로 드러난다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q23": {
+      "question_id": "2027-korean-common-q23",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "‘녹 낀 구리거울’이나 ‘수은으로 닫힌 거울의 배면’은 대상을 가리거나 차단하는 장치가 아니라, 오히려 반사를 가능하게 하는 조건으로 제시된다. 특히 (다)에서 수은으로 배면이 닫힌 거울은 빛을 통과시키지 않아 반영을 뚜렷하게 만들 뿐, 비친 상에 대한 주체의 시선 자체를 가로막는다고 보기는 어렵다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q24": {
+      "question_id": "2027-korean-common-q24",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "㉠은 지나온 24년 1개월의 삶을 되짚으며 ‘무슨 기쁨’을 바라며 살아왔는지 스스로 묻는 회고이고, ㉡은 젊은 날의 ‘부끄런 고백’을 돌아보며 그 행동을 반성하는 내용이다. 두 표현 모두 현재와 미래의 시점에서 자신의 지난 삶을 죄스럽고 부끄럽게 되짚는 기능을 한다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q13": {
+      "question_id": "2027-korean-common-q13",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "문맥에서 ⓒ의 ‘떨어질’은 실행 속도가 낮아진다는 뜻이므로 ‘저하되다’로 바꾸는 것이 자연스럽다. ⓐ는 사용, ⓑ는 번호 부여, ⓓ는 배치, ⓔ는 검색의 의미여서 제시된 다른 말들로 대체하기 어렵다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q14": {
+      "question_id": "2027-korean-common-q14",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "본문은 표현을 진위 검증이 가능한 사실 표현과 가치 판단에 관련된 의견 표현으로 구분한다. 따라서 의견 표현의 진위가 가치 판단에 따라 판별된다는 ①은 본문과 맞지 않는다. 나머지 ②~⑤는 헌법 제21조, 민법 제751조, 사회적 평가로서의 명예에 관한 서술과 일치한다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q15": {
+      "question_id": "2027-korean-common-q15",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "㉠은 널리 알려진 사실을 밝히면서 한 의견 표현이 경멸적이더라도 그 의견 자체에는 원칙적으로 명예훼손 책임을 묻지 않는 법리이고, ㉡은 아무 사실도 밝히지 않고 암시된 허위의 명예훼손적 사실이 드러난 경우에 책임을 지는 법리이다. 그러므로 ㉠의 성격을 ㉡과 구별하여 설명한 ③이 가장 적절하다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q16": {
+      "question_id": "2027-korean-common-q16",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "[주장]의 핵심은 기존 법리의 엄격한 진실성 입증 부담을 완화하고, 공익 사항에 관해 정직하게 표명한 의견의 책임을 면제함으로써 표현의 자유와 명예 보호의 조화를 도모하자는 것이다. ⑤는 이러한 완화·조화의 취지를 가장 직접적으로 반영한다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q17": {
+      "question_id": "2027-korean-common-q17",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "㉯은 모욕적·경멸적 인신공격 표현도 민사상 명예훼손과 동일한 유형의 책임을 진다고 보는 입장이다. 그런데 ③은 형사상 명예훼손과 모욕의 구분을 근거로 민사상 명예훼손 책임을 부정하므로 ㉯의 취지와 정반대이다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q18": {
+      "question_id": "2027-korean-common-q18",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "심 씨는 상공이 화진을 대를 이을 사람으로 생각하자 가문 사람들이 심 씨와 화춘을 없는 사람 취급했다고 말한다. 이는 화진에게 대를 잇게 하려는 조치가 가문 내에서 자신과 아들 화춘이 무시당한 원인이 되었다는 인식으로, ②가 가장 적절하다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q07": {
+      "question_id": "2027-korean-common-q07",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "(가)의 첫 문단은 고려 말부터 조선 건국 초기까지 이어진 배불 논의의 사회적 배경을, (나)의 첫 문단은 전란 이후 조선 왕조의 불교 정책 변화와 그에 대한 유학자들의 인식 형성 배경을 제시한다. 두 문단 모두 논의의 전개 과정을 요약하기보다 논의가 이루어진 시대적 조건을 설명하는 공통된 기능을 한다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q08": {
+      "question_id": "2027-korean-common-q08",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "제시문의 독일 철학자는 불교의 ‘공’을 ‘무(無)’로 이해하여 불교를 공허하고 현실과 단절된 것으로 평가하였다. 반면 ‘모든 존재가 상호 의존한다’는 식의 ‘공’ 해석은 기화가 주장한 내용이므로, 독일 철학자가 그러한 의미로 ‘공’을 이해한 것으로 묶는 설명은 적절하지 않다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q09": {
+      "question_id": "2027-korean-common-q09",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "‘사람의 도리를 무너뜨리는’의 ‘무너뜨리다’는 도덕적 질서나 규범의 기반을 허물어 훼손한다는 비유적 의미로 쓰였다. ①의 ‘불합리한 차별을 무너뜨리다’ 역시 추상적인 사회적 관행이나 질서를 제거한다는 의미로 가장 가깝고, ③과 ④는 물리적 붕괴, ②와 ⑤는 기세나 경쟁 상대를 꺾는 의미에 가깝다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q10": {
+      "question_id": "2027-korean-common-q10",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "프레임은 물리 메모리, 즉 용량이 작은 주기억 장치를 균등하게 분할한 것이다. 보조 기억 장치의 일부가 가상 메모리로 쓰여 페이지가 만들어지는 반면, 프레임은 보조 기억 장치에 만들어지는 것이 아니므로 ④는 본문과 어긋난다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q11": {
+      "question_id": "2027-korean-common-q11",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "원하는 페이지와 프레임의 번호 쌍이 TLB에 존재하는 ‘히트’이면 CPU가 해당 프레임의 명령어와 데이터를 즉시 처리하므로 명령어 실행을 중지할 필요가 없다. 명령어 실행이 중지되고 운영 체제가 페이지 적중 또는 부재를 처리하는 것은 TLB ‘미스’의 경우이다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q12": {
+      "question_id": "2027-korean-common-q12",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "TLB에서 번호 쌍이 계속 교체되면 같은 페이지에 대한 미스가 반복되어 페이지 테이블 탐색과 운영 체제의 개입이 다시 늘어날 수 있다. 이는 재생 속도가 정상으로 회복되는 원인이라기보다 지연이 계속되거나 재발하는 요인에 가깝다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q01": {
+      "question_id": "2027-korean-common-q01",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "글은 디지털 문서의 정의와 특징, 정보망 형성, 읽기 목적에서 멀어지는 원인을 설명하지만 디지털 문서가 등장한 시기는 제시하지 않는다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q02": {
+      "question_id": "2027-korean-common-q02",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "글에서 적극적 탐색은 탐색의 양을 늘리는 것이 아니라 심층적 이해에 도움이 되는 정보를 찾는 태도라고 하였다. 따라서 탐색의 양을 우선시하라는 ④는 적절하지 않다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q03": {
+      "question_id": "2027-korean-common-q03",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "ⓒ는 여러 누리집을 검색한 결과를 바탕으로 문서의 정보가 허위라고 판단했으므로, 정보의 진위와 출처를 확인하는 신뢰성 검증 ㉡을 수행한 사례이다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q04": {
+      "question_id": "2027-korean-common-q04",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "(가)의 첫 문단은 고려 말의 불교 인식과 조선 건국 후의 배불론 배경을, (나)의 첫 문단은 전란 이후 조선의 변화한 정책 기조를 제시한다. 두 문단 모두 논의와 관련된 사회적 배경을 다루고 있다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q05": {
+      "question_id": "2027-korean-common-q05",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "기화는 불교의 실천 윤리와 인과응보, 승려의 사회적 책임을 들어 불교가 국가와 사회에 해가 되지 않는다고 보았다. 그러나 불교와 유교가 국가 운영의 책무를 서로 대신할 수 있다는 주장은 하지 않았으며, 두 종교의 공존을 인정해야 한다고 하였다.",
+      "abstain_reason": null
+    },
+    "2027-korean-common-q06": {
+      "question_id": "2027-korean-common-q06",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "김만중은 불교와 유교의 개념 및 실천이 유사하고 역사적으로 서로 영향을 주었다는 점을 중시하였다. 따라서 두 사유 체계의 독자성만 강조하여 그 접점을 간과한 김정희의 태도는 김만중의 관점에서 비판할 수 있다.",
+      "abstain_reason": null
+    },
+    "2027-korean-language_media-q35": {
+      "question_id": "2027-korean-language_media-q35",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "‘바퀴만은’은 ‘바퀴+만+은’으로 분석되어 의존 형태소가 둘이고, ‘돌아요’는 어간 ‘돌-’에 어말어미 ‘-아요’가 결합한 구조라 의존적인 요소가 하나이다. 따라서 두 직접 구성 요소의 의존 형태소 개수가 다르다.",
+      "abstain_reason": null
+    },
+    "2027-korean-language_media-q36": {
+      "question_id": "2027-korean-language_media-q36",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "ⓑ의 ‘먹음새’와 ‘먹새’는 접미사 ‘-새’가 붙은 파생어로 보아야 하므로, 이를 ㉢처럼 통사적 합성어와 비통사적 합성어의 짝이라고 설명한 것은 적절하지 않다. ㉢의 ‘꽃도미’와 ‘붉돔’만 그러한 합성어 짝에 해당한다.",
+      "abstain_reason": null
+    },
+    "2027-korean-language_media-q37": {
+      "question_id": "2027-korean-language_media-q37",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "㉠에서 ‘우리 언니가 (선물을) 보낸’의 수식 대상은 뒤 절의 생략과 관련되지만 생략된 것은 목적어이고, 부사어가 생략된 안긴절로 보기 어렵다. 부사어가 생략된 예는 ‘내 친구가 (동아리에) 소속된’처럼 ㉡에서 찾을 수 있다.",
+      "abstain_reason": null
+    },
+    "2027-korean-language_media-q38": {
+      "question_id": "2027-korean-language_media-q38",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "‘희수의 누나’는 누나의 이름이 희수라는 뜻이 아니라 희수의 누나라는 뜻이므로 ㉡의 해석이고, ‘한 장의 사진에 자신과 친구들의 모습을 담고’는 함께 사진에 등장하는 상황인 ㉢에 해당한다. 또한 ‘모두 참석하지는 않았다’는 전원이 참석한 것은 아님을 뜻해 ‘참석한 친구가 있다’는 ㉤의 의미를 포함한다.",
+      "abstain_reason": null
+    },
+    "2027-korean-language_media-q39": {
+      "question_id": "2027-korean-language_media-q39",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "‘ᄉᆞᅀᅵ > 사이’에서는 둘째 음절의 ‘ㅣ’가 15세기 국어에서도 단모음이었던 ‘ㅣ’의 영향으로 이어져 ㉠이 확인된다. ‘고개 > 고개’에서는 15세기의 이중모음 ‘ㅐ’가 현대의 단모음 ‘ㅐ’로 변한 모습이므로 ㉡이 확인된다.",
+      "abstain_reason": null
+    },
+    "2027-korean-language_media-q40": {
+      "question_id": "2027-korean-language_media-q40",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "진행자는 처음에 어진의 보관 방법을 화제로 꺼냈고, 오동나무의 효용과 습기·해충에 관한 설명은 전문가가 먼저 제시한 내용이다. 진행자가 “오동나무를 쓰는 이유”를 직접 묻는 장면은 나타나지 않는다.",
+      "abstain_reason": null
+    },
+    "2027-korean-language_media-q41": {
+      "question_id": "2027-korean-language_media-q41",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "세은은 방송에서 본 내용과 자신이 추가로 찾아본 내용을 함께 정리한다고 밝혀 방송을 참고했음을 드러냈다. 이에 대해 우디는 방송에서 장황에 대한 내용이 없었던 점을 지적하며 의문을 제기했다.",
+      "abstain_reason": null
+    },
+    "2027-korean-language_media-q42": {
+      "question_id": "2027-korean-language_media-q42",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "블로그에는 기록물 보존 상자를 늦게 알게 된 데 대한 아쉬움만 나타낼 뿐, 구매 절차 자체의 아쉬움이나 절차 관련 내용을 제시하지 않았다. 구매 대상이 개인도 될 수 있다는 정보는 있으나 구매 절차의 문제는 아니다.",
+      "abstain_reason": null
+    },
+    "2027-math-geometry-q23": {
+      "question_id": "2027-math-geometry-q23",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "$\\vec a=(1,0)$이고 $\\vec b=(3,-2)$이므로 $2\\vec a+\\vec b=(5,-2)$이다. 따라서 모든 성분의 합은 $5+(-2)=3$이다.",
+      "abstain_reason": null
+    },
+    "2027-math-geometry-q24": {
+      "question_id": "2027-math-geometry-q24",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "꼭짓점 $(-1,0)$과 초점 $(3,0)$ 사이의 거리는 $4$이므로 포물선의 식은 $y^2=16(x+1)$이다. 점 $(0,a)$를 대입하면 $a^2=16$이고, $a>0$이므로 $a=4$이다. 따라서 선택지는 ④이다.",
+      "abstain_reason": null
+    },
+    "2027-math-geometry-q25": {
+      "question_id": "2027-math-geometry-q25",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "내분점이 $yz$평면 위에 있으므로 $x$좌표가 $0$이다: $(a+2(-3))/3=0$에서 $a=6$. 외분점은 $x$축 위에 있으므로 $(3B-2A)$의 $y,z$좌표가 $0$이고, $3b+6=0$, $3c-12=0$에서 $b=-2$, $c=4$이다. 따라서 $a+b+c=8$이고 선택지는 ③이다.",
+      "abstain_reason": null
+    },
+    "2027-math-geometry-q26": {
+      "question_id": "2027-math-geometry-q26",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "타원의 초점거리를 $c$ ($c^2=a^2-b^2$)라 하면, $x=c$에서의 $y$좌표는 $\\pm b^2/a$이므로 $PQ=2b^2/a=6$에서 $b^2=3a$이다. 또한 $\\overline{PF'}^2=(2c)^2+(b^2/a)^2=49$에 $c^2=a^2-b^2$을 대입하면 $4(a^2-3a)+9=49$, 즉 $a^2-3a-10=0$이 되어 $a=5$이다. 그러므로 $a^2+b^2=25+15=40$이고 선택지는 ⑤이다.",
+      "abstain_reason": null
+    },
+    "2027-math-geometry-q27": {
+      "question_id": "2027-math-geometry-q27",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "정육각형에서 한 변의 길이가 $4$이고 $M$은 $EF$의 중점이므로, $M$의 밑면 위 정사영 $N$에 대해 $GI=AC=4\\sqrt3$이다. 한 변의 방향을 이용하면 $N$에서 직선 $GI$까지의 수평거리는 $5$이다. 높이가 $2\\sqrt6$이므로 $M$에서 직선 $GI$까지의 3차원 거리는 $\\sqrt{5^2+(2\\sqrt6)^2}=7$이고, 따라서 넓이는 $\\frac12\\cdot4\\sqrt3\\cdot7=14\\sqrt3$이며 선택지는 ①이다.",
+      "abstain_reason": null
+    },
+    "2027-math-geometry-q28": {
+      "question_id": "2027-math-geometry-q28",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "$\\vec a=\\overrightarrow{OA}$, $\\vec b=\\overrightarrow{OB}$라 하면 $|\\vec a|^2=8$, $|\\vec b|^2=4$, $\\vec a\\cdot\\vec b=4$이다. $\\overrightarrow{OP}=s\\vec a$, $\\overrightarrow{OQ}=t\\vec b$ ($0\\le s,t\\le1$)로 놓으면 조건 (가)에서 $\\overrightarrow{OR}=2s\\vec a-t\\vec b$이고, 이를 (나)에 대입하면 $6s-t\\ge5$를 얻는다. 목적함수 $f=\\overrightarrow{OR}\\cdot\\overrightarrow{BR}=32s^2+4t^2-16st-8s+4t$는 이 영역에서 최댓값 $24$, 최솟값 $76/5$($s=9/10,t=2/5$)를 가지므로 $M+m=24+76/5=196/5$이고 선택지는 ④이다.",
+      "abstain_reason": null
+    },
+    "2027-math-geometry-q29": {
+      "question_id": "2027-math-geometry-q29",
+      "decision": "answered",
+      "answer": 45,
+      "explanation": "포물선의 성질에서 $\\overline{AF}=\\overline{AB}=d$이고, $B=(-p,y_A)$이므로 $\\overline{BF}=2\\sqrt{pd}=L$라 둘 수 있다. 쌍곡선의 초점거리는 $d/2$이고, $C$는 $B$에 가까운 꼭짓점이라 $BC=L/8$이며 $F$가 쌍곡선 위에 있으므로 $2\\alpha=L-d$; 이로부터 $\\alpha=d/2-L/8$을 연립하면 $L=8d/5$, $p=16d/25$이다. 이때 $x_A=d-p=9p/16$, $y_A=3p/2$, $\\alpha=15p/32$, $\\beta=5p/8$인 쌍곡선의 양의 기울기 점근선과 $F$의 거리는 $15p/8$이므로 $p=8$이고, 삼각형 ABF의 둘레는 $2d+L=2\\cdot\\frac{25p}{16}+\\frac{5p}{2}=45$이다.",
+      "abstain_reason": null
+    },
+    "2027-math-geometry-q30": {
+      "question_id": "2027-math-geometry-q30",
+      "decision": "answered",
+      "answer": 223,
+      "explanation": "평면 $\\alpha$를 $z=2\\sqrt5$라 하면 원 $C_1$의 반지름은 $\\sqrt{(3\\sqrt5)^2-(2\\sqrt5)^2}=5$이고, $\\overline{AB}=10$은 지름이다. $\\overline{BC}=2\\sqrt{10}$과 반지름 $5$에서 $C$의 $AB$ 방향 성분의 크기는 $1$, $AB$에 수직인 성분의 크기는 $\\sqrt{5^2-1^2}=2\\sqrt6$이며, $CD$는 $\\alpha$의 법선 방향이므로 $D$의 $z$좌표는 $-2\\sqrt5$이다. 평면 $OAB$는 $OH$와 $AB$를 포함하므로 $D$에서 $OAB$까지의 거리는 $2\\sqrt6$이고 $S_2$의 반지름은 $r=2\\sqrt6$; $|D|=3\\sqrt5$이므로 교선 $C_2$의 반지름 제곱은 $45-(66/(2|D|))^2=104/5$이며, 정사영 인자 $|D_z|/|D|=2/3$를 곱하면 넓이는 $\\frac{208}{15}\\pi$가 되어 $p+q=15+208=223$이다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q01": {
+      "question_id": "2027-english-english-q01",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "여성은 헬스장 관리자로서 회원들에게 실내에서는 반드시 깨끗한 운동화를 신어야 한다는 규칙을 상기시키고 있다. 더러운 신발은 먼지를 들여와 기구 고장과 건강 문제를 일으킬 수 있다고 설명한다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q02": {
+      "question_id": "2027-english-english-q02",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "남자는 불꽃놀이의 아름다움은 인정하지만, 불꽃놀이가 유독 화학물질을 남겨 환경을 오염시킬 수 있다고 말한다. 또한 큰 소음과 섬광이 새들을 놀라게 할 수 있다고 덧붙인다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q03": {
+      "question_id": "2027-english-english-q03",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "여성은 개인적인 이야기를 공유하면 상대에게 신뢰를 느끼게 하고, 상대도 열린 마음으로 자신의 이야기를 하게 되어 관계가 가까워진다고 말한다. 따라서 핵심은 개인적 이야기 공유가 대인 관계를 강화한다는 것이다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q04": {
+      "question_id": "2027-english-english-q04",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "대화에서는 창가의 블라인드를 줄무늬 무늬라고 설명하지만, 그림의 ③은 하트 무늬 롤 블라인드로 제시되어 있다. 나머지 두 소파, 별 모양 시계, 책장, 찻주전자는 대화 내용과 일치한다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q05": {
+      "question_id": "2027-english-english-q05",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "남자는 음향 장비를 이미 점검했고 간식은 센터에서 제공한다고 말한 뒤, 학교 로비에서 동아리 티셔츠를 가져와야 한다고 한다. 이에 여자가 자신이 하겠다고 답하므로 여자가 할 일은 동아리 티셔츠를 가져오는 것이다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q06": {
+      "question_id": "2027-english-english-q06",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "입장권 5장은 1인 10달러씩 총 50달러이고, 특별 전시 입장권 5장은 1인 4달러씩 총 20달러이다. 합계 70달러에서 10퍼센트 할인을 적용하면 63달러가 된다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q07": {
+      "question_id": "2027-english-english-q07",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "여자는 주말 아르바이트를 하지 않는다고 하고, 토론 대회는 다음 달로 연기되었다고 밝힌다. 이후 이번 주말에 가족과 캠핑을 간다고 말하므로, K-music Pop-up Market에 갈 수 없는 이유는 가족과의 캠핑이다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q08": {
+      "question_id": "2027-english-english-q08",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "대화에는 행사 기간, 시 웹사이트를 통한 사전 등록, 2달러의 참가비, 건축 역사에 관한 특별 강연이 언급된다. 그러나 기념품에 대한 언급은 나오지 않는다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q09": {
+      "question_id": "2027-english-english-q09",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "안내 방송은 한복이 없는 학생에게 학교에서 한복을 빌려주지만, 모자나 가방 같은 한복 액세서리는 제공하지 않는다고 말한다. 따라서 액세서리가 제공된다는 설명은 내용과 일치하지 않는다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q10": {
+      "question_id": "2027-english-english-q10",
+      "decision": "answered",
+      "answer": 4,
+      "description": "",
+      "explanation": "30인치는 작다며 제외하고, 40달러는 가격이 너무 비싸다며 제외한다. 나비 모양도 제외한 뒤, 남은 후보 중 꼬리가 있는 연을 고르므로 45인치 용 모양의 ④번 연이 선택된다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q11": {
+      "question_id": "2027-english-english-q11",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "여자는 전학 온 뒤 단체의 A 그룹 명단에 이름을 추가해 달라고 요청하고, 남자는 현재 명단을 갱신 중이라고 말한다. 따라서 남자는 문제없다고 하면서 그곳에 그 이름을 올리겠다고 응답하는 것이 가장 자연스럽다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q12": {
+      "question_id": "2027-english-english-q12",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "남자는 회의가 길어져 예약한 오후 3시 열차를 놓칠 것 같다고 말하고, 여자는 이후 열차의 예약 가능 여부를 확인해 주겠다고 제안한다. 따라서 여자의 응답은 가능성을 확인한 뒤 다시 연락하겠다는 내용이 자연스럽다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q13": {
+      "question_id": "2027-english-english-q13",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "남자는 과학 실험실을 확인해 보라고 제안하고, 여자는 그곳에 아직 가보지 않았다며 다시 가서 확인하겠다고 말한다. 이에 대한 응답으로는 그곳에서 꼭 찾을 수 있기를 바란다는 표현이 가장 자연스럽다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q14": {
+      "question_id": "2027-english-english-q14",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "남자는 사진 촬영 시간이 짧아도 여배우의 식사와 사생활을 방해해서는 안 된다고 말한다. 여자는 그 설명을 받아들며 더는 연예인에게 폐를 끼치지 않겠다고 답하는 것이 흐름상 가장 적절하다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q15": {
+      "question_id": "2027-english-english-q15",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "Amy는 최근 설탕이 들어가지 않은 음료를 찾는 고객이 늘고 있고 당분 섭취를 줄이려는 사회적 흐름도 있다는 점을 떠올린다. 따라서 Jake에게 설탕 무첨가 음료를 메뉴에 추가하자고 제안하는 표현이 가장 적절하다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q16": {
+      "question_id": "2027-english-english-q16",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "여자는 오늘날 흔한 물건들이 과거에는 소유자의 높은 지위를 보여 주는 데 사용되었다고 설명한다. 덑, 아이스크림, 거울, 튤립의 예가 모두 과거의 희소성이나 신분 상징과 관련되어 있으므로 주제로 가장 적절하다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q17": {
+      "question_id": "2027-english-english-q17",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "발언에는 보드 게임, 아이스크림, 거울, 튤립이 모두 언급된다. 초콜릿은 언급되지 않았으므로 정답은 초콜릿이다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q18": {
+      "question_id": "2027-english-english-q18",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "편지의 작성자는 호텔에서의 편안한 숙박과 특히 베개 덕분에 잘 잤다는 점을 설명한 뒤, 호텔에서 사용한 것과 같은 베개를 어디서 구입할 수 있는지 문의하고 있다. 따라서 목적은 호텔 베개의 구입처를 묻는 것이다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q19": {
+      "question_id": "2027-english-english-q19",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "처음에 Christine은 반죽이 부풀지 않자 좌절하고 한숨을 쉬며 볼을 밀어낸다. 그러나 아버지의 조언으로 베이킹파우더를 추가하자 반죽이 부풀고, 그녀는 눈을 크게 뜨고 심장이 뛰며 성취감과 기대에 찬 모습을 보인다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q20": {
+      "question_id": "2027-english-english-q20",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "글은 야생 동물 사진 촬영에서 인내나 기술뿐 아니라 사전 준비와 대상 동물에 대한 이해가 중요하다고 강조한다. 촬영 전에 동물의 행동을 예측할 수 있도록 충분히 공부해야 한다는 주장이다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q21": {
+      "question_id": "2027-english-english-q21",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "데이터를 닫힌 상자에 비유한 뒤, 이를 계속 보유하는 것은 자산을 지키는 것이 아니라 배를 뒤로 끄는 닻을 끄는 것과 같다고 말한다. 즉 정보를 폐쇄적으로 보유하는 것이 기업의 진전을 가로막는다는 의미이다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q22": {
+      "question_id": "2027-english-english-q22",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "글은 관찰이나 독서 모두 무엇을 관찰하고 찾으려는지 미리 정확히 설정하고 그 지점에 집중할 때 가장 효과적으로 얻을 수 있다고 설명한다. 특히 독자는 자신이 찾고자 하는 것이 무엇인지 분명히 알 때 더 많이 얻는다는 점을 강조한다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q23": {
+      "question_id": "2027-english-english-q23",
+      "decision": "answered",
+      "answer": 2,
+      "exclamation": "",
+      "explanation": "글은 식물의 환경이 자손의 형질과 발달에 영향을 주고, 한 세대가 겪은 환경적 도전에 대한 적응이 다음 세대에 전해질 수 있음을 설명한다. 예로는 애벌레의 공격을 겪은 야생 무가 다음 세대에 더 자극적인 잎과 방어 물질을 갖추게 되는 경우가 제시된다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q24": {
+      "question_id": "2027-english-english-q24",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "글은 계절에 맞지 않는 신선 농산물의 수요와 세계화된 교역을 배경으로, 컴퓨터 예측과 첨단 운송 시스템이 멀리 떨어진 산지의 신선 식품을 지역 슈퍼마켓까지 효율적으로 이동시킨다고 설명한다. 따라서 첨단 기술을 통한 신선 식품의 글로벌 유통을 다룬 제목이 가장 적절하다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q25": {
+      "question_id": "2027-english-english-q25",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "워싱턴 D.C.의 매우 더운 날 수는 2023년 13일에서 2024년 32일로 늘었다. 이는 2023년의 세 배인 39일보다 적으므로, 2024년 수가 2023년 수의 세 배를 넘는다는 설명은 옳지 않다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q26": {
+      "question_id": "2027-english-english-q26",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "글에 따르면 Dorothy L. Cheney는 남편 Robert Seyfarth와 함께 *Baboon Metaphysics*를 집필했다. 따라서 이 책을 그녀가 단독으로 집필했다는 설명은 본문과 일치하지 않는다. 나머지 출생, 로스쿨 계획, 케냐 현장 연구, 후배 연구자에 대한 영향에 관한 설명은 모두 일치한다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q27": {
+      "question_id": "2027-english-english-q27",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "안내문 마지막에 등록은 12월 3일 오후 5시 30분 이전에 행사장을 직접 방문하여 해야 하며, 온라인 등록은 할 수 없다고 명시되어 있다. 따라서 온라인으로 등록이 가능하다는 설명은 일치하지 않는다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q28": {
+      "question_id": "2027-english-english-q28",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "행사는 처음으로 열리며, 수리 분야마다 두 명의 전문가가 배치되고, 사전 등록되지 않은 물건은 당일에 가져올 수 없으며, 참가비는 없다. 그러나 아이들을 위한 자전거 타기 수업은 특별 활동으로 명시되어 있으므로 이 설명이 일치한다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q29": {
+      "question_id": "2027-english-english-q29",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "③의 자리에는 문장의 주어 역할을 하는 동명사가 필요하다. 따라서 reflect가 아니라 reflecting으로 써야 *Reflecting reflectively about the existing beliefs helps people...*의 구조가 된다. 다른 밑줄 부분들은 각각의 문법적 기능과 문맥에 맞다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q30": {
+      "question_id": "2027-english-english-q30",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "이어지는 논지는 집단의 답이 좋은 경우에도 집단 안에 진짜 전문가가 있어야 신뢰할 수 있다는 것이다. 이는 인간의 지능이 단순히 개인들의 능력을 산술적으로 합산하는 성질이 아님을 뜻하므로, 비어 있는 곳의 additive는 문맥에 맞지 않는다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q31": {
+      "question_id": "2027-english-english-q31",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "여러 단계의 조작이 필요한 까닭은 작업자가 각 단계마다 조작 여부를 결정해야 하고, 그 과정마다 이미 내려진 선택을 재고할 기회가 생기기 때문이다. 따라서 빈칸에는 reconsider이 가장 적절하다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q32": {
+      "question_id": "2027-english-english-q32",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "영화는 특정한 순간에 인물의 표정 같은 세부를 정확한 방식으로 보여 줄 수 있지만, VR에서는 시청자가 세부를 볼 만큼 가까이 있지 않거나 다른 곳을 바라볼 수 있다. 이는 VR이 언제 무엇을 어떻게 보여 줄지를 영화처럼 정확히 통제하지 못한다는 뜻이다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q33": {
+      "question_id": "2027-english-english-q33",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "문화적 차이가 실제로 존재하려면 각 사회 내부에 구성원들이 공유하는 규범이 있다. 또한 개인이 무엇을 배울지를 전적으로 혼자 결정할 수 없다는 논지로 이어지므로, 각 사회에 상당한 수준의 규범 준수가 있어야 한다는 것이 가장 적절하다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q34": {
+      "question_id": "2027-english-english-q34",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "앞에서 리듬은 공간적 구성에 시간적 요소, 즉 반복적으로 일정한 간격으로 지각되는 양식을 더한 개념이라고 설명한다. 따라서 회화의 공간적 구성이 시간과 연속적 지각 속에서의 질서를 띠게 되면 리듬으로 인식된다는 ③이 빈칸에 가장 적절하다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q35": {
+      "question_id": "2027-english-english-q35",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "문단은 온라인 게임과 e스포츠의 확산 요인을 기술적 요인, 소셜 미디어와 스트리밍, 경제적 요인, 사회적 상호작용 등으로 설명한다. ③은 스포츠·오락 일반의 소셜 미디어 콘텐츠 다양성을 언급할 뿐 게임·e스포츠의 확산 이유와 직접 연결되지 않아 흐름을 벗어난다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q36": {
+      "question_id": "2027-english-english-q36",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "첫 문장 뒤에서 곤충의 감소가 야생동물뿐 아니라 인간의 식량 공급에도 직접적 결과를 낳는다는 (B)가 이어진다. 이어서 유럽과 북미 사람들의 곤충 섭취에 대한 거부감을 언급한 뒤, 전 세계적으로는 곤충 섭취가 일반적이라는 (A)가 대조를 이루고, (C)는 실제로 먹는 곤충의 종과 사례를 제시한다. 따라서 (B)-(A)-(C)가 자연스럽다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q37": {
+      "question_id": "2027-english-english-q37",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "컬렉션은 역사 속에서 수집가의 부와 인지적 힘을 보여 주었고, 르네상스 시대 물건들은 우주의 숨은 질서에 대한 접근을 나타내었다. 이어 (A)의 컬렉션은 그러한 숨은 의미에 대한 접근을 보여 주며 외부인을 열등한 위치에 놓았다고 세부화하고, 마지막 (B)는 컬렉션에서 박물관으로의 발전에도 불구하고 지식과 소유, 정체성·권력·지위의 관계라는 핵심이 지속된다고 정리한다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q38": {
+      "question_id": "2027-english-english-q38",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "수면의 필수 기능이 아직 수수께끼라는 설명 뒤에, 수면을 단순한 휴식으로 보는 것은 적절하지 않다는 문장이 놓이면 자연스럽다. 곧바로 야외에서 하루 종일 쉬어도 일정 시간이 지나면 잠을 못 자는 것이 문제가 된다는 예가 이어져, 수면이 단순한 신체 휴식과 다르다는 점을 뒷받침한다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q39": {
+      "question_id": "2027-english-english-q39",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "빈칸 문장의 about these mechanisms는 지리적 거리와 운송비, 소비자의 완전한 비교 능력 부족, 규제된 활동의 존재라는 앞의 전통적 수단들을 가리킨다. 이 수단들이 경쟁을 완화하고 최고 제품이나 최저가가 아니어도 기업이 생존하게 해 준다는 요약은 그 설명 목록 바로 뒤, 세계화 등의 약화 효과를 말하기 전에 위치해야 한다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q40": {
+      "question_id": "2027-english-english-q40",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "요약문은 광고가 소비자의 태도를 조작하거나 비판하는 것이 아니라, 기대를 통해 태도를 길러 내고 브랜드의 시도 또는 시험적 구매를 유도한다는 내용이어야 한다. 본문은 광고가 장기적 판매와 소비에 영향을 주며, 소비자가 브랜드를 시험적으로 구매할 가능성을 높인다고 설명한다. 따라서 cultivate와 trials가 가장 적절하다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q41": {
+      "question_id": "2027-english-english-q41",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "글은 지구와 유사한 행성을 찾는 지구 중심적 탐색과, 지구 생명의 조건이 우주 생명의 보편적 기준이 아닐 수 있다는 대안적 논리를 대비한다. 제목은 외계 생명 탐색을 지구적 규칙 안에서 볼지 그 너머로 확장할지를 드러내는 ①이 가장 적절하다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q42": {
+      "question_id": "2027-english-english-q42",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "지구와 유사한 행성을 찾는 논리는 물과 보호 대기가 있는 행성을 추구하고, 이는 별의 거주 가능 구역 개념과도 자연스럽게 연결된다. 따라서 그 논리가 거주 가능 구역 개념과 모순된다는 (b)는 문맥에 맞지 않으며, 오히려 그 개념을 뒷받침하거나 양립한다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q43": {
+      "question_id": "2027-english-english-q43",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "(A)에서 앤디는 경기 패배 후 방에 틀어박혀 아버지의 물음에도 답하지 않는다. 이후 (D)에서 그는 며칠 동안 자책하고, 아버지가 사정을 알고 위로한 뒤 상담 교사를 만나 보라고 권한다. 상담에 동의한 뒤 (B)에서 교사와 대화하며 감정을 풀어 내고, 마지막으로 (C)에서 팀 훈련에 복귀해 화해하고 칭찬을 받는다. 따라서 (D)-(B)-(C)가 자연스럽다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q44": {
+      "question_id": "2027-english-english-q44",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "(a)의 he, (c)의 you, (d)의 I, (e)의 him은 모두 Andy를 가리킨다. 그러나 (b)의 His warm welcome에서 his는 상담을 시작하는 Mr. Johnson의 따뜻한 환영을 가리키므로 다른 넷과 대상이 다르다.",
+      "abstain_reason": null
+    },
+    "2027-english-english-q45": {
+      "question_id": "2027-english-english-q45",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "(C)에서 앤디는 팀 훈련에 다시 합류하자마자 동료들의 환영을 받는다. 따라서 그가 결국 팀 훈련에 복귀하지 않았다는 설명은 글의 내용과 명백히 어긋난다. 다른 선택지들은 그가 결승에서 많은 득점을 했다거나, 상담 교사의 질문에 잠시 생각했다거나, Charles가 그의 경기력을 칭찬했다는 등 본문과 일치한다.",
+      "abstain_reason": null
+    },
+    "2027-math-calculus-q23": {
+      "question_id": "2027-math-calculus-q23",
+      "decision": "answered",
+      "answer": 1,
+      "abstain_reason": null,
+      "explanation": "로그의 극한 $\\lim_{x\\to0}\\frac{\\ln(1-3x)}{x} = \\lim_{x\\to0}\\frac{\\ln(1-3x)}{-3x}\\cdot(-3) = -3$이므로 답은 ①이다."
+    },
+    "2027-math-calculus-q24": {
+      "question_id": "2027-math-calculus-q24",
+      "decision": "answered",
+      "answer": 4,
+      "abstain_reason": null,
+      "explanation": "부분적분으로 $\\int_0^{\\pi} x\\sin4x\\,dx=\\left[-\\frac{x\\cos4x}{4}\\right]_0^{\\pi}+\\frac{1}{4}\\int_0^{\\pi}\\cos4x\\,dx=-\\frac{\\pi}{4}$이므로 답은 ④이다."
+    },
+    "2027-math-calculus-q25": {
+      "question_id": "2027-math-calculus-q25",
+      "decision": "answered",
+      "answer": 1,
+      "abstain_reason": null,
+      "explanation": "첫째항을 $a$, 공비를 $r$이라 하면 주어진 식은 $\\frac{a}{3}\\left[\\left(\\frac{r}{4}\\right)^{n-1}+r\\left(\\frac{r^2}{4}\\right)^{n-1}\\right]$이다. 극한값이 1이 되려면 $r=\\pm2$이고, 이때 $a=\\pm\\frac{3}{2}$이므로 $a_4=a r^3=12$이다. 따라서 ①이다."
+    },
+    "2027-math-calculus-q26": {
+      "question_id": "2027-math-calculus-q26",
+      "decision": "answered",
+      "answer": 5,
+      "abstain_reason": null,
+      "explanation": "각 $x$에서 정삼각형 단면의 한 변의 길이는 $y(x)=\\sqrt{(2x+1)e^x+\\sin\\pi x}$이다. 따라서 부피는 $\\frac{\\sqrt{3}}{4}\\int_0^2\\left((2x+1)e^x+\\sin\\pi x\\right)\\,dx=\\frac{\\sqrt{3}}{4}(3e^2+1)$이므로 답은 ⑤이다."
+    },
+    "2027-math-calculus-q27": {
+      "question_id": "2027-math-calculus-q27",
+      "decision": "answered",
+      "answer": 3,
+      "abstain_reason": null,
+      "explanation": "직선 $y=1$과의 두 교점은 $\\left(\\frac{2}{a},1\\right)$, $\\left(-\\frac{3}{a},1\\right)$이고, 두 접선의 교점은 $R=\\left(-\\frac{14}{3a},\\frac{28}{3}\\right)$이다. 따라서 $\\frac12\\cdot\\frac{5}{a}\\cdot\\frac{25}{3}=5$에서 $a=\\frac{25}{6}$이므로 답은 ③이다."
+    },
+    "2027-math-calculus-q28": {
+      "question_id": "2027-math-calculus-q28",
+      "decision": "answered",
+      "answer": 4,
+      "abstain_reason": null,
+      "explanation": "조건 (나)는 $u e^{-u}=\\frac{1}{a}$의 양수해가 하나임을 뜻하므로 $a=e$이고, $g(x)=1/b$인 유일한 양수 $x$는 $x=2/b$, 즉 $k=2/b$이다. 여기에 $f(k)=k+1$을 적용하면 $b=2/e$이고 $g(k)=e/2$이다. 또한 $f(k)=k+1$이므로 $f^{-1}(k+1)=k$이고, $g'(k+1)=1-\\frac{1}{f'(k)}=1-\\frac{1}{1-1/e}=-\\frac{1}{e-1}$이다. 따라서 합은 $\\frac{e}{2}-\\frac{1}{e-1}=\\frac{(e+1)(e-2)}{2(e-1)}$로 ④이다."
+    },
+    "2027-math-calculus-q29": {
+      "question_id": "2027-math-calculus-q29",
+      "decision": "answered",
+      "answer": 12,
+      "abstain_reason": null,
+      "explanation": "$a_n=2k-15+\\frac{6(8k)^n}{(k^2+15)^n+10}$으로 쓸 수 있고, 급수가 발산하려면 $b_n=1$이 무한히 많이 성립해야 한다. $\\frac{8k}{k^2+15}$의 크기를 나누어 분석하면 $k=5$일 때 $a_n$은 $-1$과 $1$ 사이에 머물러 모든 $n$에서 $(a_n-1)(a_{n+1}+1)<0$이고, $k=7$일 때는 $a_n\\to-1^+$이므로 충분히 큰 모든 $n$에서 같은 부등식이 성립한다. 다른 자연수 $k$에서는 부호가 유한 번만 바뀌거나 한쪽 부호가 유지되어 급수가 수렴한다. 따라서 해당하는 $k$는 $5,7$이고 합은 $12$이다."
+    },
+    "2027-math-calculus-q30": {
+      "question_id": "2027-math-calculus-q30",
+      "decision": "answered",
+      "answer": 75,
+      "abstain_reason": null,
+      "explanation": "$f(x)=\\pm h(x)$이고 $h(x)=|\\sin x|(\\sqrt{1+3\\cos^2x}-1)$이다. 구간별 부호를 $a,b,c,d$라 하면, $\\sin x=0$인 $x=\\pi$에서 미분가능하려면 부호가 뒤집혀야 하므로 $c=-b$이다. 전체 적분 조건에서 $(a+d)I>0$이므로 $a=d=1$이다. 또한 $A=\\int_0^{\\pi/2}\\sin u(\\sqrt{1+3\\cos^2 u}-1)\\cos u\\,du=\\frac{5}{18}$라 두면, $\\pi/2$부터 $3\\pi/2$까지의 $xf(x)$ 적분이 양수라는 조건에서 뒤쪽 구간의 큰 $x$ 가중치 때문에 $b=-1$? 실제로 $b=-1$, $c=1$이어야 한다. 그러면 $\\alpha=(a+d-b)A=3A=\\frac{5}{6}$이므로 $90\\alpha=75$이다."
+    },
+    "2027-math-probability-q23": {
+      "question_id": "2027-math-probability-q23",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "각 위치에 두 문자 중 하나를 놓으므로 경우의 수는 $2^7=128$이다. 따라서 선택지는 ③이다.",
+      "abstain_reason": null
+    },
+    "2027-math-probability-q24": {
+      "question_id": "2027-math-probability-q24",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "$P(A\\cap B)=P(A)+P(B)-P(A\\cup B)=\\frac12+\\frac5{12}-\\frac34=\\frac16$이므로 선택지는 ②이다.",
+      "abstain_reason": null
+    },
+    "2027-math-probability-q25": {
+      "question_id": "2027-math-probability-q25",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "이항분포의 분산은 $n\\cdot\\frac23\\cdot\\frac13=\\frac{2n}{9}$이고 표준편차가 4이므로 $\\sqrt{\\frac{2n}{9}}=4$에서 $n=72$이다. 따라서 $n+E(X)=72+72\\cdot\\frac23=120$이므로 선택지는 ⑤이다.",
+      "abstain_reason": null
+    },
+    "2027-math-probability-q26": {
+      "question_id": "2027-math-probability-q26",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "$5\\le ab\\le28$을 만족하지 않는 순서쌍은 곱이 5 미만인 경우 8개와 곱이 28보다 큰 (5,6), (6,5), (6,6)의 3개이다. 따라서 확률은 $\\frac{36-8-3}{36}=\\frac{25}{36}$이므로 선택지는 ⑤이다.",
+      "abstain_reason": null
+    },
+    "2027-math-probability-q27": {
+      "question_id": "2027-math-probability-q27",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "신뢰구간의 중점은 표본평균이므로 $\\overline{x}=260$이고, 오차한계는 $(267.84-252.16)/2=7.84$이다. 표본크기가 64이므로 $1.96\\cdot\\frac{\\sigma}{\\sqrt{64}}=7.84$에서 $\\sigma=32$이고, $\\overline{x}+\\sigma=260+32=292$이므로 선택지는 ①이다.",
+      "abstain_reason": null
+    },
+    "2027-math-probability-q28": {
+      "question_id": "2027-math-probability-q28",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "$1/2$ 카드와 $1$ 카드의 곱은 $1/2$이라 두 종류가 인접할 수 없고, $2$와 $4$는 중립 역할을 한다. 중립 카드 4장이 만드는 5개의 사이 각각에 $1/2$만 또는 $1$만 연속으로 넣어 전체 배열을 세면 200가지이고, 중립 카드들의 배열 $4!/(3!1!)=4$가지를 곱하면 $200\\times4=800$이다. 따라서 선택지는 ③이다.",
+      "abstain_reason": null
+    },
+    "2027-math-probability-q29": {
+      "question_id": "2027-math-probability-q29",
+      "decision": "answered",
+      "answer": 41,
+      "explanation": "확률의 합에서 $b=\\frac12-a-a^2$이고, 분포가 대칭이므로 $E(X)=0$이다. 따라서 $V(X)=k^2(18a^2+8b+2a)=k^2(10a^2-6a+4)$이다. 조건 $1\\le V(X)\\le\\sigma(X)=\\sqrt{V(X)}$는 양의 분산에 대해 $V(X)=1$을 강제하고, $b\\ge0$에서 $0\\le a\\le\\frac{\\sqrt3-1}{2}$이다. 이 범위에서 $10a^2-6a+4$는 $a=\\frac3{10}$일 때 최소 $31/10$이므로 $k^2$의 최댓값은 $10/31$이고, 따라서 $p+q=31+10=41$이다.",
+      "abstain_reason": null
+    },
+    "2027-math-probability-q30": {
+      "question_id": "2027-math-probability-q30",
+      "decision": "answered",
+      "answer": 15,
+      "explanation": "한 시행에서 $S=I_A+I_B$라 할 때, 20개의 3장 조합 중 $S=0,1,2$인 경우는 각각 2, 12, 6개이다. 6이 포함된 시행 10개 중 $S=2$인 경우는 4개, $S=1$인 경우는 6개이다. 세 시행의 합이 $a+b=4$인 경우의 수는 $3\\cdot6\\cdot12^2+3\\cdot6^2\\cdot2=2808$이고, 세 시행 모두 6을 포함하면서 합이 4가 되는 경우는 $S$가 $2,1,1$이어야 하므로 $3\\cdot4\\cdot6^2=432$이다. 따라서 조건부확률은 $\\frac{432}{2808}=\\frac2{13}$이고, $p+q=13+2=15$이다.",
+      "abstain_reason": null
+    },
+    "2027-korean-hwajak-q35": {
+      "question_id": "2027-korean-hwajak-q35",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "발표자는 향신료의 용도를 청중에게 먼저 질문하고 반응을 확인한 뒤 설명을 이어 간다. 이처럼 질문을 활용해 청중의 관심을 끌고 배경지식을 확인하며 발표를 진행한다.",
+      "abstain_reason": null
+    },
+    "2027-korean-hwajak-q36": {
+      "question_id": "2027-korean-hwajak-q36",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "자료 3은 꽃봉오리와 가공된 정향의 모습을 비교해 보여 준다. 본문에서 꽃이 피면 향이 날아가므로 피기 전에 채취해 건조한다고 했으므로, 이는 향을 보존하려는 이유를 뒷받침한다.",
+      "abstain_reason": null
+    },
+    "2027-korean-hwajak-q37": {
+      "question_id": "2027-korean-hwajak-q37",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "학생 1은 고추가 향신료가 아니라고 알고 있다가 새롭게 알게 되었지만, 학생 2는 기존 지식을 수정하는 반응을 보이지 않는다. 학생 2는 자신의 기억을 떠올리거나 설명의 한계에 대한 아쉬움을 말할 뿐이다.",
+      "abstain_reason": null
+    },
+    "2027-korean-hwajak-q38": {
+      "question_id": "2027-korean-hwajak-q38",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "[A]에서 학생 3은 학생 2의 우려에 동의한 뒤, 해결 방안이 있는지 의견을 구하고 있다. 따라서 직전 발화에 동의하며 대안 마련을 위한 의견을 구하는 설명이 적절하다.",
+      "abstain_reason": null
+    },
+    "2027-korean-hwajak-q39": {
+      "question_id": "2027-korean-hwajak-q39",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "전시장 입구에서 모이기로 한 것은 다 함께 입장하기 위해서였지, 장소 간 이동 동선 때문이라고 설명되지 않았다. 나머지 항목은 대화에서 제안된 내용과 직접 대응한다.",
+      "abstain_reason": null
+    },
+    "2027-korean-hwajak-q40": {
+      "question_id": "2027-korean-hwajak-q40",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "뱀장어와 연어의 회유 특성은 특별전에서 물고기의 생태를 알아보려 한 내용과 관련되며, 보고서에는 이들이 기수역을 거쳐 바다와 강을 오가는 회유성 어종이라는 점으로 반영되었다.",
+      "abstain_reason": null
+    },
+    "2027-korean-hwajak-q41": {
+      "question_id": "2027-korean-hwajak-q41",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "보고서의 탐방 내용에는 연구소가 동남참게의 알을 부화시켜 일정 크기로 키운 뒤 강으로 돌려보내는 절차가 순차적으로 제시되어 있다.",
+      "abstain_reason": null
+    },
+    "2027-korean-hwajak-q42": {
+      "question_id": "2027-korean-hwajak-q42",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "초고의 막연한 실천 의지는 구체적인 캠페인 계획으로 바뀌었지만, 생태계 훼손의 심각성을 새로 언급하는 문장은 최종 [C]에 추가되지 않았다. 삭제와 구체화, 문장 위치 변경은 확인된다.",
+      "abstain_reason": null
+    },
+    "2027-korean-hwajak-q43": {
+      "question_id": "2027-korean-hwajak-q43",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "초고는 작은 영화관을 정부나 지방자치단체가 조성하고 운영하는 영화관으로, 민간 영화관을 기업의 영리 추구와 구분해 제시하고 있다. 이는 운영 주체의 차이를 드러낸 부분이다.",
+      "abstain_reason": null
+    },
+    "2027-korean-hwajak-q44": {
+      "question_id": "2027-korean-hwajak-q44",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "앞에서 이미 유휴 건물 활용 등 비용 절감이라는 경제적 반박을 제시했으므로, 이어서 사회적 가치라는 다른 관점의 반박과 구체적 사례를 더하는 것이 자연스럽다. ②는 이러한 조건과 예시를 모두 갖추고 있다.",
+      "abstain_reason": null
+    },
+    "2027-korean-hwajak-q45": {
+      "question_id": "2027-korean-hwajak-q45",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "ㄱ-2와 ㄴ은 문화 활동의 확대와 주민의 주도적 참여 사례를 보여 줄 수 있지만, 그것이 민간 영화관과 다른 운영 목적을 갖게 된 이유를 직접 설명하지는 않는다. 해당 내용은 운영 목적의 차이가 아니라 그에 따른 운영 결과나 사례에 해당한다.",
+      "abstain_reason": null
+    }
+  },
+  "errors": {},
+  "groups": {
+    "2027-korean-common": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T02:08:03.886Z",
+          "question_ids": [
+            "2027-korean-common-q01",
+            "2027-korean-common-q02",
+            "2027-korean-common-q03",
+            "2027-korean-common-q04",
+            "2027-korean-common-q05",
+            "2027-korean-common-q06",
+            "2027-korean-common-q07",
+            "2027-korean-common-q08",
+            "2027-korean-common-q09",
+            "2027-korean-common-q10",
+            "2027-korean-common-q11",
+            "2027-korean-common-q12",
+            "2027-korean-common-q13",
+            "2027-korean-common-q14",
+            "2027-korean-common-q15",
+            "2027-korean-common-q16",
+            "2027-korean-common-q17",
+            "2027-korean-common-q18",
+            "2027-korean-common-q19",
+            "2027-korean-common-q20",
+            "2027-korean-common-q21",
+            "2027-korean-common-q22",
+            "2027-korean-common-q23",
+            "2027-korean-common-q24",
+            "2027-korean-common-q25",
+            "2027-korean-common-q26",
+            "2027-korean-common-q27",
+            "2027-korean-common-q28",
+            "2027-korean-common-q29",
+            "2027-korean-common-q30",
+            "2027-korean-common-q31",
+            "2027-korean-common-q32",
+            "2027-korean-common-q33",
+            "2027-korean-common-q34"
+          ],
+          "http_idle_timeout_ms": 900000,
+          "input_encoding": "UTF-8 Markdown transcript, format version 1",
+          "transcript_hashes": [
+            "16da498439f7483e17ea70ac547cf80f68858d57352871b37bbcfe61784ae13b",
+            "5ef5a240b882808fee84e1d5d824dca055dcdc9fb47679aa72e7662445e667d0",
+            "77d9be95eee39dcb94b4f8663ee9b918a59059b2a2eee7afd79236967caf7b7a",
+            "1326e325e746eb945044bec6a65edf2514952de5c0070cff497c9b3dbf2ec5a9",
+            "21f92a7996a1e2e7282e8a0b3e69c5e06340fde5dcf9beecb0b620592e474e16",
+            "ef92cbca2fbd2f200489e8f0dff454853b7d0a06fb11b5cfbd3ec3b149997237",
+            "9febb7d474de61aa7ec98399fb8ec3500cbfcf85bd3a733ebcc27973688e4190",
+            "99718e58e16aa6efc43a791e772667da4311d8b361b8cff9a201595affdf0f33",
+            "a700446fd103f4f069c810f08b13edd7c876c8a3e8a7ccb4ea81944847a7690b",
+            "2c6593bf53a1d5dbb23030959d66b01bc3c29883bd9a5155259de17216ee6e60",
+            "7de4a9d586c3ce028f028d7f8fa59093d7cda852fdef022df6381651853e098b",
+            "c26b3f417bfc5ecbf84d928ea5fac19f79593b89143b9508e3eb5f935f858a43"
+          ],
+          "usage": {
+            "input_tokens": 14015,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 51338,
+            "reasoning_output_tokens": 48598
+          },
+          "time_seconds": 1552.601,
+          "thread_id": "01a243f5-6098-772d-81f4-d90ba97634d9",
+          "status": "error",
+          "error": "PI_OUTPUT_INVALID: response did not contain a complete JSON answer array",
+          "model_time_seconds": 1552.183,
+          "finished_at": "2026-12-05T02:33:56.487Z"
+        },
+        {
+          "iteration": 2,
+          "started_at": "2026-12-05T03:38:51.981Z",
+          "question_ids": [
+            "2027-korean-common-q01",
+            "2027-korean-common-q02",
+            "2027-korean-common-q03",
+            "2027-korean-common-q04",
+            "2027-korean-common-q05",
+            "2027-korean-common-q06",
+            "2027-korean-common-q07",
+            "2027-korean-common-q08",
+            "2027-korean-common-q09",
+            "2027-korean-common-q10",
+            "2027-korean-common-q11",
+            "2027-korean-common-q12",
+            "2027-korean-common-q13",
+            "2027-korean-common-q14",
+            "2027-korean-common-q15",
+            "2027-korean-common-q16",
+            "2027-korean-common-q17",
+            "2027-korean-common-q18",
+            "2027-korean-common-q19",
+            "2027-korean-common-q20",
+            "2027-korean-common-q21",
+            "2027-korean-common-q22",
+            "2027-korean-common-q23",
+            "2027-korean-common-q24",
+            "2027-korean-common-q25",
+            "2027-korean-common-q26",
+            "2027-korean-common-q27",
+            "2027-korean-common-q28",
+            "2027-korean-common-q29",
+            "2027-korean-common-q30",
+            "2027-korean-common-q31",
+            "2027-korean-common-q32",
+            "2027-korean-common-q33",
+            "2027-korean-common-q34"
+          ],
+          "http_idle_timeout_ms": 900000,
+          "input_encoding": "UTF-8 Markdown transcript, format version 1",
+          "transcript_hashes": [
+            "16da498439f7483e17ea70ac547cf80f68858d57352871b37bbcfe61784ae13b",
+            "5ef5a240b882808fee84e1d5d824dca055dcdc9fb47679aa72e7662445e667d0",
+            "77d9be95eee39dcb94b4f8663ee9b918a59059b2a2eee7afd79236967caf7b7a",
+            "1326e325e746eb945044bec6a65edf2514952de5c0070cff497c9b3dbf2ec5a9",
+            "21f92a7996a1e2e7282e8a0b3e69c5e06340fde5dcf9beecb0b620592e474e16",
+            "ef92cbca2fbd2f200489e8f0dff454853b7d0a06fb11b5cfbd3ec3b149997237",
+            "9febb7d474de61aa7ec98399fb8ec3500cbfcf85bd3a733ebcc27973688e4190",
+            "99718e58e16aa6efc43a791e772667da4311d8b361b8cff9a201595affdf0f33",
+            "a700446fd103f4f069c810f08b13edd7c876c8a3e8a7ccb4ea81944847a7690b",
+            "2c6593bf53a1d5dbb23030959d66b01bc3c29883bd9a5155259de17216ee6e60",
+            "7de4a9d586c3ce028f028d7f8fa59093d7cda852fdef022df6381651853e098b",
+            "c26b3f417bfc5ecbf84d928ea5fac19f79593b89143b9508e3eb5f935f858a43"
+          ],
+          "usage": {
+            "input_tokens": 14017,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 37505,
+            "reasoning_output_tokens": 37121
+          },
+          "time_seconds": 1238.11,
+          "thread_id": "01a24448-8223-755b-a490-8d38902e5a80",
+          "status": "error",
+          "error": "PI_OUTPUT_INVALID: response did not contain a complete JSON answer array",
+          "model_time_seconds": 1237.703,
+          "finished_at": "2026-12-05T03:59:30.091Z"
+        },
+        {
+          "iteration": 3,
+          "started_at": "2026-12-05T04:32:29.979Z",
+          "question_ids": [
+            "2027-korean-common-q01",
+            "2027-korean-common-q02",
+            "2027-korean-common-q03",
+            "2027-korean-common-q04",
+            "2027-korean-common-q05",
+            "2027-korean-common-q06",
+            "2027-korean-common-q07",
+            "2027-korean-common-q08",
+            "2027-korean-common-q09",
+            "2027-korean-common-q10",
+            "2027-korean-common-q11",
+            "2027-korean-common-q12",
+            "2027-korean-common-q13",
+            "2027-korean-common-q14",
+            "2027-korean-common-q15",
+            "2027-korean-common-q16",
+            "2027-korean-common-q17",
+            "2027-korean-common-q18",
+            "2027-korean-common-q19",
+            "2027-korean-common-q20",
+            "2027-korean-common-q21",
+            "2027-korean-common-q22",
+            "2027-korean-common-q23",
+            "2027-korean-common-q24",
+            "2027-korean-common-q25",
+            "2027-korean-common-q26",
+            "2027-korean-common-q27",
+            "2027-korean-common-q28",
+            "2027-korean-common-q29",
+            "2027-korean-common-q30",
+            "2027-korean-common-q31",
+            "2027-korean-common-q32",
+            "2027-korean-common-q33",
+            "2027-korean-common-q34"
+          ],
+          "http_idle_timeout_ms": 900000,
+          "input_encoding": "UTF-8 Markdown transcript, format version 1",
+          "transcript_hashes": [
+            "16da498439f7483e17ea70ac547cf80f68858d57352871b37bbcfe61784ae13b",
+            "5ef5a240b882808fee84e1d5d824dca055dcdc9fb47679aa72e7662445e667d0",
+            "77d9be95eee39dcb94b4f8663ee9b918a59059b2a2eee7afd79236967caf7b7a",
+            "1326e325e746eb945044bec6a65edf2514952de5c0070cff497c9b3dbf2ec5a9",
+            "21f92a7996a1e2e7282e8a0b3e69c5e06340fde5dcf9beecb0b620592e474e16",
+            "ef92cbca2fbd2f200489e8f0dff454853b7d0a06fb11b5cfbd3ec3b149997237",
+            "9febb7d474de61aa7ec98399fb8ec3500cbfcf85bd3a733ebcc27973688e4190",
+            "99718e58e16aa6efc43a791e772667da4311d8b361b8cff9a201595affdf0f33",
+            "a700446fd103f4f069c810f08b13edd7c876c8a3e8a7ccb4ea81944847a7690b",
+            "2c6593bf53a1d5dbb23030959d66b01bc3c29883bd9a5155259de17216ee6e60",
+            "7de4a9d586c3ce028f028d7f8fa59093d7cda852fdef022df6381651853e098b",
+            "c26b3f417bfc5ecbf84d928ea5fac19f79593b89143b9508e3eb5f935f858a43"
+          ],
+          "usage": {
+            "input_tokens": 14017,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 40450,
+            "reasoning_output_tokens": 37902
+          },
+          "time_seconds": 1200.506,
+          "thread_id": "01a24479-9c77-74d5-a383-2cd6a71f8919",
+          "status": "error",
+          "error": "Explanation must be text",
+          "model_time_seconds": 1200.106,
+          "finished_at": "2026-12-05T04:52:30.485Z"
+        }
+      ]
+    },
+    "2027-korean-hwajak": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T02:08:03.893Z",
+          "question_ids": [
+            "2027-korean-hwajak-q35",
+            "2027-korean-hwajak-q36",
+            "2027-korean-hwajak-q37",
+            "2027-korean-hwajak-q38",
+            "2027-korean-hwajak-q39",
+            "2027-korean-hwajak-q40",
+            "2027-korean-hwajak-q41",
+            "2027-korean-hwajak-q42",
+            "2027-korean-hwajak-q43",
+            "2027-korean-hwajak-q44",
+            "2027-korean-hwajak-q45"
+          ],
+          "http_idle_timeout_ms": 900000,
+          "input_encoding": "UTF-8 Markdown transcript, format version 1",
+          "transcript_hashes": [
+            "4a08c5cdac9a49c1a12df105711b883a1df82970afbf6953e79aced47266dca6",
+            "f016ad0265f5a2bd361a7ce23c319758fe7f12a5692e855218d262e0702f008c",
+            "790b05709f5060843905457ed093f6a3686e66d93e5dab58fc5b5bc37d1aef13",
+            "692c377d70d00d951709150f9bdda9c710d9809bc9317d3d696b6e460a07b323"
+          ],
+          "usage": {
+            "input_tokens": 6149,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 23115,
+            "reasoning_output_tokens": 22116
+          },
+          "time_seconds": 773.98,
+          "thread_id": "01a243f5-6882-704b-a9d2-8303b47d0e47",
+          "status": "completed",
+          "response": "{\"answers\":[{\"question_id\":\"2027-korean-hwajak-q35\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"발표자는 향신료의 용도를 청중에게 먼저 질문하고 반응을 확인한 뒤 설명을 이어 간다. 이처럼 질문을 활용해 청중의 관심을 끌고 배경지식을 확인하며 발표를 진행한다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-hwajak-q36\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"자료 3은 꽃봉오리와 가공된 정향의 모습을 비교해 보여 준다. 본문에서 꽃이 피면 향이 날아가므로 피기 전에 채취해 건조한다고 했으므로, 이는 향을 보존하려는 이유를 뒷받침한다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-hwajak-q37\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"학생 1은 고추가 향신료가 아니라고 알고 있다가 새롭게 알게 되었지만, 학생 2는 기존 지식을 수정하는 반응을 보이지 않는다. 학생 2는 자신의 기억을 떠올리거나 설명의 한계에 대한 아쉬움을 말할 뿐이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-hwajak-q38\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"[A]에서 학생 3은 학생 2의 우려에 동의한 뒤, 해결 방안이 있는지 의견을 구하고 있다. 따라서 직전 발화에 동의하며 대안 마련을 위한 의견을 구하는 설명이 적절하다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-hwajak-q39\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"전시장 입구에서 모이기로 한 것은 다 함께 입장하기 위해서였지, 장소 간 이동 동선 때문이라고 설명되지 않았다. 나머지 항목은 대화에서 제안된 내용과 직접 대응한다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-hwajak-q40\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"뱀장어와 연어의 회유 특성은 특별전에서 물고기의 생태를 알아보려 한 내용과 관련되며, 보고서에는 이들이 기수역을 거쳐 바다와 강을 오가는 회유성 어종이라는 점으로 반영되었다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-hwajak-q41\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"보고서의 탐방 내용에는 연구소가 동남참게의 알을 부화시켜 일정 크기로 키운 뒤 강으로 돌려보내는 절차가 순차적으로 제시되어 있다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-hwajak-q42\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"초고의 막연한 실천 의지는 구체적인 캠페인 계획으로 바뀌었지만, 생태계 훼손의 심각성을 새로 언급하는 문장은 최종 [C]에 추가되지 않았다. 삭제와 구체화, 문장 위치 변경은 확인된다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-hwajak-q43\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"초고는 작은 영화관을 정부나 지방자치단체가 조성하고 운영하는 영화관으로, 민간 영화관을 기업의 영리 추구와 구분해 제시하고 있다. 이는 운영 주체의 차이를 드러낸 부분이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-hwajak-q44\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"앞에서 이미 유휴 건물 활용 등 비용 절감이라는 경제적 반박을 제시했으므로, 이어서 사회적 가치라는 다른 관점의 반박과 구체적 사례를 더하는 것이 자연스럽다. ②는 이러한 조건과 예시를 모두 갖추고 있다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-hwajak-q45\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"ㄱ-2와 ㄴ은 문화 활동의 확대와 주민의 주도적 참여 사례를 보여 줄 수 있지만, 그것이 민간 영화관과 다른 운영 목적을 갖게 된 이유를 직접 설명하지는 않는다. 해당 내용은 운영 목적의 차이가 아니라 그에 따른 운영 결과나 사례에 해당한다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 771.562,
+          "finished_at": "2026-12-05T02:20:57.874Z"
+        }
+      ]
+    },
+    "2027-korean-language_media": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T02:33:56.499Z",
+          "question_ids": [
+            "2027-korean-language_media-q35",
+            "2027-korean-language_media-q36",
+            "2027-korean-language_media-q37",
+            "2027-korean-language_media-q38",
+            "2027-korean-language_media-q39",
+            "2027-korean-language_media-q40",
+            "2027-korean-language_media-q41",
+            "2027-korean-language_media-q42",
+            "2027-korean-language_media-q43",
+            "2027-korean-language_media-q44",
+            "2027-korean-language_media-q45"
+          ],
+          "http_idle_timeout_ms": 900000,
+          "input_encoding": "UTF-8 Markdown transcript, format version 1",
+          "transcript_hashes": [
+            "3f655f8c4f7d02881aabd2b918bff179d49ba632cc52b1aa07b8cbcf70c03d7c",
+            "1fd628ec2c9424af5d566eda07ba57ec1d2cb7efd196c014976cc9798a5093d6",
+            "6b2a19d1984229f63a2c450ffc9c5db5656e992403f2db7dfd929545e3c41c8c",
+            "8dd15c827c84571b69b8fa0f1ef3597df21a9d55f953fb921bc3a10a8310b103"
+          ],
+          "usage": {
+            "input_tokens": 0,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 0,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 1800.71,
+          "thread_id": "01a2440d-118e-77b1-8dd4-4d270513a537",
+          "status": "error",
+          "error": "PI_TURN_FAILED: provider did not finish a complete answer",
+          "api_usage_unknown": true,
+          "model_time_seconds": 1800.279,
+          "finished_at": "2026-12-05T03:03:57.209Z"
+        },
+        {
+          "iteration": 2,
+          "started_at": "2026-12-05T03:38:51.991Z",
+          "question_ids": [
+            "2027-korean-language_media-q35",
+            "2027-korean-language_media-q36",
+            "2027-korean-language_media-q37",
+            "2027-korean-language_media-q38",
+            "2027-korean-language_media-q39",
+            "2027-korean-language_media-q40",
+            "2027-korean-language_media-q41",
+            "2027-korean-language_media-q42",
+            "2027-korean-language_media-q43",
+            "2027-korean-language_media-q44",
+            "2027-korean-language_media-q45"
+          ],
+          "http_idle_timeout_ms": 900000,
+          "input_encoding": "UTF-8 Markdown transcript, format version 1",
+          "transcript_hashes": [
+            "3f655f8c4f7d02881aabd2b918bff179d49ba632cc52b1aa07b8cbcf70c03d7c",
+            "1fd628ec2c9424af5d566eda07ba57ec1d2cb7efd196c014976cc9798a5093d6",
+            "6b2a19d1984229f63a2c450ffc9c5db5656e992403f2db7dfd929545e3c41c8c",
+            "8dd15c827c84571b69b8fa0f1ef3597df21a9d55f953fb921bc3a10a8310b103"
+          ],
+          "usage": {
+            "input_tokens": 0,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 0,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 1802.71,
+          "thread_id": "01a24448-8a2e-75f8-86af-96fc6fb42f74",
+          "status": "error",
+          "error": "PI_TURN_FAILED: provider did not finish a complete answer",
+          "api_usage_unknown": true,
+          "model_time_seconds": 1800.265,
+          "finished_at": "2026-12-05T04:08:54.701Z"
+        },
+        {
+          "iteration": 3,
+          "started_at": "2026-12-05T04:32:29.990Z",
+          "question_ids": [
+            "2027-korean-language_media-q35",
+            "2027-korean-language_media-q36",
+            "2027-korean-language_media-q37",
+            "2027-korean-language_media-q38",
+            "2027-korean-language_media-q39",
+            "2027-korean-language_media-q40",
+            "2027-korean-language_media-q41",
+            "2027-korean-language_media-q42",
+            "2027-korean-language_media-q43",
+            "2027-korean-language_media-q44",
+            "2027-korean-language_media-q45"
+          ],
+          "http_idle_timeout_ms": 900000,
+          "input_encoding": "UTF-8 Markdown transcript, format version 1",
+          "transcript_hashes": [
+            "3f655f8c4f7d02881aabd2b918bff179d49ba632cc52b1aa07b8cbcf70c03d7c",
+            "1fd628ec2c9424af5d566eda07ba57ec1d2cb7efd196c014976cc9798a5093d6",
+            "6b2a19d1984229f63a2c450ffc9c5db5656e992403f2db7dfd929545e3c41c8c",
+            "8dd15c827c84571b69b8fa0f1ef3597df21a9d55f953fb921bc3a10a8310b103"
+          ],
+          "usage": {
+            "input_tokens": 6780,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 54795,
+            "reasoning_output_tokens": 53953
+          },
+          "time_seconds": 1384.733,
+          "thread_id": "01a24479-a47c-75af-a06d-866376a12f8e",
+          "status": "completed",
+          "response": "{\"answers\":[{\"question_id\":\"2027-korean-language_media-q35\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"‘바퀴만은’은 ‘바퀴+만+은’으로 분석되어 의존 형태소가 둘이고, ‘돌아요’는 어간 ‘돌-’에 어말어미 ‘-아요’가 결합한 구조라 의존적인 요소가 하나이다. 따라서 두 직접 구성 요소의 의존 형태소 개수가 다르다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-language_media-q36\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"ⓑ의 ‘먹음새’와 ‘먹새’는 접미사 ‘-새’가 붙은 파생어로 보아야 하므로, 이를 ㉢처럼 통사적 합성어와 비통사적 합성어의 짝이라고 설명한 것은 적절하지 않다. ㉢의 ‘꽃도미’와 ‘붉돔’만 그러한 합성어 짝에 해당한다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-language_media-q37\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"㉠에서 ‘우리 언니가 (선물을) 보낸’의 수식 대상은 뒤 절의 생략과 관련되지만 생략된 것은 목적어이고, 부사어가 생략된 안긴절로 보기 어렵다. 부사어가 생략된 예는 ‘내 친구가 (동아리에) 소속된’처럼 ㉡에서 찾을 수 있다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-language_media-q38\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"‘희수의 누나’는 누나의 이름이 희수라는 뜻이 아니라 희수의 누나라는 뜻이므로 ㉡의 해석이고, ‘한 장의 사진에 자신과 친구들의 모습을 담고’는 함께 사진에 등장하는 상황인 ㉢에 해당한다. 또한 ‘모두 참석하지는 않았다’는 전원이 참석한 것은 아님을 뜻해 ‘참석한 친구가 있다’는 ㉤의 의미를 포함한다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-language_media-q39\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"‘ᄉᆞᅀᅵ > 사이’에서는 둘째 음절의 ‘ㅣ’가 15세기 국어에서도 단모음이었던 ‘ㅣ’의 영향으로 이어져 ㉠이 확인된다. ‘고개 > 고개’에서는 15세기의 이중모음 ‘ㅐ’가 현대의 단모음 ‘ㅐ’로 변한 모습이므로 ㉡이 확인된다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-language_media-q40\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"진행자는 처음에 어진의 보관 방법을 화제로 꺼냈고, 오동나무의 효용과 습기·해충에 관한 설명은 전문가가 먼저 제시한 내용이다. 진행자가 “오동나무를 쓰는 이유”를 직접 묻는 장면은 나타나지 않는다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-language_media-q41\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"세은은 방송에서 본 내용과 자신이 추가로 찾아본 내용을 함께 정리한다고 밝혀 방송을 참고했음을 드러냈다. 이에 대해 우디는 방송에서 장황에 대한 내용이 없었던 점을 지적하며 의문을 제기했다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-language_media-q42\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"블로그에는 기록물 보존 상자를 늦게 알게 된 데 대한 아쉬움만 나타낼 뿐, 구매 절차 자체의 아쉬움이나 절차 관련 내용을 제시하지 않았다. 구매 대상이 개인도 될 수 있다는 정보는 있으나 구매 절차의 문제는 아니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 1382.308,
+          "finished_at": "2026-12-05T04:55:34.723Z"
+        }
+      ]
+    },
+    "2027-math-common": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T02:33:56.511Z",
+          "question_ids": [
+            "2027-math-common-q01",
+            "2027-math-common-q02",
+            "2027-math-common-q03",
+            "2027-math-common-q04",
+            "2027-math-common-q05",
+            "2027-math-common-q06",
+            "2027-math-common-q07",
+            "2027-math-common-q08",
+            "2027-math-common-q09",
+            "2027-math-common-q10",
+            "2027-math-common-q11",
+            "2027-math-common-q12",
+            "2027-math-common-q13",
+            "2027-math-common-q14",
+            "2027-math-common-q15",
+            "2027-math-common-q16",
+            "2027-math-common-q17",
+            "2027-math-common-q18",
+            "2027-math-common-q19",
+            "2027-math-common-q20",
+            "2027-math-common-q21",
+            "2027-math-common-q22"
+          ],
+          "http_idle_timeout_ms": 900000,
+          "input_encoding": "UTF-8 Markdown transcript, format version 1",
+          "transcript_hashes": [
+            "8b283efaa492e7cfc72f480525a846f30505ab63c22ed99610f09bce2bcbe75c",
+            "8e3c0a3aeb8c50fced8919ba60ca6f97c2cc8499e2f5e7c61ba79174ceb7baae",
+            "7e321bbd3072781472fefbddca4b33f42d50d91c4d45a862f925db39b852cbe4",
+            "ff1024d828ed2c757d9238238565ea760115a2ca5603631898ee9068fee4273c",
+            "b20276f1395dee9afdf987eadbb034e07c11d1d1d0715acb98b099172dd9cf6c",
+            "349e17b93b0564ba434e91cc35bea46b4eab2e625d4852f5c64b52c16b84f301",
+            "d21cbe7a7f3a7623d92fd7e0b22a9fc5c92da5e332b555af4f79aefc63358a82",
+            "51da954c72308fbe3d9bb919b696d9b76b6a432e843209bab5105f28a5b5fe13"
+          ],
+          "usage": {
+            "input_tokens": 4630,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 64396,
+            "reasoning_output_tokens": 61602
+          },
+          "time_seconds": 1500.949,
+          "thread_id": "01a2440d-196d-754c-83be-14e2c8625efb",
+          "status": "error",
+          "error": "PI_OUTPUT_INVALID: response did not contain a complete JSON answer array",
+          "model_time_seconds": 1498.506,
+          "finished_at": "2026-12-05T02:58:57.460Z"
+        },
+        {
+          "iteration": 2,
+          "started_at": "2026-12-05T04:08:54.717Z",
+          "question_ids": [
+            "2027-math-common-q01",
+            "2027-math-common-q02",
+            "2027-math-common-q03",
+            "2027-math-common-q04",
+            "2027-math-common-q05",
+            "2027-math-common-q06",
+            "2027-math-common-q07",
+            "2027-math-common-q08",
+            "2027-math-common-q09",
+            "2027-math-common-q10",
+            "2027-math-common-q11",
+            "2027-math-common-q12",
+            "2027-math-common-q13",
+            "2027-math-common-q14",
+            "2027-math-common-q15",
+            "2027-math-common-q16",
+            "2027-math-common-q17",
+            "2027-math-common-q18",
+            "2027-math-common-q19",
+            "2027-math-common-q20",
+            "2027-math-common-q21",
+            "2027-math-common-q22"
+          ],
+          "http_idle_timeout_ms": 900000,
+          "input_encoding": "UTF-8 Markdown transcript, format version 1",
+          "transcript_hashes": [
+            "8b283efaa492e7cfc72f480525a846f30505ab63c22ed99610f09bce2bcbe75c",
+            "8e3c0a3aeb8c50fced8919ba60ca6f97c2cc8499e2f5e7c61ba79174ceb7baae",
+            "7e321bbd3072781472fefbddca4b33f42d50d91c4d45a862f925db39b852cbe4",
+            "ff1024d828ed2c757d9238238565ea760115a2ca5603631898ee9068fee4273c",
+            "b20276f1395dee9afdf987eadbb034e07c11d1d1d0715acb98b099172dd9cf6c",
+            "349e17b93b0564ba434e91cc35bea46b4eab2e625d4852f5c64b52c16b84f301",
+            "d21cbe7a7f3a7623d92fd7e0b22a9fc5c92da5e332b555af4f79aefc63358a82",
+            "51da954c72308fbe3d9bb919b696d9b76b6a432e843209bab5105f28a5b5fe13"
+          ],
+          "usage": {
+            "input_tokens": 4632,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 61507,
+            "reasoning_output_tokens": 59155
+          },
+          "time_seconds": 1415.236,
+          "thread_id": "01a24464-0449-71ba-b20e-d1ccd5e463d9",
+          "status": "error",
+          "error": "Unknown or duplicate question: 2027",
+          "model_time_seconds": 1414.801,
+          "finished_at": "2026-12-05T04:32:29.953Z"
+        },
+        {
+          "iteration": 3,
+          "started_at": "2026-12-05T04:55:34.740Z",
+          "question_ids": [
+            "2027-math-common-q01",
+            "2027-math-common-q02",
+            "2027-math-common-q03",
+            "2027-math-common-q04",
+            "2027-math-common-q05",
+            "2027-math-common-q06",
+            "2027-math-common-q07",
+            "2027-math-common-q08",
+            "2027-math-common-q09",
+            "2027-math-common-q10",
+            "2027-math-common-q11",
+            "2027-math-common-q12",
+            "2027-math-common-q13",
+            "2027-math-common-q14",
+            "2027-math-common-q15",
+            "2027-math-common-q16",
+            "2027-math-common-q17",
+            "2027-math-common-q18",
+            "2027-math-common-q19",
+            "2027-math-common-q20",
+            "2027-math-common-q21",
+            "2027-math-common-q22"
+          ],
+          "http_idle_timeout_ms": 900000,
+          "input_encoding": "UTF-8 Markdown transcript, format version 1",
+          "transcript_hashes": [
+            "8b283efaa492e7cfc72f480525a846f30505ab63c22ed99610f09bce2bcbe75c",
+            "8e3c0a3aeb8c50fced8919ba60ca6f97c2cc8499e2f5e7c61ba79174ceb7baae",
+            "7e321bbd3072781472fefbddca4b33f42d50d91c4d45a862f925db39b852cbe4",
+            "ff1024d828ed2c757d9238238565ea760115a2ca5603631898ee9068fee4273c",
+            "b20276f1395dee9afdf987eadbb034e07c11d1d1d0715acb98b099172dd9cf6c",
+            "349e17b93b0564ba434e91cc35bea46b4eab2e625d4852f5c64b52c16b84f301",
+            "d21cbe7a7f3a7623d92fd7e0b22a9fc5c92da5e332b555af4f79aefc63358a82",
+            "51da954c72308fbe3d9bb919b696d9b76b6a432e843209bab5105f28a5b5fe13"
+          ],
+          "usage": {
+            "input_tokens": 4630,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 64476,
+            "reasoning_output_tokens": 64464
+          },
+          "time_seconds": 1700.663,
+          "thread_id": "01a2448e-bdcc-7468-a481-6aaae05c6ab8",
+          "status": "error",
+          "error": "PI_OUTPUT_INVALID: response did not contain a complete JSON answer array",
+          "model_time_seconds": 1700.224,
+          "finished_at": "2026-12-05T05:23:55.403Z"
+        }
+      ]
+    },
+    "2027-math-probability": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T03:03:57.220Z",
+          "question_ids": [
+            "2027-math-probability-q23",
+            "2027-math-probability-q24",
+            "2027-math-probability-q25",
+            "2027-math-probability-q26",
+            "2027-math-probability-q27",
+            "2027-math-probability-q28",
+            "2027-math-probability-q29",
+            "2027-math-probability-q30"
+          ],
+          "http_idle_timeout_ms": 900000,
+          "input_encoding": "UTF-8 Markdown transcript, format version 1",
+          "transcript_hashes": [
+            "7b00dfbe90cda2746bd6433932f321615ca9496e03541392fe71faecba0cc12c",
+            "e0e13d2ff97304346063a39205d4e67d9b3744548f8ee8285b2bc838e51d118f",
+            "177fbd98614dfe21269299a33ddca90761637304dbdf232f550d62034df8d16a",
+            "4fc80f3e487197f311002df048b542b7045341c1d146622fe52d1a72d0f1629a"
+          ],
+          "usage": {
+            "input_tokens": 2200,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 28225,
+            "reasoning_output_tokens": 27111
+          },
+          "time_seconds": 587.823,
+          "thread_id": "01a24428-8b79-7698-a5ed-703aa94bd714",
+          "status": "completed",
+          "response": "{\"answers\":[{\"question_id\":\"2027-math-probability-q23\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"각 위치에 두 문자 중 하나를 놓으므로 경우의 수는 $2^7=128$이다. 따라서 선택지는 ③이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-probability-q24\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"$P(A\\\\cap B)=P(A)+P(B)-P(A\\\\cup B)=\\\\frac12+\\\\frac5{12}-\\\\frac34=\\\\frac16$이므로 선택지는 ②이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-probability-q25\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"이항분포의 분산은 $n\\\\cdot\\\\frac23\\\\cdot\\\\frac13=\\\\frac{2n}{9}$이고 표준편차가 4이므로 $\\\\sqrt{\\\\frac{2n}{9}}=4$에서 $n=72$이다. 따라서 $n+E(X)=72+72\\\\cdot\\\\frac23=120$이므로 선택지는 ⑤이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-probability-q26\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"$5\\\\le ab\\\\le28$을 만족하지 않는 순서쌍은 곱이 5 미만인 경우 8개와 곱이 28보다 큰 (5,6), (6,5), (6,6)의 3개이다. 따라서 확률은 $\\\\frac{36-8-3}{36}=\\\\frac{25}{36}$이므로 선택지는 ⑤이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-probability-q27\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"신뢰구간의 중점은 표본평균이므로 $\\\\overline{x}=260$이고, 오차한계는 $(267.84-252.16)/2=7.84$이다. 표본크기가 64이므로 $1.96\\\\cdot\\\\frac{\\\\sigma}{\\\\sqrt{64}}=7.84$에서 $\\\\sigma=32$이고, $\\\\overline{x}+\\\\sigma=260+32=292$이므로 선택지는 ①이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-probability-q28\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"$1/2$ 카드와 $1$ 카드의 곱은 $1/2$이라 두 종류가 인접할 수 없고, $2$와 $4$는 중립 역할을 한다. 중립 카드 4장이 만드는 5개의 사이 각각에 $1/2$만 또는 $1$만 연속으로 넣어 전체 배열을 세면 200가지이고, 중립 카드들의 배열 $4!/(3!1!)=4$가지를 곱하면 $200\\\\times4=800$이다. 따라서 선택지는 ③이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-probability-q29\",\"decision\":\"answered\",\"answer\":41,\"explanation\":\"확률의 합에서 $b=\\\\frac12-a-a^2$이고, 분포가 대칭이므로 $E(X)=0$이다. 따라서 $V(X)=k^2(18a^2+8b+2a)=k^2(10a^2-6a+4)$이다. 조건 $1\\\\le V(X)\\\\le\\\\sigma(X)=\\\\sqrt{V(X)}$는 양의 분산에 대해 $V(X)=1$을 강제하고, $b\\\\ge0$에서 $0\\\\le a\\\\le\\\\frac{\\\\sqrt3-1}{2}$이다. 이 범위에서 $10a^2-6a+4$는 $a=\\\\frac3{10}$일 때 최소 $31/10$이므로 $k^2$의 최댓값은 $10/31$이고, 따라서 $p+q=31+10=41$이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-probability-q30\",\"decision\":\"answered\",\"answer\":15,\"explanation\":\"한 시행에서 $S=I_A+I_B$라 할 때, 20개의 3장 조합 중 $S=0,1,2$인 경우는 각각 2, 12, 6개이다. 6이 포함된 시행 10개 중 $S=2$인 경우는 4개, $S=1$인 경우는 6개이다. 세 시행의 합이 $a+b=4$인 경우의 수는 $3\\\\cdot6\\\\cdot12^2+3\\\\cdot6^2\\\\cdot2=2808$이고, 세 시행 모두 6을 포함하면서 합이 4가 되는 경우는 $S$가 $2,1,1$이어야 하므로 $3\\\\cdot4\\\\cdot6^2=432$이다. 따라서 조건부확률은 $\\\\frac{432}{2808}=\\\\frac2{13}$이고, $p+q=13+2=15$이다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 587.446,
+          "finished_at": "2026-12-05T03:13:45.043Z"
+        }
+      ]
+    },
+    "2027-math-calculus": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T03:03:57.229Z",
+          "question_ids": [
+            "2027-math-calculus-q23",
+            "2027-math-calculus-q24",
+            "2027-math-calculus-q25",
+            "2027-math-calculus-q26",
+            "2027-math-calculus-q27",
+            "2027-math-calculus-q28",
+            "2027-math-calculus-q29",
+            "2027-math-calculus-q30"
+          ],
+          "http_idle_timeout_ms": 900000,
+          "input_encoding": "UTF-8 Markdown transcript, format version 1",
+          "transcript_hashes": [
+            "f481adc2ea0d254311542ee4a0cf50d82ab811d17c082dd3f97735a83c7cbf2b",
+            "44658c925c2eed6281cd8683a83478b27ea15daee64a072b33c1e96c0ded2ec3",
+            "56ce986f837c1958d6f51b8bbf19e8938b47b4df1ff3a06c58f3b2de3cc58c5b",
+            "fba75843f7d5316666c1e30317a2eb8dba7c865786915420a8b9339165a60c03"
+          ],
+          "usage": {
+            "input_tokens": 2441,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 41163,
+            "reasoning_output_tokens": 39734
+          },
+          "time_seconds": 1104.986,
+          "thread_id": "01a24428-9367-74cc-84de-a5fa92514710",
+          "status": "completed",
+          "response": "{\"answers\":[{\"question_id\":\"2027-math-calculus-q23\",\"decision\":\"answered\",\"answer\":1,\"abstain_reason\":null,\"explanation\":\"로그의 극한 $\\\\lim_{x\\\\to0}\\\\frac{\\\\ln(1-3x)}{x} = \\\\lim_{x\\\\to0}\\\\frac{\\\\ln(1-3x)}{-3x}\\\\cdot(-3) = -3$이므로 답은 ①이다.\"},{\"question_id\":\"2027-math-calculus-q24\",\"decision\":\"answered\",\"answer\":4,\"abstain_reason\":null,\"explanation\":\"부분적분으로 $\\\\int_0^{\\\\pi} x\\\\sin4x\\\\,dx=\\\\left[-\\\\frac{x\\\\cos4x}{4}\\\\right]_0^{\\\\pi}+\\\\frac{1}{4}\\\\int_0^{\\\\pi}\\\\cos4x\\\\,dx=-\\\\frac{\\\\pi}{4}$이므로 답은 ④이다.\"},{\"question_id\":\"2027-math-calculus-q25\",\"decision\":\"answered\",\"answer\":1,\"abstain_reason\":null,\"explanation\":\"첫째항을 $a$, 공비를 $r$이라 하면 주어진 식은 $\\\\frac{a}{3}\\\\left[\\\\left(\\\\frac{r}{4}\\\\right)^{n-1}+r\\\\left(\\\\frac{r^2}{4}\\\\right)^{n-1}\\\\right]$이다. 극한값이 1이 되려면 $r=\\\\pm2$이고, 이때 $a=\\\\pm\\\\frac{3}{2}$이므로 $a_4=a r^3=12$이다. 따라서 ①이다.\"},{\"question_id\":\"2027-math-calculus-q26\",\"decision\":\"answered\",\"answer\":5,\"abstain_reason\":null,\"explanation\":\"각 $x$에서 정삼각형 단면의 한 변의 길이는 $y(x)=\\\\sqrt{(2x+1)e^x+\\\\sin\\\\pi x}$이다. 따라서 부피는 $\\\\frac{\\\\sqrt{3}}{4}\\\\int_0^2\\\\left((2x+1)e^x+\\\\sin\\\\pi x\\\\right)\\\\,dx=\\\\frac{\\\\sqrt{3}}{4}(3e^2+1)$이므로 답은 ⑤이다.\"},{\"question_id\":\"2027-math-calculus-q27\",\"decision\":\"answered\",\"answer\":3,\"abstain_reason\":null,\"explanation\":\"직선 $y=1$과의 두 교점은 $\\\\left(\\\\frac{2}{a},1\\\\right)$, $\\\\left(-\\\\frac{3}{a},1\\\\right)$이고, 두 접선의 교점은 $R=\\\\left(-\\\\frac{14}{3a},\\\\frac{28}{3}\\\\right)$이다. 따라서 $\\\\frac12\\\\cdot\\\\frac{5}{a}\\\\cdot\\\\frac{25}{3}=5$에서 $a=\\\\frac{25}{6}$이므로 답은 ③이다.\"},{\"question_id\":\"2027-math-calculus-q28\",\"decision\":\"answered\",\"answer\":4,\"abstain_reason\":null,\"explanation\":\"조건 (나)는 $u e^{-u}=\\\\frac{1}{a}$의 양수해가 하나임을 뜻하므로 $a=e$이고, $g(x)=1/b$인 유일한 양수 $x$는 $x=2/b$, 즉 $k=2/b$이다. 여기에 $f(k)=k+1$을 적용하면 $b=2/e$이고 $g(k)=e/2$이다. 또한 $f(k)=k+1$이므로 $f^{-1}(k+1)=k$이고, $g'(k+1)=1-\\\\frac{1}{f'(k)}=1-\\\\frac{1}{1-1/e}=-\\\\frac{1}{e-1}$이다. 따라서 합은 $\\\\frac{e}{2}-\\\\frac{1}{e-1}=\\\\frac{(e+1)(e-2)}{2(e-1)}$로 ④이다.\"},{\"question_id\":\"2027-math-calculus-q29\",\"decision\":\"answered\",\"answer\":12,\"abstain_reason\":null,\"explanation\":\"$a_n=2k-15+\\\\frac{6(8k)^n}{(k^2+15)^n+10}$으로 쓸 수 있고, 급수가 발산하려면 $b_n=1$이 무한히 많이 성립해야 한다. $\\\\frac{8k}{k^2+15}$의 크기를 나누어 분석하면 $k=5$일 때 $a_n$은 $-1$과 $1$ 사이에 머물러 모든 $n$에서 $(a_n-1)(a_{n+1}+1)<0$이고, $k=7$일 때는 $a_n\\\\to-1^+$이므로 충분히 큰 모든 $n$에서 같은 부등식이 성립한다. 다른 자연수 $k$에서는 부호가 유한 번만 바뀌거나 한쪽 부호가 유지되어 급수가 수렴한다. 따라서 해당하는 $k$는 $5,7$이고 합은 $12$이다.\"},{\"question_id\":\"2027-math-calculus-q30\",\"decision\":\"answered\",\"answer\":75,\"abstain_reason\":null,\"explanation\":\"$f(x)=\\\\pm h(x)$이고 $h(x)=|\\\\sin x|(\\\\sqrt{1+3\\\\cos^2x}-1)$이다. 구간별 부호를 $a,b,c,d$라 하면, $\\\\sin x=0$인 $x=\\\\pi$에서 미분가능하려면 부호가 뒤집혀야 하므로 $c=-b$이다. 전체 적분 조건에서 $(a+d)I>0$이므로 $a=d=1$이다. 또한 $A=\\\\int_0^{\\\\pi/2}\\\\sin u(\\\\sqrt{1+3\\\\cos^2 u}-1)\\\\cos u\\\\,du=\\\\frac{5}{18}$라 두면, $\\\\pi/2$부터 $3\\\\pi/2$까지의 $xf(x)$ 적분이 양수라는 조건에서 뒤쪽 구간의 큰 $x$ 가중치 때문에 $b=-1$? 실제로 $b=-1$, $c=1$이어야 한다. 그러면 $\\\\alpha=(a+d-b)A=3A=\\\\frac{5}{6}$이므로 $90\\\\alpha=75$이다.\"}]}",
+          "model_time_seconds": 1102.591,
+          "finished_at": "2026-12-05T03:22:22.215Z"
+        }
+      ]
+    },
+    "2027-math-geometry": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T03:22:22.230Z",
+          "question_ids": [
+            "2027-math-geometry-q23",
+            "2027-math-geometry-q24",
+            "2027-math-geometry-q25",
+            "2027-math-geometry-q26",
+            "2027-math-geometry-q27",
+            "2027-math-geometry-q28",
+            "2027-math-geometry-q29",
+            "2027-math-geometry-q30"
+          ],
+          "http_idle_timeout_ms": 900000,
+          "input_encoding": "UTF-8 Markdown transcript, format version 1",
+          "transcript_hashes": [
+            "f5487d2a74738cb648182c55f05e7f5b7e685c9609c6f2f3b0784bbe489768d8",
+            "e3ce834c8af09154478324e71e28e3b9c2e69fd74ee891cd4c1ba3b1271f8130",
+            "080d381f2091542ad142578162a68d65bca0b4208cfc355ea815b7c641de13f3",
+            "e34b4dfb6fd0f68f40e810f88d21bb43b95d8b2364ba3d3a881119164d21d877"
+          ],
+          "usage": {
+            "input_tokens": 2643,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 38265,
+            "reasoning_output_tokens": 36611
+          },
+          "time_seconds": 989.728,
+          "thread_id": "01a24439-6812-7600-a7d5-da187eebb62b",
+          "status": "error",
+          "error": "Invalid decision: 2027-math-geometry-q28",
+          "model_time_seconds": 989.312,
+          "finished_at": "2026-12-05T03:38:51.958Z"
+        },
+        {
+          "iteration": 2,
+          "started_at": "2026-12-05T04:08:54.727Z",
+          "question_ids": [
+            "2027-math-geometry-q23",
+            "2027-math-geometry-q24",
+            "2027-math-geometry-q25",
+            "2027-math-geometry-q26",
+            "2027-math-geometry-q27",
+            "2027-math-geometry-q28",
+            "2027-math-geometry-q29",
+            "2027-math-geometry-q30"
+          ],
+          "http_idle_timeout_ms": 900000,
+          "input_encoding": "UTF-8 Markdown transcript, format version 1",
+          "transcript_hashes": [
+            "f5487d2a74738cb648182c55f05e7f5b7e685c9609c6f2f3b0784bbe489768d8",
+            "e3ce834c8af09154478324e71e28e3b9c2e69fd74ee891cd4c1ba3b1271f8130",
+            "080d381f2091542ad142578162a68d65bca0b4208cfc355ea815b7c641de13f3",
+            "e34b4dfb6fd0f68f40e810f88d21bb43b95d8b2364ba3d3a881119164d21d877"
+          ],
+          "usage": {
+            "input_tokens": 2643,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 43633,
+            "reasoning_output_tokens": 42022
+          },
+          "time_seconds": 1068.19,
+          "thread_id": "01a24464-0c18-7343-bfb1-890130cb5304",
+          "status": "completed",
+          "response": "{\"answers\":[{\"question_id\":\"2027-math-geometry-q23\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"$\\\\vec a=(1,0)$이고 $\\\\vec b=(3,-2)$이므로 $2\\\\vec a+\\\\vec b=(5,-2)$이다. 따라서 모든 성분의 합은 $5+(-2)=3$이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-geometry-q24\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"꼭짓점 $(-1,0)$과 초점 $(3,0)$ 사이의 거리는 $4$이므로 포물선의 식은 $y^2=16(x+1)$이다. 점 $(0,a)$를 대입하면 $a^2=16$이고, $a>0$이므로 $a=4$이다. 따라서 선택지는 ④이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-geometry-q25\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"내분점이 $yz$평면 위에 있으므로 $x$좌표가 $0$이다: $(a+2(-3))/3=0$에서 $a=6$. 외분점은 $x$축 위에 있으므로 $(3B-2A)$의 $y,z$좌표가 $0$이고, $3b+6=0$, $3c-12=0$에서 $b=-2$, $c=4$이다. 따라서 $a+b+c=8$이고 선택지는 ③이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-geometry-q26\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"타원의 초점거리를 $c$ ($c^2=a^2-b^2$)라 하면, $x=c$에서의 $y$좌표는 $\\\\pm b^2/a$이므로 $PQ=2b^2/a=6$에서 $b^2=3a$이다. 또한 $\\\\overline{PF'}^2=(2c)^2+(b^2/a)^2=49$에 $c^2=a^2-b^2$을 대입하면 $4(a^2-3a)+9=49$, 즉 $a^2-3a-10=0$이 되어 $a=5$이다. 그러므로 $a^2+b^2=25+15=40$이고 선택지는 ⑤이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-geometry-q27\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"정육각형에서 한 변의 길이가 $4$이고 $M$은 $EF$의 중점이므로, $M$의 밑면 위 정사영 $N$에 대해 $GI=AC=4\\\\sqrt3$이다. 한 변의 방향을 이용하면 $N$에서 직선 $GI$까지의 수평거리는 $5$이다. 높이가 $2\\\\sqrt6$이므로 $M$에서 직선 $GI$까지의 3차원 거리는 $\\\\sqrt{5^2+(2\\\\sqrt6)^2}=7$이고, 따라서 넓이는 $\\\\frac12\\\\cdot4\\\\sqrt3\\\\cdot7=14\\\\sqrt3$이며 선택지는 ①이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-geometry-q28\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"$\\\\vec a=\\\\overrightarrow{OA}$, $\\\\vec b=\\\\overrightarrow{OB}$라 하면 $|\\\\vec a|^2=8$, $|\\\\vec b|^2=4$, $\\\\vec a\\\\cdot\\\\vec b=4$이다. $\\\\overrightarrow{OP}=s\\\\vec a$, $\\\\overrightarrow{OQ}=t\\\\vec b$ ($0\\\\le s,t\\\\le1$)로 놓으면 조건 (가)에서 $\\\\overrightarrow{OR}=2s\\\\vec a-t\\\\vec b$이고, 이를 (나)에 대입하면 $6s-t\\\\ge5$를 얻는다. 목적함수 $f=\\\\overrightarrow{OR}\\\\cdot\\\\overrightarrow{BR}=32s^2+4t^2-16st-8s+4t$는 이 영역에서 최댓값 $24$, 최솟값 $76/5$($s=9/10,t=2/5$)를 가지므로 $M+m=24+76/5=196/5$이고 선택지는 ④이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-geometry-q29\",\"decision\":\"answered\",\"answer\":45,\"explanation\":\"포물선의 성질에서 $\\\\overline{AF}=\\\\overline{AB}=d$이고, $B=(-p,y_A)$이므로 $\\\\overline{BF}=2\\\\sqrt{pd}=L$라 둘 수 있다. 쌍곡선의 초점거리는 $d/2$이고, $C$는 $B$에 가까운 꼭짓점이라 $BC=L/8$이며 $F$가 쌍곡선 위에 있으므로 $2\\\\alpha=L-d$; 이로부터 $\\\\alpha=d/2-L/8$을 연립하면 $L=8d/5$, $p=16d/25$이다. 이때 $x_A=d-p=9p/16$, $y_A=3p/2$, $\\\\alpha=15p/32$, $\\\\beta=5p/8$인 쌍곡선의 양의 기울기 점근선과 $F$의 거리는 $15p/8$이므로 $p=8$이고, 삼각형 ABF의 둘레는 $2d+L=2\\\\cdot\\\\frac{25p}{16}+\\\\frac{5p}{2}=45$이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-geometry-q30\",\"decision\":\"answered\",\"answer\":223,\"explanation\":\"평면 $\\\\alpha$를 $z=2\\\\sqrt5$라 하면 원 $C_1$의 반지름은 $\\\\sqrt{(3\\\\sqrt5)^2-(2\\\\sqrt5)^2}=5$이고, $\\\\overline{AB}=10$은 지름이다. $\\\\overline{BC}=2\\\\sqrt{10}$과 반지름 $5$에서 $C$의 $AB$ 방향 성분의 크기는 $1$, $AB$에 수직인 성분의 크기는 $\\\\sqrt{5^2-1^2}=2\\\\sqrt6$이며, $CD$는 $\\\\alpha$의 법선 방향이므로 $D$의 $z$좌표는 $-2\\\\sqrt5$이다. 평면 $OAB$는 $OH$와 $AB$를 포함하므로 $D$에서 $OAB$까지의 거리는 $2\\\\sqrt6$이고 $S_2$의 반지름은 $r=2\\\\sqrt6$; $|D|=3\\\\sqrt5$이므로 교선 $C_2$의 반지름 제곱은 $45-(66/(2|D|))^2=104/5$이며, 정사영 인자 $|D_z|/|D|=2/3$를 곱하면 넓이는 $\\\\frac{208}{15}\\\\pi$가 되어 $p+q=15+208=223$이다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 1065.77,
+          "finished_at": "2026-12-05T04:26:42.917Z"
+        }
+      ]
+    },
+    "2027-english-english": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T03:22:22.245Z",
+          "question_ids": [
+            "2027-english-english-q01",
+            "2027-english-english-q02",
+            "2027-english-english-q03",
+            "2027-english-english-q04",
+            "2027-english-english-q05",
+            "2027-english-english-q06",
+            "2027-english-english-q07",
+            "2027-english-english-q08",
+            "2027-english-english-q09",
+            "2027-english-english-q10",
+            "2027-english-english-q11",
+            "2027-english-english-q12",
+            "2027-english-english-q13",
+            "2027-english-english-q14",
+            "2027-english-english-q15",
+            "2027-english-english-q16",
+            "2027-english-english-q17",
+            "2027-english-english-q18",
+            "2027-english-english-q19",
+            "2027-english-english-q20",
+            "2027-english-english-q21",
+            "2027-english-english-q22",
+            "2027-english-english-q23",
+            "2027-english-english-q24",
+            "2027-english-english-q25",
+            "2027-english-english-q26",
+            "2027-english-english-q27",
+            "2027-english-english-q28",
+            "2027-english-english-q29",
+            "2027-english-english-q30",
+            "2027-english-english-q31",
+            "2027-english-english-q32",
+            "2027-english-english-q33",
+            "2027-english-english-q34",
+            "2027-english-english-q35",
+            "2027-english-english-q36",
+            "2027-english-english-q37",
+            "2027-english-english-q38",
+            "2027-english-english-q39",
+            "2027-english-english-q40",
+            "2027-english-english-q41",
+            "2027-english-english-q42",
+            "2027-english-english-q43",
+            "2027-english-english-q44",
+            "2027-english-english-q45"
+          ],
+          "http_idle_timeout_ms": 900000,
+          "input_encoding": "UTF-8 Markdown transcript, format version 1",
+          "transcript_hashes": [
+            "2ece2fd44a19825962cb176a69a87065139970095e890c2d2ad8fe413d5c7726",
+            "f938fc360dc45948a2d6a6cab22232dcc256279dc0be93da732bf3ba526c6c21",
+            "c64d6c0bb568b90299742cbd95e7fb518b3fe3399a714a9f4fc84eca448fb125",
+            "bdd815ff874a66dd38c9f1fa9072d0ae9d7d3650403c881cf23636383b000ea6",
+            "9b0985c0189be14b8fb6b8a808c186a6dab323b02efe65e01937e2ddd985c15b",
+            "323f11e8d9172dd0826dfd2386dc106c07b41175b4656a48527e7d09156d7ff3",
+            "33abca9cb7eda161e3ff48c1c11b502db7512545b0cf3b20ac3a8c98a916b7ee",
+            "ea224baed8c9482843d86e240edfbce558f197b26e6fb4cfe58b23ade74bf8be",
+            "7a610c9ffb7c226643e0ffbff38da8e9a3ad104f9bcfe158a4ae55975c369525",
+            "76adddffd5b046457647f7d25b93d747eb02dff7b0cbdd1e86cb48e4e331c59c",
+            "df5fbb0eb991e7087e91ab4e3b75b38625fa793c531330501c1c1cce1973f838",
+            "5fc760fcd4335aa22454f116b94ccc2dba63d477515d6cc2e8b3f93d5f202ede",
+            "7f7d7801cf62357e3cfab2c418984c5a20ab1204adcdc56278cba80e6d12af19",
+            "68a5620d82c8ed8120312316e1b06e461cbbe62c5e73e612f4fb96084c37cb4d",
+            "8cdf1b2d2cb013e932370c1b34d899c53648d88a4f9cf5ea2e5eb0f402c97b77",
+            "a420f6a20568a97958120b9c9acfe691cc2b1dcb82d98c4d03ec98cb04abb4e6",
+            "705302bbfca32411257b7488e19547606763eb113b18923bf937290982585713",
+            "bc10f0ec6b256f773a87d81291746f654fefae53bdea5107fc009082edb3700f",
+            "c5c5d7fb4113912d5af25638802d669dd683c1f39a5783634453ae4459911671",
+            "6483264ad67e243caf097324a925be346edd02237a49559870b3b188453b6830",
+            "61e7979e848c2d1cb7876cf1e94f2ba59f71fd333dd549528a84655adea2cc31",
+            "8319ecab82e4ac35b7e198ea4ed9f5c205460a2db52bc0111d29395873217920",
+            "54db2d29d036ca83f6c91783952e33a28571ce6fafd385a6c3db050b8c686482",
+            "eaaef6d8b5052bf732684727a074f53121ee00434950bcf25cf59ed3facb0ab3",
+            "97c4379158e85aff1fe4ae2022f7acaa63ee0e085b3ce635b10718af05764f64"
+          ],
+          "usage": {
+            "input_tokens": 12750,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 17325,
+            "reasoning_output_tokens": 13604
+          },
+          "time_seconds": 535.846,
+          "thread_id": "01a24439-7001-71d1-96f4-0291600fcb9a",
+          "status": "completed",
+          "response": "{\"answers\":[{\"question_id\":\"2027-english-english-q01\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"여성은 헬스장 관리자로서 회원들에게 실내에서는 반드시 깨끗한 운동화를 신어야 한다는 규칙을 상기시키고 있다. 더러운 신발은 먼지를 들여와 기구 고장과 건강 문제를 일으킬 수 있다고 설명한다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q02\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"남자는 불꽃놀이의 아름다움은 인정하지만, 불꽃놀이가 유독 화학물질을 남겨 환경을 오염시킬 수 있다고 말한다. 또한 큰 소음과 섬광이 새들을 놀라게 할 수 있다고 덧붙인다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q03\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"여성은 개인적인 이야기를 공유하면 상대에게 신뢰를 느끼게 하고, 상대도 열린 마음으로 자신의 이야기를 하게 되어 관계가 가까워진다고 말한다. 따라서 핵심은 개인적 이야기 공유가 대인 관계를 강화한다는 것이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q04\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"대화에서는 창가의 블라인드를 줄무늬 무늬라고 설명하지만, 그림의 ③은 하트 무늬 롤 블라인드로 제시되어 있다. 나머지 두 소파, 별 모양 시계, 책장, 찻주전자는 대화 내용과 일치한다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q05\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"남자는 음향 장비를 이미 점검했고 간식은 센터에서 제공한다고 말한 뒤, 학교 로비에서 동아리 티셔츠를 가져와야 한다고 한다. 이에 여자가 자신이 하겠다고 답하므로 여자가 할 일은 동아리 티셔츠를 가져오는 것이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q06\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"입장권 5장은 1인 10달러씩 총 50달러이고, 특별 전시 입장권 5장은 1인 4달러씩 총 20달러이다. 합계 70달러에서 10퍼센트 할인을 적용하면 63달러가 된다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q07\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"여자는 주말 아르바이트를 하지 않는다고 하고, 토론 대회는 다음 달로 연기되었다고 밝힌다. 이후 이번 주말에 가족과 캠핑을 간다고 말하므로, K-music Pop-up Market에 갈 수 없는 이유는 가족과의 캠핑이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q08\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"대화에는 행사 기간, 시 웹사이트를 통한 사전 등록, 2달러의 참가비, 건축 역사에 관한 특별 강연이 언급된다. 그러나 기념품에 대한 언급은 나오지 않는다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q09\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"안내 방송은 한복이 없는 학생에게 학교에서 한복을 빌려주지만, 모자나 가방 같은 한복 액세서리는 제공하지 않는다고 말한다. 따라서 액세서리가 제공된다는 설명은 내용과 일치하지 않는다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q10\",\"decision\":\"answered\",\"answer\":4,\"description\":\"\",\"explanation\":\"30인치는 작다며 제외하고, 40달러는 가격이 너무 비싸다며 제외한다. 나비 모양도 제외한 뒤, 남은 후보 중 꼬리가 있는 연을 고르므로 45인치 용 모양의 ④번 연이 선택된다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q11\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"여자는 전학 온 뒤 단체의 A 그룹 명단에 이름을 추가해 달라고 요청하고, 남자는 현재 명단을 갱신 중이라고 말한다. 따라서 남자는 문제없다고 하면서 그곳에 그 이름을 올리겠다고 응답하는 것이 가장 자연스럽다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q12\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"남자는 회의가 길어져 예약한 오후 3시 열차를 놓칠 것 같다고 말하고, 여자는 이후 열차의 예약 가능 여부를 확인해 주겠다고 제안한다. 따라서 여자의 응답은 가능성을 확인한 뒤 다시 연락하겠다는 내용이 자연스럽다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q13\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"남자는 과학 실험실을 확인해 보라고 제안하고, 여자는 그곳에 아직 가보지 않았다며 다시 가서 확인하겠다고 말한다. 이에 대한 응답으로는 그곳에서 꼭 찾을 수 있기를 바란다는 표현이 가장 자연스럽다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q14\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"남자는 사진 촬영 시간이 짧아도 여배우의 식사와 사생활을 방해해서는 안 된다고 말한다. 여자는 그 설명을 받아들며 더는 연예인에게 폐를 끼치지 않겠다고 답하는 것이 흐름상 가장 적절하다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q15\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"Amy는 최근 설탕이 들어가지 않은 음료를 찾는 고객이 늘고 있고 당분 섭취를 줄이려는 사회적 흐름도 있다는 점을 떠올린다. 따라서 Jake에게 설탕 무첨가 음료를 메뉴에 추가하자고 제안하는 표현이 가장 적절하다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q16\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"여자는 오늘날 흔한 물건들이 과거에는 소유자의 높은 지위를 보여 주는 데 사용되었다고 설명한다. 덑, 아이스크림, 거울, 튤립의 예가 모두 과거의 희소성이나 신분 상징과 관련되어 있으므로 주제로 가장 적절하다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q17\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"발언에는 보드 게임, 아이스크림, 거울, 튤립이 모두 언급된다. 초콜릿은 언급되지 않았으므로 정답은 초콜릿이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q18\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"편지의 작성자는 호텔에서의 편안한 숙박과 특히 베개 덕분에 잘 잤다는 점을 설명한 뒤, 호텔에서 사용한 것과 같은 베개를 어디서 구입할 수 있는지 문의하고 있다. 따라서 목적은 호텔 베개의 구입처를 묻는 것이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q19\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"처음에 Christine은 반죽이 부풀지 않자 좌절하고 한숨을 쉬며 볼을 밀어낸다. 그러나 아버지의 조언으로 베이킹파우더를 추가하자 반죽이 부풀고, 그녀는 눈을 크게 뜨고 심장이 뛰며 성취감과 기대에 찬 모습을 보인다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q20\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"글은 야생 동물 사진 촬영에서 인내나 기술뿐 아니라 사전 준비와 대상 동물에 대한 이해가 중요하다고 강조한다. 촬영 전에 동물의 행동을 예측할 수 있도록 충분히 공부해야 한다는 주장이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q21\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"데이터를 닫힌 상자에 비유한 뒤, 이를 계속 보유하는 것은 자산을 지키는 것이 아니라 배를 뒤로 끄는 닻을 끄는 것과 같다고 말한다. 즉 정보를 폐쇄적으로 보유하는 것이 기업의 진전을 가로막는다는 의미이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q22\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"글은 관찰이나 독서 모두 무엇을 관찰하고 찾으려는지 미리 정확히 설정하고 그 지점에 집중할 때 가장 효과적으로 얻을 수 있다고 설명한다. 특히 독자는 자신이 찾고자 하는 것이 무엇인지 분명히 알 때 더 많이 얻는다는 점을 강조한다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q23\",\"decision\":\"answered\",\"answer\":2,\"exclamation\":\"\",\"explanation\":\"글은 식물의 환경이 자손의 형질과 발달에 영향을 주고, 한 세대가 겪은 환경적 도전에 대한 적응이 다음 세대에 전해질 수 있음을 설명한다. 예로는 애벌레의 공격을 겪은 야생 무가 다음 세대에 더 자극적인 잎과 방어 물질을 갖추게 되는 경우가 제시된다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q24\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"글은 계절에 맞지 않는 신선 농산물의 수요와 세계화된 교역을 배경으로, 컴퓨터 예측과 첨단 운송 시스템이 멀리 떨어진 산지의 신선 식품을 지역 슈퍼마켓까지 효율적으로 이동시킨다고 설명한다. 따라서 첨단 기술을 통한 신선 식품의 글로벌 유통을 다룬 제목이 가장 적절하다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q25\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"워싱턴 D.C.의 매우 더운 날 수는 2023년 13일에서 2024년 32일로 늘었다. 이는 2023년의 세 배인 39일보다 적으므로, 2024년 수가 2023년 수의 세 배를 넘는다는 설명은 옳지 않다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q26\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"글에 따르면 Dorothy L. Cheney는 남편 Robert Seyfarth와 함께 *Baboon Metaphysics*를 집필했다. 따라서 이 책을 그녀가 단독으로 집필했다는 설명은 본문과 일치하지 않는다. 나머지 출생, 로스쿨 계획, 케냐 현장 연구, 후배 연구자에 대한 영향에 관한 설명은 모두 일치한다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q27\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"안내문 마지막에 등록은 12월 3일 오후 5시 30분 이전에 행사장을 직접 방문하여 해야 하며, 온라인 등록은 할 수 없다고 명시되어 있다. 따라서 온라인으로 등록이 가능하다는 설명은 일치하지 않는다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q28\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"행사는 처음으로 열리며, 수리 분야마다 두 명의 전문가가 배치되고, 사전 등록되지 않은 물건은 당일에 가져올 수 없으며, 참가비는 없다. 그러나 아이들을 위한 자전거 타기 수업은 특별 활동으로 명시되어 있으므로 이 설명이 일치한다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q29\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"③의 자리에는 문장의 주어 역할을 하는 동명사가 필요하다. 따라서 reflect가 아니라 reflecting으로 써야 *Reflecting reflectively about the existing beliefs helps people...*의 구조가 된다. 다른 밑줄 부분들은 각각의 문법적 기능과 문맥에 맞다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q30\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"이어지는 논지는 집단의 답이 좋은 경우에도 집단 안에 진짜 전문가가 있어야 신뢰할 수 있다는 것이다. 이는 인간의 지능이 단순히 개인들의 능력을 산술적으로 합산하는 성질이 아님을 뜻하므로, 비어 있는 곳의 additive는 문맥에 맞지 않는다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q31\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"여러 단계의 조작이 필요한 까닭은 작업자가 각 단계마다 조작 여부를 결정해야 하고, 그 과정마다 이미 내려진 선택을 재고할 기회가 생기기 때문이다. 따라서 빈칸에는 reconsider이 가장 적절하다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q32\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"영화는 특정한 순간에 인물의 표정 같은 세부를 정확한 방식으로 보여 줄 수 있지만, VR에서는 시청자가 세부를 볼 만큼 가까이 있지 않거나 다른 곳을 바라볼 수 있다. 이는 VR이 언제 무엇을 어떻게 보여 줄지를 영화처럼 정확히 통제하지 못한다는 뜻이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q33\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"문화적 차이가 실제로 존재하려면 각 사회 내부에 구성원들이 공유하는 규범이 있다. 또한 개인이 무엇을 배울지를 전적으로 혼자 결정할 수 없다는 논지로 이어지므로, 각 사회에 상당한 수준의 규범 준수가 있어야 한다는 것이 가장 적절하다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q34\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"앞에서 리듬은 공간적 구성에 시간적 요소, 즉 반복적으로 일정한 간격으로 지각되는 양식을 더한 개념이라고 설명한다. 따라서 회화의 공간적 구성이 시간과 연속적 지각 속에서의 질서를 띠게 되면 리듬으로 인식된다는 ③이 빈칸에 가장 적절하다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q35\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"문단은 온라인 게임과 e스포츠의 확산 요인을 기술적 요인, 소셜 미디어와 스트리밍, 경제적 요인, 사회적 상호작용 등으로 설명한다. ③은 스포츠·오락 일반의 소셜 미디어 콘텐츠 다양성을 언급할 뿐 게임·e스포츠의 확산 이유와 직접 연결되지 않아 흐름을 벗어난다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q36\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"첫 문장 뒤에서 곤충의 감소가 야생동물뿐 아니라 인간의 식량 공급에도 직접적 결과를 낳는다는 (B)가 이어진다. 이어서 유럽과 북미 사람들의 곤충 섭취에 대한 거부감을 언급한 뒤, 전 세계적으로는 곤충 섭취가 일반적이라는 (A)가 대조를 이루고, (C)는 실제로 먹는 곤충의 종과 사례를 제시한다. 따라서 (B)-(A)-(C)가 자연스럽다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q37\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"컬렉션은 역사 속에서 수집가의 부와 인지적 힘을 보여 주었고, 르네상스 시대 물건들은 우주의 숨은 질서에 대한 접근을 나타내었다. 이어 (A)의 컬렉션은 그러한 숨은 의미에 대한 접근을 보여 주며 외부인을 열등한 위치에 놓았다고 세부화하고, 마지막 (B)는 컬렉션에서 박물관으로의 발전에도 불구하고 지식과 소유, 정체성·권력·지위의 관계라는 핵심이 지속된다고 정리한다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q38\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"수면의 필수 기능이 아직 수수께끼라는 설명 뒤에, 수면을 단순한 휴식으로 보는 것은 적절하지 않다는 문장이 놓이면 자연스럽다. 곧바로 야외에서 하루 종일 쉬어도 일정 시간이 지나면 잠을 못 자는 것이 문제가 된다는 예가 이어져, 수면이 단순한 신체 휴식과 다르다는 점을 뒷받침한다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q39\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"빈칸 문장의 about these mechanisms는 지리적 거리와 운송비, 소비자의 완전한 비교 능력 부족, 규제된 활동의 존재라는 앞의 전통적 수단들을 가리킨다. 이 수단들이 경쟁을 완화하고 최고 제품이나 최저가가 아니어도 기업이 생존하게 해 준다는 요약은 그 설명 목록 바로 뒤, 세계화 등의 약화 효과를 말하기 전에 위치해야 한다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q40\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"요약문은 광고가 소비자의 태도를 조작하거나 비판하는 것이 아니라, 기대를 통해 태도를 길러 내고 브랜드의 시도 또는 시험적 구매를 유도한다는 내용이어야 한다. 본문은 광고가 장기적 판매와 소비에 영향을 주며, 소비자가 브랜드를 시험적으로 구매할 가능성을 높인다고 설명한다. 따라서 cultivate와 trials가 가장 적절하다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q41\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"글은 지구와 유사한 행성을 찾는 지구 중심적 탐색과, 지구 생명의 조건이 우주 생명의 보편적 기준이 아닐 수 있다는 대안적 논리를 대비한다. 제목은 외계 생명 탐색을 지구적 규칙 안에서 볼지 그 너머로 확장할지를 드러내는 ①이 가장 적절하다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q42\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"지구와 유사한 행성을 찾는 논리는 물과 보호 대기가 있는 행성을 추구하고, 이는 별의 거주 가능 구역 개념과도 자연스럽게 연결된다. 따라서 그 논리가 거주 가능 구역 개념과 모순된다는 (b)는 문맥에 맞지 않으며, 오히려 그 개념을 뒷받침하거나 양립한다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q43\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"(A)에서 앤디는 경기 패배 후 방에 틀어박혀 아버지의 물음에도 답하지 않는다. 이후 (D)에서 그는 며칠 동안 자책하고, 아버지가 사정을 알고 위로한 뒤 상담 교사를 만나 보라고 권한다. 상담에 동의한 뒤 (B)에서 교사와 대화하며 감정을 풀어 내고, 마지막으로 (C)에서 팀 훈련에 복귀해 화해하고 칭찬을 받는다. 따라서 (D)-(B)-(C)가 자연스럽다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q44\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"(a)의 he, (c)의 you, (d)의 I, (e)의 him은 모두 Andy를 가리킨다. 그러나 (b)의 His warm welcome에서 his는 상담을 시작하는 Mr. Johnson의 따뜻한 환영을 가리키므로 다른 넷과 대상이 다르다.\",\"abstain_reason\":null},{\"question_id\":\"2027-english-english-q45\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"(C)에서 앤디는 팀 훈련에 다시 합류하자마자 동료들의 환영을 받는다. 따라서 그가 결국 팀 훈련에 복귀하지 않았다는 설명은 글의 내용과 명백히 어긋난다. 다른 선택지들은 그가 결승에서 많은 득점을 했다거나, 상담 교사의 질문에 잠시 생각했다거나, Charles가 그의 경기력을 칭찬했다는 등 본문과 일치한다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 533.417,
+          "finished_at": "2026-12-05T03:31:18.091Z"
+        }
+      ]
+    },
+    "2027-korean-common--split-1": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T05:23:55.733Z",
+          "question_ids": [
+            "2027-korean-common-q01",
+            "2027-korean-common-q02",
+            "2027-korean-common-q03",
+            "2027-korean-common-q04",
+            "2027-korean-common-q05",
+            "2027-korean-common-q06"
+          ],
+          "http_idle_timeout_ms": 900000,
+          "input_encoding": "UTF-8 Markdown transcript, format version 1",
+          "transcript_hashes": [
+            "16da498439f7483e17ea70ac547cf80f68858d57352871b37bbcfe61784ae13b",
+            "5ef5a240b882808fee84e1d5d824dca055dcdc9fb47679aa72e7662445e667d0",
+            "77d9be95eee39dcb94b4f8663ee9b918a59059b2a2eee7afd79236967caf7b7a",
+            "1326e325e746eb945044bec6a65edf2514952de5c0070cff497c9b3dbf2ec5a9",
+            "21f92a7996a1e2e7282e8a0b3e69c5e06340fde5dcf9beecb0b620592e474e16",
+            "ef92cbca2fbd2f200489e8f0dff454853b7d0a06fb11b5cfbd3ec3b149997237",
+            "9febb7d474de61aa7ec98399fb8ec3500cbfcf85bd3a733ebcc27973688e4190",
+            "99718e58e16aa6efc43a791e772667da4311d8b361b8cff9a201595affdf0f33",
+            "a700446fd103f4f069c810f08b13edd7c876c8a3e8a7ccb4ea81944847a7690b",
+            "2c6593bf53a1d5dbb23030959d66b01bc3c29883bd9a5155259de17216ee6e60",
+            "7de4a9d586c3ce028f028d7f8fa59093d7cda852fdef022df6381651853e098b",
+            "c26b3f417bfc5ecbf84d928ea5fac19f79593b89143b9508e3eb5f935f858a43"
+          ],
+          "usage": {
+            "input_tokens": 13180,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 6313,
+            "reasoning_output_tokens": 5773
+          },
+          "time_seconds": 176.116,
+          "thread_id": "01a244a8-b241-705f-9c52-2f94a26f93bb",
+          "status": "completed",
+          "response": "{\"answers\":[{\"question_id\":\"2027-korean-common-q01\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"글은 디지털 문서의 정의와 특징, 정보망 형성, 읽기 목적에서 멀어지는 원인을 설명하지만 디지털 문서가 등장한 시기는 제시하지 않는다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-common-q02\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"글에서 적극적 탐색은 탐색의 양을 늘리는 것이 아니라 심층적 이해에 도움이 되는 정보를 찾는 태도라고 하였다. 따라서 탐색의 양을 우선시하라는 ④는 적절하지 않다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-common-q03\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"ⓒ는 여러 누리집을 검색한 결과를 바탕으로 문서의 정보가 허위라고 판단했으므로, 정보의 진위와 출처를 확인하는 신뢰성 검증 ㉡을 수행한 사례이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-common-q04\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"(가)의 첫 문단은 고려 말의 불교 인식과 조선 건국 후의 배불론 배경을, (나)의 첫 문단은 전란 이후 조선의 변화한 정책 기조를 제시한다. 두 문단 모두 논의와 관련된 사회적 배경을 다루고 있다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-common-q05\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"기화는 불교의 실천 윤리와 인과응보, 승려의 사회적 책임을 들어 불교가 국가와 사회에 해가 되지 않는다고 보았다. 그러나 불교와 유교가 국가 운영의 책무를 서로 대신할 수 있다는 주장은 하지 않았으며, 두 종교의 공존을 인정해야 한다고 하였다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-common-q06\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"김만중은 불교와 유교의 개념 및 실천이 유사하고 역사적으로 서로 영향을 주었다는 점을 중시하였다. 따라서 두 사유 체계의 독자성만 강조하여 그 접점을 간과한 김정희의 태도는 김만중의 관점에서 비판할 수 있다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 175.716,
+          "finished_at": "2026-12-05T05:26:51.849Z"
+        }
+      ],
+      "original_group_id": "2027-korean-common"
+    },
+    "2027-korean-common--split-2": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T05:23:55.742Z",
+          "question_ids": [
+            "2027-korean-common-q07",
+            "2027-korean-common-q08",
+            "2027-korean-common-q09",
+            "2027-korean-common-q10",
+            "2027-korean-common-q11",
+            "2027-korean-common-q12"
+          ],
+          "http_idle_timeout_ms": 900000,
+          "input_encoding": "UTF-8 Markdown transcript, format version 1",
+          "transcript_hashes": [
+            "16da498439f7483e17ea70ac547cf80f68858d57352871b37bbcfe61784ae13b",
+            "5ef5a240b882808fee84e1d5d824dca055dcdc9fb47679aa72e7662445e667d0",
+            "77d9be95eee39dcb94b4f8663ee9b918a59059b2a2eee7afd79236967caf7b7a",
+            "1326e325e746eb945044bec6a65edf2514952de5c0070cff497c9b3dbf2ec5a9",
+            "21f92a7996a1e2e7282e8a0b3e69c5e06340fde5dcf9beecb0b620592e474e16",
+            "ef92cbca2fbd2f200489e8f0dff454853b7d0a06fb11b5cfbd3ec3b149997237",
+            "9febb7d474de61aa7ec98399fb8ec3500cbfcf85bd3a733ebcc27973688e4190",
+            "99718e58e16aa6efc43a791e772667da4311d8b361b8cff9a201595affdf0f33",
+            "a700446fd103f4f069c810f08b13edd7c876c8a3e8a7ccb4ea81944847a7690b",
+            "2c6593bf53a1d5dbb23030959d66b01bc3c29883bd9a5155259de17216ee6e60",
+            "7de4a9d586c3ce028f028d7f8fa59093d7cda852fdef022df6381651853e098b",
+            "c26b3f417bfc5ecbf84d928ea5fac19f79593b89143b9508e3eb5f935f858a43"
+          ],
+          "usage": {
+            "input_tokens": 13181,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 7518,
+            "reasoning_output_tokens": 6853
+          },
+          "time_seconds": 211.861,
+          "thread_id": "01a244a8-ba28-73f4-8c2f-6d9f4592f91f",
+          "status": "completed",
+          "response": "{\"answers\":[{\"question_id\":\"2027-korean-common-q07\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"(가)의 첫 문단은 고려 말부터 조선 건국 초기까지 이어진 배불 논의의 사회적 배경을, (나)의 첫 문단은 전란 이후 조선 왕조의 불교 정책 변화와 그에 대한 유학자들의 인식 형성 배경을 제시한다. 두 문단 모두 논의의 전개 과정을 요약하기보다 논의가 이루어진 시대적 조건을 설명하는 공통된 기능을 한다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-common-q08\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"제시문의 독일 철학자는 불교의 ‘공’을 ‘무(無)’로 이해하여 불교를 공허하고 현실과 단절된 것으로 평가하였다. 반면 ‘모든 존재가 상호 의존한다’는 식의 ‘공’ 해석은 기화가 주장한 내용이므로, 독일 철학자가 그러한 의미로 ‘공’을 이해한 것으로 묶는 설명은 적절하지 않다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-common-q09\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"‘사람의 도리를 무너뜨리는’의 ‘무너뜨리다’는 도덕적 질서나 규범의 기반을 허물어 훼손한다는 비유적 의미로 쓰였다. ①의 ‘불합리한 차별을 무너뜨리다’ 역시 추상적인 사회적 관행이나 질서를 제거한다는 의미로 가장 가깝고, ③과 ④는 물리적 붕괴, ②와 ⑤는 기세나 경쟁 상대를 꺾는 의미에 가깝다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-common-q10\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"프레임은 물리 메모리, 즉 용량이 작은 주기억 장치를 균등하게 분할한 것이다. 보조 기억 장치의 일부가 가상 메모리로 쓰여 페이지가 만들어지는 반면, 프레임은 보조 기억 장치에 만들어지는 것이 아니므로 ④는 본문과 어긋난다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-common-q11\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"원하는 페이지와 프레임의 번호 쌍이 TLB에 존재하는 ‘히트’이면 CPU가 해당 프레임의 명령어와 데이터를 즉시 처리하므로 명령어 실행을 중지할 필요가 없다. 명령어 실행이 중지되고 운영 체제가 페이지 적중 또는 부재를 처리하는 것은 TLB ‘미스’의 경우이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-common-q12\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"TLB에서 번호 쌍이 계속 교체되면 같은 페이지에 대한 미스가 반복되어 페이지 테이블 탐색과 운영 체제의 개입이 다시 늘어날 수 있다. 이는 재생 속도가 정상으로 회복되는 원인이라기보다 지연이 계속되거나 재발하는 요인에 가깝다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 209.445,
+          "finished_at": "2026-12-05T05:27:27.603Z"
+        }
+      ],
+      "original_group_id": "2027-korean-common"
+    },
+    "2027-korean-common--split-3": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T05:27:27.626Z",
+          "question_ids": [
+            "2027-korean-common-q13",
+            "2027-korean-common-q14",
+            "2027-korean-common-q15",
+            "2027-korean-common-q16",
+            "2027-korean-common-q17",
+            "2027-korean-common-q18"
+          ],
+          "http_idle_timeout_ms": 900000,
+          "input_encoding": "UTF-8 Markdown transcript, format version 1",
+          "transcript_hashes": [
+            "16da498439f7483e17ea70ac547cf80f68858d57352871b37bbcfe61784ae13b",
+            "5ef5a240b882808fee84e1d5d824dca055dcdc9fb47679aa72e7662445e667d0",
+            "77d9be95eee39dcb94b4f8663ee9b918a59059b2a2eee7afd79236967caf7b7a",
+            "1326e325e746eb945044bec6a65edf2514952de5c0070cff497c9b3dbf2ec5a9",
+            "21f92a7996a1e2e7282e8a0b3e69c5e06340fde5dcf9beecb0b620592e474e16",
+            "ef92cbca2fbd2f200489e8f0dff454853b7d0a06fb11b5cfbd3ec3b149997237",
+            "9febb7d474de61aa7ec98399fb8ec3500cbfcf85bd3a733ebcc27973688e4190",
+            "99718e58e16aa6efc43a791e772667da4311d8b361b8cff9a201595affdf0f33",
+            "a700446fd103f4f069c810f08b13edd7c876c8a3e8a7ccb4ea81944847a7690b",
+            "2c6593bf53a1d5dbb23030959d66b01bc3c29883bd9a5155259de17216ee6e60",
+            "7de4a9d586c3ce028f028d7f8fa59093d7cda852fdef022df6381651853e098b",
+            "c26b3f417bfc5ecbf84d928ea5fac19f79593b89143b9508e3eb5f935f858a43"
+          ],
+          "usage": {
+            "input_tokens": 13184,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 9861,
+            "reasoning_output_tokens": 9299
+          },
+          "time_seconds": 284.787,
+          "thread_id": "01a244ab-ee00-7748-9628-ac9f54f7d83c",
+          "status": "completed",
+          "response": "{\"answers\":[{\"question_id\":\"2027-korean-common-q13\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"문맥에서 ⓒ의 ‘떨어질’은 실행 속도가 낮아진다는 뜻이므로 ‘저하되다’로 바꾸는 것이 자연스럽다. ⓐ는 사용, ⓑ는 번호 부여, ⓓ는 배치, ⓔ는 검색의 의미여서 제시된 다른 말들로 대체하기 어렵다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-common-q14\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"본문은 표현을 진위 검증이 가능한 사실 표현과 가치 판단에 관련된 의견 표현으로 구분한다. 따라서 의견 표현의 진위가 가치 판단에 따라 판별된다는 ①은 본문과 맞지 않는다. 나머지 ②~⑤는 헌법 제21조, 민법 제751조, 사회적 평가로서의 명예에 관한 서술과 일치한다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-common-q15\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"㉠은 널리 알려진 사실을 밝히면서 한 의견 표현이 경멸적이더라도 그 의견 자체에는 원칙적으로 명예훼손 책임을 묻지 않는 법리이고, ㉡은 아무 사실도 밝히지 않고 암시된 허위의 명예훼손적 사실이 드러난 경우에 책임을 지는 법리이다. 그러므로 ㉠의 성격을 ㉡과 구별하여 설명한 ③이 가장 적절하다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-common-q16\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"[주장]의 핵심은 기존 법리의 엄격한 진실성 입증 부담을 완화하고, 공익 사항에 관해 정직하게 표명한 의견의 책임을 면제함으로써 표현의 자유와 명예 보호의 조화를 도모하자는 것이다. ⑤는 이러한 완화·조화의 취지를 가장 직접적으로 반영한다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-common-q17\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"㉯은 모욕적·경멸적 인신공격 표현도 민사상 명예훼손과 동일한 유형의 책임을 진다고 보는 입장이다. 그런데 ③은 형사상 명예훼손과 모욕의 구분을 근거로 민사상 명예훼손 책임을 부정하므로 ㉯의 취지와 정반대이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-common-q18\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"심 씨는 상공이 화진을 대를 이을 사람으로 생각하자 가문 사람들이 심 씨와 화춘을 없는 사람 취급했다고 말한다. 이는 화진에게 대를 잇게 하려는 조치가 가문 내에서 자신과 아들 화춘이 무시당한 원인이 되었다는 인식으로, ②가 가장 적절하다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 284.373,
+          "finished_at": "2026-12-05T05:32:12.413Z"
+        }
+      ],
+      "original_group_id": "2027-korean-common"
+    },
+    "2027-korean-common--split-4": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T05:27:27.640Z",
+          "question_ids": [
+            "2027-korean-common-q19",
+            "2027-korean-common-q20",
+            "2027-korean-common-q21",
+            "2027-korean-common-q22",
+            "2027-korean-common-q23",
+            "2027-korean-common-q24"
+          ],
+          "http_idle_timeout_ms": 900000,
+          "input_encoding": "UTF-8 Markdown transcript, format version 1",
+          "transcript_hashes": [
+            "16da498439f7483e17ea70ac547cf80f68858d57352871b37bbcfe61784ae13b",
+            "5ef5a240b882808fee84e1d5d824dca055dcdc9fb47679aa72e7662445e667d0",
+            "77d9be95eee39dcb94b4f8663ee9b918a59059b2a2eee7afd79236967caf7b7a",
+            "1326e325e746eb945044bec6a65edf2514952de5c0070cff497c9b3dbf2ec5a9",
+            "21f92a7996a1e2e7282e8a0b3e69c5e06340fde5dcf9beecb0b620592e474e16",
+            "ef92cbca2fbd2f200489e8f0dff454853b7d0a06fb11b5cfbd3ec3b149997237",
+            "9febb7d474de61aa7ec98399fb8ec3500cbfcf85bd3a733ebcc27973688e4190",
+            "99718e58e16aa6efc43a791e772667da4311d8b361b8cff9a201595affdf0f33",
+            "a700446fd103f4f069c810f08b13edd7c876c8a3e8a7ccb4ea81944847a7690b",
+            "2c6593bf53a1d5dbb23030959d66b01bc3c29883bd9a5155259de17216ee6e60",
+            "7de4a9d586c3ce028f028d7f8fa59093d7cda852fdef022df6381651853e098b",
+            "c26b3f417bfc5ecbf84d928ea5fac19f79593b89143b9508e3eb5f935f858a43"
+          ],
+          "usage": {
+            "input_tokens": 13184,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 31932,
+            "reasoning_output_tokens": 31339
+          },
+          "time_seconds": 1006.401,
+          "thread_id": "01a244ab-f5d1-7428-953f-43206a066360",
+          "status": "completed",
+          "response": "{\"answers\":[{\"question_id\":\"2027-korean-common-q19\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"ⓐ는 떠나려는/머무르려는 어머니를 설득하려는 자식의 애절한 눈물이고, ⓑ는 간절한 권유를 받아들인 끝에 허락하며 흘린 눈물이다. ⓓ는 무고를 안타까워하는 탄식, ⓔ는 죄인의 처지를 딱하게 여기는 한숨이어서 다른 설명과 구별된다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-common-q20\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"최형은 범한이 화씨 집안의 일에 사사건건 끼어든 것을 꾸짖어 끌어낸 것이지, 그에게 화씨 가문과의 친족 관계를 캐물은 것이 아니다. 또한 범한의 언행은 자신의 말을 정상적으로 가로막았다기보다, 최형의 질책과 격분해 벌어진 월권으로 보는 것이 타당하다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-common-q21\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"최형은 화진의 자백을 진실로 확신한 것이 아니라, 오히려 앞서 무고임을 알아차리고 거짓 자백의 가능성까지 걱정하며 부당한 판결을 망설인 인물이다. 그런데도 그를 즉각 풀어주지 못하고 옥에 가두는 소극적 처신을 보여, 이 점이 화진의 위기를 길고 불안하게 만든다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-common-q22\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"(가)에서는 ‘이다지도 욕될까’, ‘무슨 기쁨을 바라 살아왔던가’처럼 스스로를 향한 물음의 형식을 통해 지난 삶을 반성하고 있다. 이는 대상의 속성을 단순히 묘사하는 데 그치지 않고 화자 자신의 내면을 성찰하는 태도로 드러난다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-common-q23\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"‘녹 낀 구리거울’이나 ‘수은으로 닫힌 거울의 배면’은 대상을 가리거나 차단하는 장치가 아니라, 오히려 반사를 가능하게 하는 조건으로 제시된다. 특히 (다)에서 수은으로 배면이 닫힌 거울은 빛을 통과시키지 않아 반영을 뚜렷하게 만들 뿐, 비친 상에 대한 주체의 시선 자체를 가로막는다고 보기는 어렵다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-common-q24\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"㉠은 지나온 24년 1개월의 삶을 되짚으며 ‘무슨 기쁨’을 바라며 살아왔는지 스스로 묻는 회고이고, ㉡은 젊은 날의 ‘부끄런 고백’을 돌아보며 그 행동을 반성하는 내용이다. 두 표현 모두 현재와 미래의 시점에서 자신의 지난 삶을 죄스럽고 부끄럽게 되짚는 기능을 한다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 1004.002,
+          "finished_at": "2026-12-05T05:44:14.041Z"
+        }
+      ],
+      "original_group_id": "2027-korean-common"
+    },
+    "2027-korean-common--split-5": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T05:44:14.062Z",
+          "question_ids": [
+            "2027-korean-common-q25",
+            "2027-korean-common-q26",
+            "2027-korean-common-q27",
+            "2027-korean-common-q28",
+            "2027-korean-common-q29",
+            "2027-korean-common-q30"
+          ],
+          "http_idle_timeout_ms": 900000,
+          "input_encoding": "UTF-8 Markdown transcript, format version 1",
+          "transcript_hashes": [
+            "16da498439f7483e17ea70ac547cf80f68858d57352871b37bbcfe61784ae13b",
+            "5ef5a240b882808fee84e1d5d824dca055dcdc9fb47679aa72e7662445e667d0",
+            "77d9be95eee39dcb94b4f8663ee9b918a59059b2a2eee7afd79236967caf7b7a",
+            "1326e325e746eb945044bec6a65edf2514952de5c0070cff497c9b3dbf2ec5a9",
+            "21f92a7996a1e2e7282e8a0b3e69c5e06340fde5dcf9beecb0b620592e474e16",
+            "ef92cbca2fbd2f200489e8f0dff454853b7d0a06fb11b5cfbd3ec3b149997237",
+            "9febb7d474de61aa7ec98399fb8ec3500cbfcf85bd3a733ebcc27973688e4190",
+            "99718e58e16aa6efc43a791e772667da4311d8b361b8cff9a201595affdf0f33",
+            "a700446fd103f4f069c810f08b13edd7c876c8a3e8a7ccb4ea81944847a7690b",
+            "2c6593bf53a1d5dbb23030959d66b01bc3c29883bd9a5155259de17216ee6e60",
+            "7de4a9d586c3ce028f028d7f8fa59093d7cda852fdef022df6381651853e098b",
+            "c26b3f417bfc5ecbf84d928ea5fac19f79593b89143b9508e3eb5f935f858a43"
+          ],
+          "usage": {
+            "input_tokens": 13186,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 8216,
+            "reasoning_output_tokens": 7552
+          },
+          "time_seconds": 270.001,
+          "thread_id": "01a244bb-4973-776c-b21c-0192462650c3",
+          "status": "completed",
+          "response": "{\"answers\":[{\"question_id\":\"2027-korean-common-q25\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"교사는 전어의 점진적 움직임에서 생기를 잃은 언어를, 돌연한 반전에서 새로운 발상과 생명력의 회복과 시의 아름다움을 읽어 냈다. ③의 ‘참신함에 대한 기대를 벗어난 언어의 상태’는 반전을 통한 참신성과 생명력 회복이라는 설명에 어긋난다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-common-q26\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"ⓐ는 유리가 지닌 ‘가리면서도 보여 주는’ 모순적 욕구, 즉 차단과 투과가 공존하는 미묘한 마음이다. ⓑ는 거울이 정확하게 비추면서도 좌우를 뒤집는 속성과 관련되며, ‘대상을 그대로 보려는 의지’나 ‘알 수 없는 대상에 대한 동경’으로 정리할 수 없다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-common-q27\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"[A]는 처음에는 ‘그’의 행동과 주변을 서술하는 시점에서 시작하지만, 곧 ‘내가 없어진 까닭’과 같은 인물 자신의 내면적·1인칭적 시선으로 초점이 옮겨 간다. 외적 갈등이나 과거 회상, 주변 인물과의 친밀한 관계를 제시하는 부분은 아니다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-common-q28\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"㉠은 버스 바퀴에 실린 움직임을 통해 시간의 흐름을 감각하는 장면이고, ㉡은 부상 부위에서 오는 고통의 원인을 추측하는 장면이며, ㉢은 중단했던 생각을 이어 감을 보여 준다. ㉣도 무의식중에 드러난 미소를 나타낸다. 반면 ㉤은 텅 빈 거리에서 느끼는 당혹감일 뿐, 기억된 일의 반복에 대한 의아함이 아니다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-common-q29\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"ⓐ의 인체 해부도는 기관지의 구조를 추상적으로는 알 수 있어도, 그가 겪는 고통의 실체나 의문을 구체적으로 해소해 주지 못한다. ⓑ의 화면은 거리와 사물을 비추는 매개물로서, 그 화면 속에 이동하는 ‘그’의 외적 형상을 포착해 보여 준다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-common-q30\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"‘내일의 필름’을 향한 창문은 새로운 삶에 대한 상상적 가능성을 암시하지만, 지문은 ‘상상력의 한도 내에서’ 자아와 상황을 새롭게 그릴 수 있다고 말한다. 따라서 상상력의 한계를 뛰어넘어야만 새로운 삶의 방식을 찾을 수 있다는 식의 해석은 적절하지 않다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 269.575,
+          "finished_at": "2026-12-05T05:48:44.063Z"
+        }
+      ],
+      "original_group_id": "2027-korean-common"
+    },
+    "2027-korean-common--split-6": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T05:44:14.075Z",
+          "question_ids": [
+            "2027-korean-common-q31",
+            "2027-korean-common-q32",
+            "2027-korean-common-q33",
+            "2027-korean-common-q34"
+          ],
+          "http_idle_timeout_ms": 900000,
+          "input_encoding": "UTF-8 Markdown transcript, format version 1",
+          "transcript_hashes": [
+            "16da498439f7483e17ea70ac547cf80f68858d57352871b37bbcfe61784ae13b",
+            "5ef5a240b882808fee84e1d5d824dca055dcdc9fb47679aa72e7662445e667d0",
+            "77d9be95eee39dcb94b4f8663ee9b918a59059b2a2eee7afd79236967caf7b7a",
+            "1326e325e746eb945044bec6a65edf2514952de5c0070cff497c9b3dbf2ec5a9",
+            "21f92a7996a1e2e7282e8a0b3e69c5e06340fde5dcf9beecb0b620592e474e16",
+            "ef92cbca2fbd2f200489e8f0dff454853b7d0a06fb11b5cfbd3ec3b149997237",
+            "9febb7d474de61aa7ec98399fb8ec3500cbfcf85bd3a733ebcc27973688e4190",
+            "99718e58e16aa6efc43a791e772667da4311d8b361b8cff9a201595affdf0f33",
+            "a700446fd103f4f069c810f08b13edd7c876c8a3e8a7ccb4ea81944847a7690b",
+            "2c6593bf53a1d5dbb23030959d66b01bc3c29883bd9a5155259de17216ee6e60",
+            "7de4a9d586c3ce028f028d7f8fa59093d7cda852fdef022df6381651853e098b",
+            "c26b3f417bfc5ecbf84d928ea5fac19f79593b89143b9508e3eb5f935f858a43"
+          ],
+          "usage": {
+            "input_tokens": 13126,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 10195,
+            "reasoning_output_tokens": 9748
+          },
+          "time_seconds": 266.127,
+          "thread_id": "01a244bb-5168-76a1-b3c6-b003be689084",
+          "status": "completed",
+          "response": "{\"answers\":[{\"question_id\":\"2027-korean-common-q31\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"(가)는 후반부의 '갖가지 악기 소리에 천지가 진동하니'와 같은 표현에서 청각적 이미지를 활용하여 관아 행사의 고조된 분위기를 드러낸다. 다른 선택지의 명암 대비, 반복을 통한 일체감, 의인화된 대상과의 대화 등은 해당 작품의 표현 특징으로 확인하기 어렵다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-common-q32\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"㉡의 '가마를 끄는 말이 편토록 명령하니'는 가마를 끄는 말을 배려하거나 운행을 조정한 표현에 가깝고, 여정 중 들른 장소에서 이동 수단을 바꾸어 동행하는 이들이 쉬도록 지시했다는 내용은 본문에 없다. 나머지 설명은 각 구절의 맥락과 자연스럽게 부합한다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-common-q33\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"(다)의 '남풍이 건듯 불어 문을 열고 방에 드네'는 문을 열고 들어오는 주체를 남풍으로 설정하여 자연 현상에 능동성과 행위 주체로서의 존재감을 부여한 표현이다. 따라서 ⓑ를 여는 장면을 자연 현상의 의인화로 이해하는 ④가 가장 적절하다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-common-q34\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"(가)의 '백련화 한 가지'는 달빛 자체를 빗댄 표현이라 단정할 수 없고, '경외감'보다는 미적 감상과 흥취에 가깝다. 또한 (나)의 기러기는 풍경과 단순히 대비되어 화자와 동일시된다기보다는 고향 소식을 전하는 매개이자 애상적 정서를 환기하는 소재로 이해하는 것이 적절하다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 263.651,
+          "finished_at": "2026-12-05T05:48:40.202Z"
+        }
+      ],
+      "original_group_id": "2027-korean-common"
+    },
+    "2027-korean-language_media--split-2": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T05:48:44.081Z",
+          "question_ids": [
+            "2027-korean-language_media-q43",
+            "2027-korean-language_media-q44",
+            "2027-korean-language_media-q45"
+          ],
+          "http_idle_timeout_ms": 900000,
+          "input_encoding": "UTF-8 Markdown transcript, format version 1",
+          "transcript_hashes": [
+            "3f655f8c4f7d02881aabd2b918bff179d49ba632cc52b1aa07b8cbcf70c03d7c",
+            "1fd628ec2c9424af5d566eda07ba57ec1d2cb7efd196c014976cc9798a5093d6",
+            "6b2a19d1984229f63a2c450ffc9c5db5656e992403f2db7dfd929545e3c41c8c",
+            "8dd15c827c84571b69b8fa0f1ef3597df21a9d55f953fb921bc3a10a8310b103"
+          ],
+          "usage": {
+            "input_tokens": 6524,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 8040,
+            "reasoning_output_tokens": 7793
+          },
+          "time_seconds": 264.792,
+          "thread_id": "01a244bf-6829-7706-9863-43d94b79a898",
+          "status": "completed",
+          "response": "{\"answers\":[{\"question_id\":\"2027-korean-language_media-q43\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"㉤의 ‘-거든’은 앞선 아쉬움의 이유나 배경을 제시하는 기능을 한다. 편지를 잘못 보관해 변색되었다는 사정을 통해 보존 상자의 필요성을 말하는 것이지, 편지가 변색되는 과정 자체를 설명하는 것은 아니다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-language_media-q44\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"보라는 학급 대화방에서 ‘△△산’을 검색하여 그 산에 가 본 학급 친구를 찾으려 했다. 방문 시기를 확인하기 위한 검색이 아니었으며, 이후 경호를 이 방에 초대해 물어보자고 제안하는 데 그친다.\",\"abstain_reason\":null},{\"question_id\":\"2027-korean-language_media-q45\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"태훈은 등산 안내 센터의 등산 용품 대여와 탐방 프로그램 같은 서비스가 외국인에게도 제공된다고 말한 뒤, 산에서 연상되는 구름 그림에 그 내용을 넣자고 했다. 실제로 (나)의 오른쪽 구름 안에 해당 서비스 항목들이 제시되어 있다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 264.378,
+          "finished_at": "2026-12-05T05:53:08.873Z"
+        }
+      ],
+      "original_group_id": "2027-korean-language_media"
+    },
+    "2027-math-common--split-1": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T05:48:44.101Z",
+          "question_ids": [
+            "2027-math-common-q01",
+            "2027-math-common-q02",
+            "2027-math-common-q03",
+            "2027-math-common-q04",
+            "2027-math-common-q05",
+            "2027-math-common-q06"
+          ],
+          "http_idle_timeout_ms": 900000,
+          "input_encoding": "UTF-8 Markdown transcript, format version 1",
+          "transcript_hashes": [
+            "8b283efaa492e7cfc72f480525a846f30505ab63c22ed99610f09bce2bcbe75c",
+            "8e3c0a3aeb8c50fced8919ba60ca6f97c2cc8499e2f5e7c61ba79174ceb7baae",
+            "7e321bbd3072781472fefbddca4b33f42d50d91c4d45a862f925db39b852cbe4",
+            "ff1024d828ed2c757d9238238565ea760115a2ca5603631898ee9068fee4273c",
+            "b20276f1395dee9afdf987eadbb034e07c11d1d1d0715acb98b099172dd9cf6c",
+            "349e17b93b0564ba434e91cc35bea46b4eab2e625d4852f5c64b52c16b84f301",
+            "d21cbe7a7f3a7623d92fd7e0b22a9fc5c92da5e332b555af4f79aefc63358a82",
+            "51da954c72308fbe3d9bb919b696d9b76b6a432e843209bab5105f28a5b5fe13"
+          ],
+          "usage": {
+            "input_tokens": 4155,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 5693,
+            "reasoning_output_tokens": 5066
+          },
+          "time_seconds": 145.603,
+          "thread_id": "01a244bf-7013-7404-9444-6e9b1e4790f5",
+          "status": "completed",
+          "response": "{\"answers\":[{\"question_id\":\"2027-math-common-q01\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"$\\\\sqrt[3]{32}=32^{\\\\frac{1}{3}}=(2^5)^{\\\\frac{1}{3}}=2^{\\\\frac{5}{3}}$이고, $4^{-\\\\frac{1}{3}}=(2^2)^{-\\\\frac{1}{3}}=2^{-\\\\frac{2}{3}}$이므로 곱은 $2^{\\\\frac{5}{3}-\\\\frac{2}{3}}=2^1=2$이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-common-q02\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"주어진 극한은 $x=1$에서의 미분계수 $f'(1)$이다. $f'(x)=8x^3+2$이므로 $f'(1)=8+2=10$이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-common-q03\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"양의 공비를 $r$이라 하면 $a_5=a_1r^4=r^4$, $a_3=r^2$이다. 조건 $a_5=3a_3$에서 $r^4=3r^2$이고 $r>0$이므로 $r^2=3$이다. 따라서 $a_7=a_1r^6=(r^2)^3=3^3=27$이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-common-q04\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"그래프에서 $x$가 $0$에 왼쪽에서 접근할 때의 좌극한값은 $3$이고, $x$가 $1$에 오른쪽에서 접근할 때의 우극한값은 $1$이다. 따라서 두 극한의 합은 $3+1=4$이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-common-q05\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"$F$가 $f$의 한 부정적분이므로 $F'(x)=f(x)$이다. 따라서 $\\\\int_0^2 f(x)dx=F(2)-F(0)$이고, $F(2)=8-4+2=6$, $F(0)=0$이므로 적분값은 $6$이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-common-q06\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"사인함수 $\\\\sin\\\\left(\\\\frac{2\\\\pi x}{k}\\\\right)$의 주기는 $k$이고, 주어진 주기가 $8$이므로 $k=8$이다. 이때 최댓값은 사인 부분이 $1$일 때 $3+k=3+8=11$이다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 143.187,
+          "finished_at": "2026-12-05T05:51:09.704Z"
+        }
+      ],
+      "original_group_id": "2027-math-common"
+    },
+    "2027-math-common--split-2": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T05:53:08.895Z",
+          "question_ids": [
+            "2027-math-common-q07",
+            "2027-math-common-q08",
+            "2027-math-common-q09",
+            "2027-math-common-q10",
+            "2027-math-common-q11",
+            "2027-math-common-q12"
+          ],
+          "http_idle_timeout_ms": 900000,
+          "input_encoding": "UTF-8 Markdown transcript, format version 1",
+          "transcript_hashes": [
+            "8b283efaa492e7cfc72f480525a846f30505ab63c22ed99610f09bce2bcbe75c",
+            "8e3c0a3aeb8c50fced8919ba60ca6f97c2cc8499e2f5e7c61ba79174ceb7baae",
+            "7e321bbd3072781472fefbddca4b33f42d50d91c4d45a862f925db39b852cbe4",
+            "ff1024d828ed2c757d9238238565ea760115a2ca5603631898ee9068fee4273c",
+            "b20276f1395dee9afdf987eadbb034e07c11d1d1d0715acb98b099172dd9cf6c",
+            "349e17b93b0564ba434e91cc35bea46b4eab2e625d4852f5c64b52c16b84f301",
+            "d21cbe7a7f3a7623d92fd7e0b22a9fc5c92da5e332b555af4f79aefc63358a82",
+            "51da954c72308fbe3d9bb919b696d9b76b6a432e843209bab5105f28a5b5fe13"
+          ],
+          "usage": {
+            "input_tokens": 4158,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 14157,
+            "reasoning_output_tokens": 13133
+          },
+          "time_seconds": 315.133,
+          "thread_id": "01a244c3-72b3-7023-86aa-5d5436d33164",
+          "status": "completed",
+          "response": "{\"answers\":[{\"question_id\":\"2027-math-common-q07\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"조건에서 $f'(x)=3x^2+2ax-3a$이고 $x=1$에서 극값을 가지므로 $f'(1)=3-a=0$, 즉 $a=3$이다. 그러면 $f'(x)=3(x+3)(x-1)$이므로 $x=1$은 극소점이고 $x=-3$이 극대점이다. 따라서 극댓값은 $f(-3)=(-3)^3+3(-3)^2-9(-3)+1=28$이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-common-q08\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"$a=\\\\log_2(3^2)=2\\\\log_2 3$이고, $b=\\\\log_3 2+\\\\frac{1}{\\\\log_8 3}=\\\\log_3 2+\\\\log_3 8=4\\\\log_3 2$이다. 따라서 $ab=2\\\\cdot4\\\\cdot(\\\\log_2 3)(\\\\log_3 2)=8$이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-common-q09\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"$v(t)=3(t-1)(t-5)$이다. 따라서 $t=0$에서 $t=1$까지는 점 P가 양의 방향으로, $t=1$에서 $t=2$까지는 음의 방향으로 움직인다. 속도의 원시함수 $V(t)=t^3-9t^2+15t$에 대하여 $V(0)=0$, $V(1)=7$, $V(2)=2$이므로 이동거리는 $7+5=12$이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-common-q10\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"외접원의 넓이가 $17\\\\pi$이므로 반지름은 $R=\\\\sqrt{17}$이고, $\\\\cos C=\\\\frac{1}{3}$에서 $\\\\sin C=\\\\frac{2\\\\sqrt{2}}{3}$이다. 사인법칙과 주어진 비에서 $BC:CA=3:4$이므로 $BC=3k$, $CA=4k$라 하고, $AB=2R\\\\sin C=\\\\frac{4\\\\sqrt{34}}{3}$ 및 코사인법칙 $AB^2=17k^2$을 이용하면 $k\\\\sqrt{17}=\\\\frac{4\\\\sqrt{34}}{3}$, 즉 $k=\\\\frac{4\\\\sqrt{2}}{3}$이므로 $BC=3k=4\\\\sqrt{2}$이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-common-q11\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"점 $(1,f(1))$을 지나는 접선 $y=7x-11$에서 $f(1)=7-11=-4$이다. 곡선 $y=x^2f(x)$의 $x=1$에서의 접선의 기울기는 미분하면 $2f(1)+f'(1)$이고, 이 값이 $7$이므로 $2(-4)+f'(1)=7$이다. 따라서 $f'(1)=15$이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-common-q12\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"등차수열의 첫째항을 $a$, 공차를 $d$라 하면 $a_3=a+2d$, $a_8=a+7d$, $S_3=3a+3d$, $S_8=8a+28d$이다. $S_3=S_8+15$에서 $a+5d=-3$이고, $a_3=|a_8|$에 대입하면 $-3-3d=|-3+2d|$이므로 $d=-6$, $a=27$이다. 따라서 $a_4=a+3d=9$이고, $S_4=S_3+a_4=(3a+3d)+9=72$이다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 314.693,
+          "finished_at": "2026-12-05T05:58:24.028Z"
+        }
+      ],
+      "original_group_id": "2027-math-common"
+    },
+    "2027-math-common--split-3": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T05:53:08.908Z",
+          "question_ids": [
+            "2027-math-common-q13",
+            "2027-math-common-q14",
+            "2027-math-common-q15",
+            "2027-math-common-q16",
+            "2027-math-common-q17",
+            "2027-math-common-q18"
+          ],
+          "http_idle_timeout_ms": 900000,
+          "input_encoding": "UTF-8 Markdown transcript, format version 1",
+          "transcript_hashes": [
+            "8b283efaa492e7cfc72f480525a846f30505ab63c22ed99610f09bce2bcbe75c",
+            "8e3c0a3aeb8c50fced8919ba60ca6f97c2cc8499e2f5e7c61ba79174ceb7baae",
+            "7e321bbd3072781472fefbddca4b33f42d50d91c4d45a862f925db39b852cbe4",
+            "ff1024d828ed2c757d9238238565ea760115a2ca5603631898ee9068fee4273c",
+            "b20276f1395dee9afdf987eadbb034e07c11d1d1d0715acb98b099172dd9cf6c",
+            "349e17b93b0564ba434e91cc35bea46b4eab2e625d4852f5c64b52c16b84f301",
+            "d21cbe7a7f3a7623d92fd7e0b22a9fc5c92da5e332b555af4f79aefc63358a82",
+            "51da954c72308fbe3d9bb919b696d9b76b6a432e843209bab5105f28a5b5fe13"
+          ],
+          "usage": {
+            "input_tokens": 4163,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 20467,
+            "reasoning_output_tokens": 19588
+          },
+          "time_seconds": 508.196,
+          "thread_id": "01a244c3-7a87-7554-9511-e0990991fbf4",
+          "status": "completed",
+          "response": "{\"answers\":[{\"question_id\":\"2027-math-common-q13\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"ㄱ에서 $g(0)=\\\\int_0^2 |-x+1|dx=1$이므로 참이다. ㄴ은 $f(x)=x^2-4x$일 때 $f(x)+3$의 부호가 $x=1$에서 바뀌며 양쪽 상수항의 기여가 상쇄되어 주어진 등식이 성립한다. ㄷ은 $\\\\alpha=f(1)=-3$일 때도 $g(\\\\alpha)$가 같은 식이 되므로 $\\\\alpha<f(1)$이라는 결론이 성립하지 않는다. 따라서 옳은 것은 ㄱ, ㄴ이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-common-q14\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"점 $Q$는 $(-1,2)$인데, $g(-1)=2$이고 기울기 $-1/6$인 직선도 이 점을 지난다. 무게중심 조건에서 $R=(3/2,8)$이므로 $g(3/2)=\\\\log_a(7/2)+2=8$, 즉 $\\\\log_a(7/2)=6$이다. 따라서 $a^6=7/2$이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-common-q15\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"$f(x)=x(x-1)(x-4)$의 부호에서 $\\\\delta(u)=\\\\lim_{t\\\\to u+}\\\\frac{f(t)}{|f(t)|}$는 $u=0$에서 $+1$, $u=1$에서 $-1$, $u=4$에서 $+1$이고 각 구간에서는 일정하다. 따라서 $g(u)=2(u-3)\\\\delta(u)$는 $u=1$과 $u=4$에서 왼쪽과 오른쪽 값이 달라지며, $u=0$은 오른쪽 극한과 함수값이 같아 $x^2=u\\\\ge0$에서는 연속이다. $u=1,4$에 각각 대응하는 $x=\\\\pm1,\\\\pm2$가 불연속점이므로 $n=4$이고, 세 번째 값은 $a_3=1$이다. $g(1)=2(1-3)(-1)=4$이므로 $n+g(a_3)=8$이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-common-q16\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"$5^x=\\\\left(\\\\frac{1}{25}\\\\right)^{x-3}=5^{-2(x-3)}$이므로 지수를 비교하면 $x=-2x+6$이다. 따라서 $3x=6$에서 $x=2$이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-common-q17\",\"decision\":\"answered\",\"answer\":20,\"explanation\":\"$f'(x)=6x^2+1$이므로 $f(x)=2x^3+x+C$이다. $f(1)=3+C=5$에서 $C=2$이고, 따라서 $f(2)=16+2+2=20$이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-common-q18\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"좌변은 $2(1+2+3+4+5)+5a=30+5a$이고, 우변은 $1^2+2^2+3^2+4^2+5^2=55$이다. 따라서 $30+5a=55$이므로 $a=5$이다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 505.763,
+          "finished_at": "2026-12-05T06:01:37.104Z"
+        }
+      ],
+      "original_group_id": "2027-math-common"
+    },
+    "2027-math-common--split-4": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-05T06:01:37.123Z",
+          "question_ids": [
+            "2027-math-common-q19",
+            "2027-math-common-q20",
+            "2027-math-common-q21",
+            "2027-math-common-q22"
+          ],
+          "http_idle_timeout_ms": 900000,
+          "input_encoding": "UTF-8 Markdown transcript, format version 1",
+          "transcript_hashes": [
+            "8b283efaa492e7cfc72f480525a846f30505ab63c22ed99610f09bce2bcbe75c",
+            "8e3c0a3aeb8c50fced8919ba60ca6f97c2cc8499e2f5e7c61ba79174ceb7baae",
+            "7e321bbd3072781472fefbddca4b33f42d50d91c4d45a862f925db39b852cbe4",
+            "ff1024d828ed2c757d9238238565ea760115a2ca5603631898ee9068fee4273c",
+            "b20276f1395dee9afdf987eadbb034e07c11d1d1d0715acb98b099172dd9cf6c",
+            "349e17b93b0564ba434e91cc35bea46b4eab2e625d4852f5c64b52c16b84f301",
+            "d21cbe7a7f3a7623d92fd7e0b22a9fc5c92da5e332b555af4f79aefc63358a82",
+            "51da954c72308fbe3d9bb919b696d9b76b6a432e843209bab5105f28a5b5fe13"
+          ],
+          "usage": {
+            "input_tokens": 4099,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 45210,
+            "reasoning_output_tokens": 44337
+          },
+          "time_seconds": 1034.643,
+          "thread_id": "01a244cb-33da-7594-b04c-f287f5f70077",
+          "status": "completed",
+          "response": "{\"answers\":[{\"question_id\":\"2027-math-common-q19\",\"decision\":\"answered\",\"answer\":31,\"explanation\":\"$f'(x)=3(x+2)(x-4)$이므로 극값은 $f(-2)=31$, $f(4)=-77$이다. 수평선 $y=k$와 곡선이 서로 다른 두 점에서 만나려면 극값에서 접해야 하므로 $k=31$ 또는 $-77$이고, $k>0$이므로 $k=31$이다.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-common-q20\",\"decision\":\"answered\",\"answer\":169,\"explanation\":\"대칭성에서 $x_1+x_2=2b$, $y_2=-y_1$이다. 두 점을 잇는 직선의 기울기는 $(x_1+x_2)-2(b+1)=-2$이므로 $p=-2$. 기울기 합 조건은 $r=x_1/b$로 두면 $\\\\frac{4(1-r)^2}{r(2-r)}=\\\\frac{100}{11}$이고, 정리하면 $36r^2-72r+11=0$이다. $x_1<b$이므로 $r=1/6$, 즉 $q=1/6$. 이때 $y_1=2(b-x_1)=5b/3$이고, $\\\\sin(\\\\pi/6)=1/2$에서 $a/2=y_1$이므로 $a=10b/3$, 따라서 $h(9)=30$이다. 따라서 $6(p+q+h(9))=6(-2+1/6+30)=169$.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-common-q21\",\"decision\":\"answered\",\"answer\":135,\"explanation\":\"임계점을 $p<q$, $M=f(p)$, $m=f(q)$, $d=q-p$라 두면 $M-m=\\\\frac{d^3}{2}$이다. $g'$의 점프는 왼쪽 영값 쪽에서 $m f'(r)$, 오른쪽 영값 쪽에서 $-M f'(s)$이고, (가)의 양수 $36$은 $M<0$인 경우에서 생긴다. (나)의 영점 집합 조건과 $f(2)=0$을 이용하면 $p=-1$, $q=\\\\frac{1}{3}$, $s=1$, $M=-9$가 되어 $f(x)=-9+(x+1)^2(x-1)$이다. 따라서 $f(5)=-9+6^2(4)=135$.\",\"abstain_reason\":null},{\"question_id\":\"2027-math-common-q22\",\"decision\":\"answered\",\"answer\":98,\"explanation\":\"$a_n=a_{n+6}=a_{n+9}$에서 $a_{n+3}=a_n$이므로 $x=a_1$, $y=a_2$, $z=a_3$라 두면 주기는 3이다. 주어진 합 조건은 $3x+3y+2z=11$과 $7x+7y+6z=26$이므로 $x+y=\\\\frac{7}{2}$, $z=\\\\frac{1}{4}$이다. 로그 조건은 $12\\\\log_2 x+12\\\\log_2 y+11\\\\log_2 z=-10$, 즉 $(xy)^{12}z^{11}=2^{-10}$이고, $z=2^{-2}$이므로 $xy=2$. 구하는 값은 $\\\\frac{14}{xy}+\\\\frac{13}{yz}+\\\\frac{13}{zx}=\\\\frac{13(x+y)+14z}{xyz}=98$이다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 1034.211,
+          "finished_at": "2026-12-05T06:18:51.766Z"
+        }
+      ],
+      "original_group_id": "2027-math-common"
+    }
+  },
+  "iterations": [
+    {
+      "iteration": 1,
+      "started_at": "2026-12-05T02:08:03.874Z",
+      "pending_groups": [
+        "2027-korean-common",
+        "2027-korean-hwajak",
+        "2027-korean-language_media",
+        "2027-math-common",
+        "2027-math-probability",
+        "2027-math-calculus",
+        "2027-math-geometry",
+        "2027-english-english"
+      ]
+    },
+    {
+      "iteration": 2,
+      "started_at": "2026-12-05T03:38:51.965Z",
+      "pending_groups": [
+        "2027-korean-common",
+        "2027-korean-language_media",
+        "2027-math-common",
+        "2027-math-geometry"
+      ]
+    },
+    {
+      "iteration": 3,
+      "started_at": "2026-12-05T04:32:29.965Z",
+      "pending_groups": [
+        "2027-korean-common",
+        "2027-korean-language_media",
+        "2027-math-common"
+      ]
+    },
+    {
+      "iteration": 1,
+      "started_at": "2026-12-05T05:23:55.721Z",
+      "pending_groups": [
+        "2027-korean-common--split-1",
+        "2027-korean-common--split-2",
+        "2027-korean-common--split-3",
+        "2027-korean-common--split-4",
+        "2027-korean-common--split-5",
+        "2027-korean-common--split-6",
+        "2027-korean-language_media--split-2",
+        "2027-math-common--split-1",
+        "2027-math-common--split-2",
+        "2027-math-common--split-3",
+        "2027-math-common--split-4"
+      ]
+    }
+  ],
+  "usage": {
+    "input_tokens": 193687,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 733795,
+    "reasoning_output_tokens": 704474
+  },
+  "wall_time_seconds": 15047.586,
+  "prompt_hash": "96142492dbd76df7e0b5e0a00cfd38408be94b1d9579dbc8576d6b85fa16de5a",
+  "source_hashes": {
+    "exams/pdf/2027/국어영역_문제지.pdf": "6d9560b193a4e68d61a356215447f5268408793615ba013f777ac309ce109b84",
+    "exams/pdf/2027/수학영역_문제지.pdf": "bb8b8a8cf982d208f75a0114b9c9ada2cd438c5a658c46ae72df527478fff22f",
+    "exams/pdf/2027/영어영역_문제지.pdf": "139f0f9e0a746948a982ff1b37418f808130132000b5435e6a9c101a81a4ec2f",
+    "exams/pdf/2027/영어영역듣기평가대본.pdf": "bc481f077e4f80fa06ed26b10d1e2cfbc8e443e756148411f5824fda8b3a3725"
+  },
+  "updated_at": "2026-12-05T06:18:51.771Z",
+  "billing": {
+    "method": "pi_api",
+    "api_key_used": true,
+    "subscription_only": false,
+    "user_authorized": true,
+    "api_model": "k-exaone_v2.5",
+    "api_endpoint": "https://api.exaone.ai/v1",
+    "reference_cost_is_invoice": false
+  },
+  "completed": true,
+  "finished_at": "2026-12-05T06:18:51.771Z",
+  "protocol_history": [
+    {
+      "protocol": {
+        "model": "k-exaone-2.5-max",
+        "provider": "lgai",
+        "effort": "max",
+        "sdk_version": "Pi CLI 0.87.1",
+        "tools": "disabled",
+        "input": "frozen text transcription of the original PDF, format version 1",
+        "english_listening": "official transcript transcribed as text",
+        "max_iterations": 3,
+        "group_timeout_seconds": 2400,
+        "concurrency": 2,
+        "cost_limit_usd": 25,
+        "subscription_only": false,
+        "api_key_fallback": false,
+        "agent": "Pi",
+        "api_model": "k-exaone_v2.5",
+        "api_base_url": "https://api.exaone.ai/v1",
+        "max_output_tokens": 65536,
+        "effort_semantics": "max",
+        "output_format": "prompted JSON; no tools",
+        "image_resize": false,
+        "min_request_interval_ms": 2000,
+        "route_hash": "993657fc91fead9b9d97b6fb4adb079e325190f9e5a8905ef45d4c6778f66923",
+        "transcript_manifest_hash": "a5d46d79a703d2e59b4d08e616e82a96203413d6a7535f1878ecaa48d76556df"
+      },
+      "changed_at": "2026-12-05T05:23:55.712Z",
+      "answer_count": 88,
+      "cause": "output_limit_or_timeout_split_recovery"
+    }
+  ]
+}
