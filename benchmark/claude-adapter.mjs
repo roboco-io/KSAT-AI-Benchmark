@@ -12,6 +12,9 @@ export function claudeModelMatches(requested, actual) {
  return actual === requested || (typeof actual === 'string' && actual.replace(/-\d{8}$/, '') === requested);
 }
 
+// Diagnostic only: the name of the model that answered, limited to safe characters.
+const observedModel=value=>typeof value==='string'&&/^[\w<>.:-]{1,60}$/.test(value)?value:'unrecognized';
+
 const planName=value=>typeof value==='string'?value.replace(/^claude\s+/i,'').toLowerCase():undefined;
 
 export function assertClaudeSubscription(account, proof) {
@@ -51,7 +54,7 @@ export function assertClaudeEvent(event, model) {
   }
  }
  if (event.type === 'assistant') {
-  if (!claudeModelMatches(model,event.message?.model)) throw new Error('MODEL_MISMATCH: Claude answered with a different model');
+  if (!claudeModelMatches(model,event.message?.model)) throw new Error(`MODEL_MISMATCH: Claude answered with a different model (${observedModel(event.message?.model)})`);
   if (event.message?.content?.some(block=>block.type === 'server_tool_use' || (block.type === 'tool_use' && block.name !== 'StructuredOutput'))) throw new Error('TOOL_BLOCKED: Claude attempted a tool call');
  }
  if (event.type === 'stream_event') {
