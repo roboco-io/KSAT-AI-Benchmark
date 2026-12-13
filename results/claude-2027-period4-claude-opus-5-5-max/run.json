@@ -18,12 +18,432 @@
     "max_iterations": 3,
     "group_timeout_seconds": 1800,
     "concurrency": 2,
-    "cost_limit_usd": 25,
+    "cost_limit_usd": 75,
     "subscription_only": true,
     "api_key_fallback": false
   },
   "dataset_hash": "ada9fa7a68d54389ea00bda30ada34c86c3ceaf6486c5053ec7fea102330973e",
   "answers": {
+    "2027-p4-earth_science1-q19": {
+      "question_id": "2027-p4-earth_science1-q19",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "A는 백색 왜성으로 $L_{A}=(0.01)^{2}\\times 5^{4}=\\frac{1}{16}$이므로 $M_{A}\\approx 7.8$이고, $m-M=2$에서 $d_{A}=25\\,\\mathrm{pc}$입니다. 따라서 $d_{B}=10\\,\\mathrm{pc}$, $d_{C}=6.25\\,\\mathrm{pc}$이므로 $d_{A}-d_{B}=15\\,\\mathrm{pc}<20\\,\\mathrm{pc}$이고 ㄱ은 옳습니다. $M_{B}=-0.2$, $M_{C}\\approx 0.8$에서 $\\frac{7.8-0.8}{4.8-(-0.2)}\\approx 1.4<1.6$이므로 ㄴ은 틀리고, C는 $L\\approx 39$, $R=6.25$인 거성(B가 주계열성)이므로 ㄷ도 틀립니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-earth_science1-q20": {
+      "question_id": "2027-p4-earth_science1-q20",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "보통 물질과 암흑 물질의 비율은 시간이 지나도 일정하므로, 비율이 $15:81$인 A는 보통 물질, C는 암흑 물질, B는 암흑 에너지입니다. 헬륨은 보통 물질인 A에 속하므로 ㄱ은 틀립니다. 암흑 에너지와 물질의 비는 $T_{1}$에서 $\\frac{1}{3}$, $T_{2}$에서 $\\frac{1}{24}$이므로 $\\frac{1+z_{2}}{1+z_{1}}=2$입니다. 이를 $\\lambda_{0}z_{1}=340$, $\\lambda_{0}z_{2}=1080$과 함께 풀면 $\\lambda_{0}=400$ nm로 340 nm보다 길어 ㄴ은 옳습니다. 또 $1+z_{2}=3.7$이므로 $T_{2}$의 우주 배경 복사 온도는 현재의 3.7배로, 4배보다 낮아 ㄷ은 틀립니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-earth_science1-q18": {
+      "question_id": "2027-p4-earth_science1-q18",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "밝기가 $1\\%$ 감소하므로 $\\frac{R_{p}}{R_{s}}=0.1$이고, 진입에 $T$가 걸리므로 식 전체는 $11T$, 식의 중앙은 $t_{0}+5.5T$입니다. 따라서 $a-b=2T\\omega=2^{\\circ}$에서 $\\omega=\\frac{1^{\\circ}}{T}$, 공전 주기는 $360T$입니다. 식 중앙 전인 $t_{0}+3T$에는 중심별이 멀어져 적색 편이, 중앙 후인 $t_{0}+8T$에는 가까워져 청색 편이가 나타나므로 ㄱ은 옳습니다. 시선 속도 크기는 $\\sin 24.5^{\\circ}<\\sin 44.5^{\\circ}$이므로 $t_{0}+30T$가 더 작아 ㄴ은 틀리고, $t_{0}+360T$와 $t_{0}+720T$에 식이 2회 일어나므로 ㄷ도 틀립니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-earth_science1-q17": {
+      "question_id": "2027-p4-earth_science1-q17",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "4억 년 후 X는 처음 양의 $\\frac{1}{16}$이 남으므로 반감기가 1억 년이고, Y는 $\\frac{1}{25}$이 남으므로 2억 년 뒤에 20%가 남습니다. Y의 반감기는 약 0.86억 년이어서 X와의 차가 약 0.14억 년이므로 ㄱ은 틀립니다. P는 2억 년, Q는 1억 년 전에 생성되었고 P는 부정합 아래에 있으며 Q는 A를 관입하므로 A는 1억~2억 년 전, 즉 중생대에 생성되어 ㄴ이 옳습니다. 1억 년 뒤 P의 X는 $\\frac{1}{8}$, Q의 Y는 $\\frac{1}{5}$이 남아 비가 $\\frac{5}{8}=0.625>0.5$이므로 ㄷ도 옳습니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-earth_science1-q16": {
+      "question_id": "2027-p4-earth_science1-q16",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "고지자기극이 화산섬의 반대쪽 경도에 있으므로 화산섬은 북쪽으로 이동했습니다. 따라서 P는 60 Ma 화산섬의 현재 위치보다 저위도에 있습니다(ㄱ 옳음). 그림에서 읽은 값은 40 Ma 극 약 $75^{\\circ}$N, 60 Ma 극 약 $60^{\\circ}$N입니다. 그러면 60~40 Ma에는 $20$ Myr 동안 $15^{\\circ}$, 40~0 Ma에는 $40$ Myr 동안 $15^{\\circ}$ 이동해 앞 시기가 더 빠르므로 ㄴ도 옳습니다. 40 Ma 화산섬의 현재 위치를 약 $45^{\\circ}$N으로 읽으면 P의 위도는 $45^{\\circ}-15^{\\circ}=30^{\\circ}$이고, 이때 복각은 약 $49^{\\circ}$로 $60^{\\circ}$보다 작아 ㄷ은 틀립니다. 이 판단은 그림에서 위치를 눈으로 읽은 값에 따른 것입니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-earth_science1-q15": {
+      "question_id": "2027-p4-earth_science1-q15",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "ㄱ은 틀렸습니다. 이심률은 변하지 않으므로 근일점·원일점 거리가 같고, 두 시기의 복사 에너지양 차이도 같습니다. ㄴ은 맞습니다. (나)는 남·북반구 모두 여름 고위도에서 편차가 음(-), 겨울에서 양(+)이므로, 경사 방향은 현재와 같고 경사각만 현재보다 작은 B 시기의 자료입니다. ㄷ은 틀렸습니다. 세차 운동이 공전 방향과 반대이므로, 현재보다 약 1/4 주기 앞선 C 시기에는 근일점에서 북반구가 가을입니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-earth_science1-q13": {
+      "question_id": "2027-p4-earth_science1-q13",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "ㄱ: $45^{\\circ}\\mathrm{N}$에서 1월은 약 $6\\times10^{15}\\,\\mathrm{W}$, 7월은 약 $2\\times10^{15}\\,\\mathrm{W}$이므로 1월이 더 많습니다. ㄴ: 위쪽(양의 값 영역)이 북반구이므로 A는 약 $30^{\\circ}\\mathrm{N}$이고, 쿠로시오 해류는 북태평양 서쪽의 이 위도대에서 흐릅니다. ㄷ: B는 적도 부근으로, 무역풍에 의한 에크만 수송으로 표층 해수가 발산하므로 ㄱ, ㄴ, ㄷ 모두 옳습니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-earth_science1-q14": {
+      "question_id": "2027-p4-earth_science1-q14",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "A에서 본 B의 후퇴 속도는 $3\\times10^{5}\\times\\frac{21}{600}=10500$ km/s이므로 ㄱ은 틀리고, 허블 상수는 $H=\\frac{10500}{150}=70$ km/s/Mpc입니다. B에서 본 C는 실제 관측 파장이 $615$ nm이고 허블 법칙 예상 파장은 $614$ nm입니다. 따라서 허블 법칙에 따른 속도는 $7000$ km/s, 거리는 $\\frac{7000}{70}=100$ Mpc로 105 Mpc보다 가까워 ㄴ은 옳습니다. C에서 본 A의 후퇴 속도는 $10500+7500=18000$ km/s이므로 흡수선은 $600\\times(1+0.06)=636$ nm로 관측되어 ㄷ은 틀립니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-earth_science1-q11": {
+      "question_id": "2027-p4-earth_science1-q11",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "(가)는 주계열 단계에 더 오래 머물므로 질량이 태양의 1배이고 (나)는 5배입니다. 두 별의 차이가 큰 B(절대 등급 차 $7.1$, 표면 온도 차 $12000\\,\\mathrm{K}$)가 주계열 단계이고 A는 거성 단계입니다. 헬륨 연소 직전인 A의 중심핵 온도는 주계열인 B보다 높아 ㄱ은 옳습니다. 주계열 단계에서 (가)는 바깥층에서, (나)는 중심핵에서 대류가 일어나므로 깊이 비는 (나)가 더 커 ㄴ은 틀립니다. 두 별 모두 A에서 더 밝아지므로 (가)의 등급 변화 폭은 (나)보다 $7.1\\pm0.5$만큼 커서 ㄷ은 옳습니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-earth_science1-q12": {
+      "question_id": "2027-p4-earth_science1-q12",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "(가)에서 B 시기의 (서태평양 − 동태평양) 20℃ 등수온선 깊이 편차 차가 크게 음(−)이므로 B는 엘니뇨이고, A는 라니냐입니다. (나)는 적도 부근에 서풍 편차(+)가 나타나 무역풍이 약해진 엘니뇨 시기이므로 B에 해당하며, ㄱ은 틀립니다. 라니냐(A)일 때는 서태평양 기압이 낮고 동태평양 기압이 높아 기압비가 작고, 서태평양 해수면이 높아져 해수면 높이 편차 차가 크므로 ㄴ과 ㄷ이 옳습니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-earth_science1-q09": {
+      "question_id": "2027-p4-earth_science1-q09",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "㉠은 해령에서 약 150 km(나이 약 500만 년), ㉡은 약 50 km(나이 약 170만 년) 떨어져 있습니다. ㉠이 더 오래된 지각이므로 퇴적물이 더 두껍고(ㄱ 옳음), 판 B는 해령에서 3 cm/년으로 생성됩니다. 6 cm/년은 두 판이 서로 멀어지는 속도입니다(ㄴ 틀림). (나)에서 500만 년 전은 현재(0년)와 같은 검은색, 즉 정자극기로 읽었으므로 ㄷ은 틀렸다고 판단했습니다. 다만 이 지점이 줄무늬 경계에 가까워 판독이 불확실합니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-earth_science1-q10": {
+      "question_id": "2027-p4-earth_science1-q10",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "사건을 시간 순서로 놓으면 최초의 삼엽충 출현(캄브리아기), 방추충 멸종(페름기 말), 대서양 확장 시작(중생대, 약 2억 년 전), 히말라야산맥 형성 시작(신생대) 순입니다. 따라서 ㉢은 (가)이고, B 기간(트라이아스기 무렵)의 지층에서는 겉씨식물 화석이 발견되므로 ㄱ과 ㄴ이 옳습니다. ㄷ은 틀립니다. A 기간(약 2.7억 년 이상)이 C 기간(약 1.5억 년)보다 길기 때문입니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-earth_science1-q07": {
+      "question_id": "2027-p4-earth_science1-q07",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "ㄱ은 틀리다. 태풍은 북상하면서 육지를 지나 약해지므로, 소멸 직전인 t5의 중심 기압이 t3보다 높다. ㄴ은 맞다. 관측소 A는 태풍 진행 경로의 오른쪽에 있으므로 위험 반원에 놓인다. ㄷ은 이미지 판독에 기댄 판단이라 덜 확실하지만, 적외 영상에서 ㉠이 ㉡보다 어둡게 보이므로 구름 최상부 온도는 ㉠이 더 높다고 보았다.",
+      "abstain_reason": null
+    },
+    "2027-p4-earth_science1-q08": {
+      "question_id": "2027-p4-earth_science1-q08",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "$S=\\frac{L}{4\\pi r^{2}}$에서 같은 시기에 $S$가 ㉠이 ㉡보다 작으므로 공전 궤도 반지름은 ㉠이 더 큽니다(ㄱ 옳음). ㉠의 궤도 반지름은 그대로인데 $S$가 $0.51$에서 $0.82$로 늘었으므로 X의 광도는 $T_{1}$보다 $T_{2}$에 큽니다. 따라서 생명 가능 지대는 $T_{2}$에 더 넓고 바깥쪽으로 이동합니다(ㄴ 틀림). 안쪽 경계도 $T_{2}$에 ㉠ 쪽으로 다가오므로, ㉠에서 안쪽 경계까지의 거리는 $T_{1}$이 더 멉니다(ㄷ 틀림).",
+      "abstain_reason": null
+    },
+    "2027-p4-earth_science1-q06": {
+      "question_id": "2027-p4-earth_science1-q06",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "㉠은 해양 지각 연령이 증가하다가 대륙 지각과 만나는 섭입대이므로 안산암질 마그마가 생성되고, 이 마그마가 지하에서 굳으면 섬록암이 될 수 있다(ㄱ 옳음). ㉡은 연령이 0이고 양쪽으로 갈수록 증가하는 해령이므로 압력 감소로 맨틀 물질이 녹는다(ㄴ 옳음). 얕은 곳에서 온도가 높은 ⓑ는 해령 ㉡의 지하 온도 분포이므로 ㄷ은 틀리다.",
+      "abstain_reason": null
+    },
+    "2027-p4-earth_science1-q05": {
+      "question_id": "2027-p4-earth_science1-q05",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "(가)는 전체 질량에 대한 성간 물질의 비율이 작으므로 타원 은하이고, (나)는 불규칙 은하입니다. 따라서 ㄱ은 옳습니다. 주계열성의 평균 나이는 타원 은하가 더 많은데 P는 (나)가 더 크므로 ㄴ은 틀립니다. 표면 온도가 10000 K 이상인 젊고 뜨거운 주계열성의 비율은 불규칙 은하인 (나)가 더 높으므로 ㄷ도 틀립니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-earth_science1-q03": {
+      "question_id": "2027-p4-earth_science1-q03",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "ㄱ: 8월 A의 염분은 약 31.8 psu로 B의 약 32.5 psu보다 낮으므로 옳습니다. ㄴ: 8월 수온에서 2월 수온을 뺀 값은 A가 약 25−4=21℃, B가 약 25−11=14℃로 A가 더 크므로 옳습니다. ㄷ: 2월 B는 약 34.3 psu, 11℃로 A(약 32.2 psu, 4℃)보다 밀도가 큰 쪽의 등밀도선 영역(그림의 오른쪽 아래)에 있으므로 A의 밀도가 더 작아 옳습니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-earth_science1-q04": {
+      "question_id": "2027-p4-earth_science1-q04",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "ㄱ: 한랭 전선 부근에는 적운형 구름(㉠), 온난 전선 부근에는 층운형 구름(㉡)이 생기므로 옳습니다. ㄴ: 투명 용지를 동쪽으로 옮기는 ㉢은 편서풍을 따라 온대 저기압이 이동하는 과정을 나타내므로 옳습니다. ㄷ: A는 저기압 중심의 남쪽에 있어 두 전선이 차례로 지나가며, 풍향이 남동풍 → 남서풍 → 북서풍으로 시계 방향으로 바뀌므로 옳습니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-earth_science1-q01": {
+      "question_id": "2027-p4-earth_science1-q01",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "(가)는 각 층 아래쪽에 굵은 입자가 있고 위로 갈수록 입자가 작아지므로 점이층리이고, (나)는 비스듬한 층리이므로 사층리, (다)는 다각형으로 갈라진 틈이므로 건열입니다. 사층리는 주로 사암층에서 나타나므로 ㄴ도 옳습니다. 건열은 물이 얕은 곳이 공기 중에 드러나 마르면서 생기므로 ㄷ은 틀립니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-earth_science1-q02": {
+      "question_id": "2027-p4-earth_science1-q02",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "A는 아시아 대륙 아래에서 섭입한 판 물질이 가라앉는 곳이므로 차가운 플룸이고, B는 태평양 아래에서 위로 솟아올라 화산을 만드는 뜨거운 플룸입니다. 열점 화산 활동은 뜨거운 플룸 B로 설명할 수 있어 ㄴ만 옳습니다. 뜨거운 플룸은 외핵과 내핵의 경계가 아니라 맨틀과 외핵의 경계 부근에서 생성되므로 ㄷ은 틀립니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-physics1-q19": {
+      "question_id": "2027-p4-physics1-q19",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "$k=d=1$, $q_B=1$로 두면 $F_0=q_A-\\frac{q_C}{4}=q_A\\left(\\frac{1}{9}+q_C\\right)$이고, $|q_C|>1$이므로 $q_C=-c\\ (c>1)$, $q_A=-\\frac{9c}{32+36c}$이다. 따라서 $|q_A|<\\frac{1}{4}<|q_B|$이므로 ㄱ은 옳다. 알짜힘의 합이 $0$이라는 관계를 쓰면 (가)에서 C가 받는 힘은 $-\\frac{8c(c+1)}{32+36c}$로 $-x$방향이어서 ㄴ도 옳다. 그러나 (나)에서 B가 받는 힘은 $\\frac{9c(c+1)}{32+36c}>F_0=\\frac{c(9c-1)}{32+36c}$이므로 ㄷ은 틀리다.",
+      "abstain_reason": null
+    },
+    "2027-p4-physics1-q20": {
+      "question_id": "2027-p4-physics1-q20",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "$t_{st}=T$, $t_{rs}=\\frac{T}{2}$이고 B의 가속도 크기가 $\\frac{gh}{l}$이므로 $v_s^{2}=\\frac{8}{5}gh$, $v_r^{2}=\\frac{18}{5}gh$입니다. 충돌 직후 B의 속력 제곱은 $v_{B}^{2}=4v_s^{2}=\\frac{32}{5}gh$이므로 $H_r=\\frac{7}{5}h$입니다. 운동량 보존 $4mv_A=5mv_B$에서 $v_A^{2}=10gh$이고, A는 가속도 $\\frac{gh}{2l}$로 시간 $T$ 동안 $2l$을 이동하므로 $v_q^{2}=\\frac{18}{5}gh$, $H_q=\\frac{16}{5}h$입니다. 따라서 q와 r의 높이차는 $\\frac{16}{5}h-\\frac{7}{5}h=\\frac{9}{5}h$입니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-physics1-q17": {
+      "question_id": "2027-p4-physics1-q17",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "$t=\\frac{3}{2}t_{0}$일 때와 $t=\\frac{5}{2}t_{0}$일 때 B에 작용하는 알짜힘의 크기가 같으므로 $mg-mg\\sin\\theta=mg\\sin\\theta$에서 $\\sin\\theta=\\frac{1}{2}$입니다. $t_{0}$부터 $2t_{0}$까지는 $F=mg$이므로 B, C의 가속도는 $\\frac{g}{2}$, $M=2m$이고, 이 값으로 처음 구간의 가속도를 구하면 $\\frac{g}{4}$, $F=\\frac{3}{2}mg$가 되어 그래프와 일치합니다. $t=2t_{0}$일 때 속력은 $\\frac{3}{4}gt_{0}$이고, 이후 B는 $\\frac{g}{2}$로 감속하다가 $t=\\frac{7}{2}t_{0}$에 방향을 바꾸므로 $S_{B}=\\frac{1}{8}gt_{0}^{2}$, C는 가속도 $g$로 떨어지므로 $S_{C}=\\frac{9}{4}gt_{0}^{2}$이며, 따라서 $\\frac{S_{B}}{S_{C}}=\\frac{1}{18}$입니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-physics1-q18": {
+      "question_id": "2027-p4-physics1-q18",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "점 $(0,d)$는 C 위에 있으므로, $x\\to 0$에서 발산하는 II가 $y=d$이고 I이 $y=0$입니다. C는 $3x-4y+4d=0$이므로 $y=0$ 위의 점까지 거리는 $\\frac{3x+4d}{5}$, $y=d$ 위의 점까지 거리는 $\\frac{3x}{5}$입니다. A, B, C의 부호를 포함한 $\\frac{kI}{d}$를 각각 $a, b, c$라 하면 $\\frac{a}{2}+b+\\frac{5c}{4}=-5B_{0}$, $\\frac{a}{2}+b+\\frac{c}{2}=4B_{0}$, $a+\\frac{b}{2}+\\frac{c}{3}=0$입니다. 이를 풀면 $c=-12B_{0}$, $a=-\\frac{4}{3}B_{0}$이므로 $I_{C}=\\frac{12}{4/3}I_{0}=9I_{0}$입니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-physics1-q15": {
+      "question_id": "2027-p4-physics1-q15",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "S2가 열려 있으면 D5에는 전류가 흐르지 않습니다. ㉠에서 S2를 열면 0개, 닫으면 3개가 켜지려면 D4·D5 사이 마디가 고전위여야 하고, 이때 전류는 D5→D1→D2로 흐릅니다. 따라서 D1은 아래에서 위로 순방향이고, 아래쪽 X는 p형입니다(ㄴ 옳음). 반대 극성인 ㉡에서 S2를 열면 D3, D1, D4가 켜져 ㉢은 3입니다(ㄷ 옳음). ㄱ은 그림의 전원 방향을 a 연결이 ㉡에 해당하는 것으로 읽어 틀린 것으로 판단했지만, 이미지에서 전원 기호의 극성이 잘 보이지 않아 ㄱ 판단의 확신도는 낮습니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-physics1-q16": {
+      "question_id": "2027-p4-physics1-q16",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "종이면에서 나오는 방향을 +로 두면 $B_{I}=-B_{0}$입니다. 고리가 +x로 움직이고 p가 $x=d$에 있을 때 p의 전류가 $-y$이므로 $B_{III}+B_{I}>0$입니다. 또 +y 운동에서 $y=0$일 때 전류가 0이므로 $B_{III}+B_{IV}=0$이고, +x 운동에서 $x=3d$일 때 전류가 0이므로 $B_{II}+B_{IV}=B_{III}+B_{I}$입니다. 이를 연립하면 $B_{II}=5B_{0}$, $B_{III}=3B_{0}$, $B_{IV}=-3B_{0}$이고 $I_{0}=\\frac{2B_{0}dv}{R}$입니다. +y 운동에서 $y=2d$일 때 유도 기전력은 $(B_{I}+B_{II})dv=4B_{0}dv$이므로 ㉠은 $2I_{0}$입니다. 이때 나오는 방향의 자기 선속이 증가하므로 전류는 시계 방향으로 흐르고, p에서는 $-y$ 방향입니다. 따라서 ㄱ, ㄴ만 옳습니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-physics1-q13": {
+      "question_id": "2027-p4-physics1-q13",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "(가)에서 B와 C를 지날 때 수평 이동 거리의 합은 $d$입니다. $\\theta_3>\\theta_1$인 (나)에서 빛이 C까지 들어갔다면 왕복 수평 거리가 $2d$보다 커야 하므로, 빛은 B-C 경계면에서 전반사하고 B에서의 굴절각은 $45^{\\circ}$입니다(ㄱ 옳음). 전반사 조건 $n_A\\sin\\theta_3=n_B\\sin 45^{\\circ}\\ge n_C$에서 $n_A>n_C$이고(ㄴ 옳음), $n_A\\sin\\theta_1=n_D\\sin\\theta_2$와 $\\theta_1>\\theta_2$에서 $n_D>n_A>n_C$이므로 빛의 속력은 C에서가 D에서보다 큽니다(ㄷ 옳음).",
+      "abstain_reason": null
+    },
+    "2027-p4-physics1-q14": {
+      "question_id": "2027-p4-physics1-q14",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "$t_{0}$ 동안 A가 $3d$를 이동하므로 $v_{A}=\\frac{3d}{t_{0}}$이고, A의 질량을 $2m$으로 두면 $p=\\frac{md}{t_{0}}$입니다. 충돌 후 B는 $\\frac{3d}{t_{0}}$로 움직여 $6t_{0}$에 $x=18d$에서 C와 만납니다. 따라서 C는 $+x$ 방향으로 $\\frac{2d}{t_{0}}$로 움직이고 질량은 $3m$입니다. 충돌 후 A의 속력은 $\\frac{3d}{2t_{0}}$, C의 운동량은 $9p-2p=7p$이므로 속력은 $\\frac{7d}{3t_{0}}$입니다. $t=9t_{0}$에서 A는 $3d+12d=15d$, C는 $18d+7d=25d$에 있으므로 둘 사이의 거리는 $10d$입니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-physics1-q11": {
+      "question_id": "2027-p4-physics1-q11",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "$\\lambda=8\\text{ cm}$, $v=2\\text{ cm/s}$이므로 $T=\\frac{8}{2}=4\\text{ s}$입니다. 그림을 마루와 골이 대칭으로 그려진 것으로 읽으면, P와 Q는 마루와 골이 만나 항상 상쇄 간섭이 일어나고, R는 골과 골이 만나 보강 간섭이 일어나므로 ㄴ은 틀립니다. $\\overline{PQ}$ 위에서 위상차는 $-3\\pi$에서 $3\\pi$까지 변하므로 위상차가 $0, \\pm 2\\pi$인 3곳에서 보강 간섭이 일어나고(ㄱ 옳음), $t=3\\text{ s}=\\frac{3}{4}T$일 때 R의 높이 $-2A\\cos\\frac{3\\pi}{2}=0$은 항상 0인 Q의 높이와 같습니다(ㄷ 옳음). 실선·점선 구분은 그림 해상도 때문에 확실하지 않아 대칭 배치를 가정했으며, 이 가정이 틀리면 답은 ⑤가 됩니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-physics1-q12": {
+      "question_id": "2027-p4-physics1-q12",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "ㄱ은 틀렸습니다. A의 관성계에서는 움직이는 B의 시간이 A의 시간보다 느리게 갑니다. ㄴ은 맞습니다. B의 관성계에서 P, 광원, Q는 모두 $-x$ 방향으로 움직이므로, 빛이 P와 Q에 동시에 도달하려면 광원에서 P까지의 거리가 광원에서 Q까지의 거리보다 짧아야 합니다. 따라서 A의 관성계에서도 빛은 Q보다 P에 먼저 도달합니다. ㄷ은 틀렸습니다. $v_{2}>v_{1}$이므로 C의 관성계에서 길이 수축이 더 크게 일어나 P와 Q 사이의 거리가 더 짧습니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-physics1-q09": {
+      "question_id": "2027-p4-physics1-q09",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "$t=0$일 때 R 왼쪽은 마루이고 파동은 $+x$ 방향으로 진행하므로, R은 먼저 올라갔다가 $\\frac{3}{4}T=1.5\\,\\mathrm{s}$일 때 처음 $-1\\,\\mathrm{m}$가 됩니다. 따라서 $T=2\\,\\mathrm{s}$이고 $\\lambda_{I}=1.5\\times 2=3\\,\\mathrm{m}$이므로 ㄱ은 옳습니다. $\\overline{PQ}=\\frac{\\lambda_{I}}{2}+\\frac{\\lambda_{II}}{2}=4\\,\\mathrm{m}$에서 $\\lambda_{II}=5\\,\\mathrm{m}$, $v_{II}=\\frac{5}{2}=2.5\\,\\mathrm{m/s}$이므로 ㄷ은 옳습니다. 그림을 $x=0$에서 마루로 읽으면 $x_{P}=\\frac{3}{4}\\lambda_{I}=2.25\\,\\mathrm{m}$, $x_{R}=2.25+4+2.5=8.75\\,\\mathrm{m}$이므로 ㄴ은 틀립니다(ㄴ의 판정은 그림을 이렇게 읽은 결과에 따름).",
+      "abstain_reason": null
+    },
+    "2027-p4-physics1-q10": {
+      "question_id": "2027-p4-physics1-q10",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "A와 B를 한 계로 보면 $N=(m_{A}+m)g=4mg$이므로 $m_{A}=3m$이고, ㄱ은 틀렸다. A가 평형을 이루려면 자기력은 위쪽 방향인 척력이어야 하므로 $2m_{A}g=m_{A}g+T$에서 $T=m_{A}g=3mg$이고, ㄴ은 옳다. A가 B에 작용하는 자기력은 $6mg$로 수평면이 B를 떠받치는 힘 $4mg$보다 크므로 ㄷ은 틀렸다.",
+      "abstain_reason": null
+    },
+    "2027-p4-physics1-q08": {
+      "question_id": "2027-p4-physics1-q08",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "I에서 A의 속도는 충돌 시간 $t_{0}$ 동안 $5v_{0}$에서 $2v_{0}$로 줄므로 $F_{B}=\\frac{3m_{A}v_{0}}{t_{0}}$입니다. II에서 마찰 구간을 지난 뒤의 속도를 $v'$이라 하면 $F_{C}=9f$에서 $v'-v_{0}=9(5v_{0}-v')$이므로 $v'=4.6v_{0}$이고, $F_{C}=\\frac{m_{A}(4.6v_{0}-v_{0})}{2t_{0}}=\\frac{1.8m_{A}v_{0}}{t_{0}}$입니다. 따라서 $\\frac{F_{B}}{F_{C}}=\\frac{3}{1.8}=\\frac{5}{3}$입니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-physics1-q07": {
+      "question_id": "2027-p4-physics1-q07",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "$\\lambda=\\frac{h}{p}$이므로 A와 B는 운동량이 같고, $E_{k}=\\frac{p^{2}}{2m}$에서 A의 운동 에너지가 B의 3배이므로 질량은 A가 B의 $\\frac{1}{3}$배입니다(ㄱ 틀림). $p_{A}=\\frac{h}{\\lambda_{0}}>p_{C}=\\frac{h}{2\\lambda_{0}}$이므로 ㄴ은 옳습니다. $v=\\frac{2E_{k}}{p}$에서 B와 C의 운동 에너지는 같고 운동량은 B가 C의 2배이므로, 속력은 B가 C의 $\\frac{1}{2}$배입니다(ㄷ 옳음).",
+      "abstain_reason": null
+    },
+    "2027-p4-physics1-q05": {
+      "question_id": "2027-p4-physics1-q05",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "B를 매달았을 때와 C를 매달았을 때 모두 저울 측정값이 $1.00\\,\\mathrm{N}$에서 바뀌므로, A는 B, C 모두와 자기력을 주고받습니다. 따라서 자기장 밖에서도 자기화가 유지되는 A가 강자성체이고, A는 외부 자기장과 같은 방향으로 자기화됩니다. B가 있을 때는 측정값이 $1.02\\,\\mathrm{N}$으로 커져 A를 밀어내므로 B는 반자성체이고, C가 있을 때는 $0.95\\,\\mathrm{N}$으로 작아져 A를 끌어당기므로 C는 상자성체입니다. 따라서 ㄱ, ㄴ, ㄷ이 모두 옳습니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-physics1-q06": {
+      "question_id": "2027-p4-physics1-q06",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "$Q_{AB}=Q_{BC}=Q$이므로 흡수한 열은 $2Q$입니다. 부피가 일정한 $C\\to D$ 과정에서 방출한 열은 $Q_{AB}$와 같은 $Q$이고, 등온 $D\\to A$ 과정에서 방출한 열은 $\\frac{3}{5}Q$입니다. 따라서 $W=2Q-\\frac{8}{5}Q=\\frac{2}{5}Q$이고, 열효율은 $e=\\frac{W}{2Q}=\\frac{1}{5}$입니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-physics1-q04": {
+      "question_id": "2027-p4-physics1-q04",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "그림에서 a는 $n=4\\to1$, b는 $n=3\\to2$, c는 $n=4\\to3$ 전이입니다. 따라서 $f_{b}+f_{c}$는 $n=4\\to2$ 전이의 진동수이므로 ㉠은 $n=2$이고, ㉡은 $n=2\\to1$ 전이의 진동수 $f_{a}-f_{b}-f_{c}$입니다. 광자 에너지의 비는 $\\frac{E_{0}(\\frac{1}{4}-\\frac{1}{9})}{E_{0}(\\frac{1}{9}-\\frac{1}{16})}=\\frac{5/36}{7/144}=\\frac{20}{7}$이므로 ㄱ, ㄴ, ㄷ이 모두 옳습니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-physics1-q03": {
+      "question_id": "2027-p4-physics1-q03",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "(가)에서 질량수와 전하량이 보존되므로 X는 $^{4}_{2}\\mathrm{He}$이고, 중성자수는 X와 $^{3}_{1}\\mathrm{H}$ 모두 2로 같아 ㄱ은 옳습니다. (나)는 가벼운 원자핵끼리 합쳐지는 핵융합 반응이므로 ㄴ은 틀립니다. 방출 에너지는 (가)가 $4.8\\,\\mathrm{MeV}$로 (나)의 $17.6\\,\\mathrm{MeV}$보다 작아 질량 결손도 (가)가 더 작으므로 ㄷ은 옳습니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-physics1-q02": {
+      "question_id": "2027-p4-physics1-q02",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "I은 직선 구간이고 물체가 한 방향으로 움직이면서 빨라지므로 운동 방향이 바뀌지 않아 ㄱ은 옳다. II에서는 속력은 일정하지만 반원을 따라 돌면서 방향이 바뀌므로 등속도 운동이 아니고, III에서는 속력이 줄어들므로 알짜힘이 운동 방향과 반대여서 ㄴ, ㄷ은 틀리다. 따라서 답은 ㄱ만 고른 ①이다.",
+      "abstain_reason": null
+    },
+    "2027-p4-physics1-q01": {
+      "question_id": "2027-p4-physics1-q01",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "마이크로파(㉠)의 진동수는 가시광선(㉡)보다 작으므로 ㄱ은 옳습니다. 가시광선의 파장은 X선보다 길므로 ㄴ은 틀립니다. 진공에서는 모든 전자기파의 속력이 같으므로 ㄷ도 틀립니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_geography-q19": {
+      "question_id": "2027-p4-korean_geography-q19",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "인구 변화 그래프의 1990년 값과 도시 규모별 비율을 보면 (가) 호남권, (나) 영남권, (다) 충청권, (라) 수도권이고, A 영남권, B 호남권, C 충청권, D 수도권입니다. 영남권의 2위 도시(대구 약 236만 명)와 3위 도시(울산 약 110만 명)의 인구 차는 충청권의 청주(약 85만 명)와 천안(약 66만 명)의 차보다 훨씬 큽니다. 인구와 지역 내 총생산은 수도권이 가장 많고, 군 지역 인구 비율은 호남권이 영남권보다 높으며, 수도권에서 빠져나가는 인구는 호남권보다 충청권으로 더 많이 갑니다. 따라서 ③만 옳습니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_geography-q20": {
+      "question_id": "2027-p4-korean_geography-q20",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "ㄴ은 옳습니다. 성장 거점 개발은 중앙 정부가 주도한 하향식 개발 방식입니다. ㄹ도 옳습니다. 지역 불균형을 해소하려고 혁신 도시 건설 등 공공 기관의 지방 이전이 추진되었습니다. ㄱ은 비수도권 인구 비율이 줄어드는 추세라서 틀리고, ㄷ은 도농 통합시 출범(1995년)이 수도권 정비 계획법 제정(1982년)보다 늦어서 틀립니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_geography-q18": {
+      "question_id": "2027-p4-korean_geography-q18",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "(가)는 영월 한반도면의 서강으로, 상류의 감입 곡류 하천입니다. 그래서 하구와의 거리가 멀고 하상의 해발 고도가 높지만 범람원은 좁습니다. (나)는 나주 다시면 부근의 영산강 하류 자유 곡류 하천이라 하구와 가깝고 하상이 낮으며 범람원이 넓습니다. 이 관계에 맞는 그래프를 ①로 골랐지만, 작은 그래프의 실선·점선은 또렷이 보이지 않아 확신도는 중간 정도입니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_geography-q17": {
+      "question_id": "2027-p4-korean_geography-q17",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "(가)는 양파 특산물, 람사르 협약에 등록된 무안 갯벌, 회산 백련지 연꽃 축제, 전남도청 소재지라는 단서로 보아 무안군이며, 서해안에 있는 A입니다. (나)는 나로우주센터를 바탕으로 한 우주항공 도시이자 지리적 표시제에 등록된 유자 산지인 고흥군이며, 남해안 반도에 있는 D입니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_geography-q15": {
+      "question_id": "2027-p4-korean_geography-q15",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "강수량이 가장 많고 겨울이 가장 따뜻한 (라)는 거제입니다. 연강수량이 가장 적고 12월이 따뜻한 (가)는 목포, 1월 기온이 가장 낮은 (나)는 군산, 여름이 서늘하고 가을 강수가 많은 (다)는 속초로 보았습니다. 따라서 ㄴ($3.4^{\\circ}$ 대 $1.2^{\\circ}$)과 ㄷ(서해안의 군산이 동해안의 속초보다 연교차가 큼)은 옳고, ㄱ(속초가 여름 강수 집중률이 더 낮음)과 ㄹ은 틀립니다. 다만 ㄹ은 확대 그림의 점을 확실히 읽지 못해 평년 기온값으로 추정했습니다(군산–속초 약 $0.3^{\\circ}\\mathrm{C}$, 거제–목포 약 $1^{\\circ}\\mathrm{C}$).",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_geography-q16": {
+      "question_id": "2027-p4-korean_geography-q16",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "(나)는 충북 혁신도시가 걸쳐 있는 진천·음성이고, (다)는 수도권 접경 지역인 연천·동두천입니다. (가)는 인구가 10년 동안 약 10% 줄어든 경북 농촌 지역군으로, 노년층 비율이 매우 높습니다. 따라서 세 지역군 중 (가)의 총부양비가 가장 높습니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_geography-q14": {
+      "question_id": "2027-p4-korean_geography-q14",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "(가)는 양구 펀치볼로, 차별 침식으로 만들어진 침식 분지입니다. A는 분지 바닥의 중생대 화강암이고, B는 주변 산지의 시·원생대 변성암입니다. D는 철원 용암 대지로, 신생대 제4기에 열하 분출로 생긴 현무암이므로 A의 기반암이 더 먼저 형성되었습니다. C의 사주는 후빙기 해수면 상승 이후에 형성되었으므로 ④는 틀립니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_geography-q13": {
+      "question_id": "2027-p4-korean_geography-q13",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "기온이 영하권으로 급락하는 (가)는 한파, 낮 최고 기온이 35~38°C인 (나)는 폭염, 강한 비와 바람이 함께 나타나는 (다)는 태풍입니다. 정주간은 추위에 대비한 시설이고, 꽃샘추위는 봄에 나타나므로 ㄱ과 ㄴ은 틀렸습니다. 선박 피해는 한파보다 태풍으로 인한 것이 훨씬 많으므로 ㄷ만 옳습니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_geography-q11": {
+      "question_id": "2027-p4-korean_geography-q11",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "지도와 선택지를 맞춰 보면 A는 춘천, B는 횡성, C는 여주, D는 이천입니다. B(횡성)는 세 질문에 모두 '예'입니다. 영동 고속 국도가 지나고, 기업도시가 있는 원주와 맞닿아 있으며, 지리적 표시제에 등록된 횡성 한우가 생산됩니다. A(춘천)는 영동 고속 국도가 지나지 않고, D(이천)는 영동 고속 국도는 지나지만 기업도시 지역과 맞닿지 않으며, C(여주)는 원주·충주와 맞닿아 있지만 지리적 표시 한우가 없으므로 (가)는 ㄱ, (나)는 ㄴ, (다)는 ㄷ입니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_geography-q12": {
+      "question_id": "2027-p4-korean_geography-q12",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "(가)는 칠곡과 대구(군위 편입 후)에 맞닿은 구미입니다. (나)는 청도·울산과 맞닿은 경주이고, (다)는 김해·창녕과 맞닿은 창원입니다. 기계 공업 중심지인 창원은 경주보다 기타 기계 및 장비 제조업 출하액이 많으므로 ②가 옳고, 구미의 인구가 경주보다 많으므로 ①은 틀립니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_geography-q09": {
+      "question_id": "2027-p4-korean_geography-q09",
+      "decision": "answered",
+      "answer": 2,
+      "explanation": "남동 해안 항만(울산)은 C가 $65.2\\%$, A가 $18.9\\%$로 높으므로 C는 정유 공장의 석유 정제품, A는 자동차 공장의 차량 및 그 부품으로 판단했습니다. 남해안 항만(광양)은 B가 $26.2\\%$로 높아 제철소가 있는 곳의 철강 및 그 제품으로 보았고, 서해안 항만(평택·당진)이 A와 B 비율이 높은 것도 이와 맞습니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_geography-q10": {
+      "question_id": "2027-p4-korean_geography-q10",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "평가 점수는 A는 $2\\times5+1\\times3+2\\times2=17$, B는 $17$, C는 $2\\times5+2\\times3+1\\times2=18$, D는 $5+6+2=13$, E는 $5+3+4=12$입니다. 점수가 가장 높은 곳은 C이며, C는 충남 북동부에 있는 천안입니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_geography-q08": {
+      "question_id": "2027-p4-korean_geography-q08",
+      "decision": "answered",
+      "answer": 3,
+      "explanation": "지도에서 (가)는 충남·전북 서해안을 따라 남북으로 이어지는 노선(서해안 축)으로 판단했고, (나)는 천안에서 대전을 거쳐 영동으로 이어지는 경부 축 노선으로 판단했습니다. (나)는 천안·청주 등 전자 부품 제조업이 발달한 시·군을 지나므로 지나는 시·군의 출하액 총합이 (가)보다 많습니다. 지도에서 노선을 정확히 확인하기 어려워 판독 결과는 확실하지 않습니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_geography-q07": {
+      "question_id": "2027-p4-korean_geography-q07",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "㉠은 영덕(대게)의 풍력, ㉡은 충주(사과·탄금대)의 수력, ㉢은 해남(겨울 배추·솔라시도)의 태양광, ㉣은 안산(시화호·다문화 마을)의 조력 발전이다. 강원은 경기보다 수력·풍력 발전량이 훨씬 많고 태양광 발전량도 많거나 비슷하므로 ㉠~㉢의 발전량 총합은 강원이 경기보다 많다. 풍력 발전량은 제주가 충남보다 많고, 경북에서는 풍력 비율이 수력보다 높으며, 조력은 수력보다 기상 영향을 덜 받고 총발전량 비율도 태양광보다 낮으므로 나머지 선지는 틀리다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_geography-q05": {
+      "question_id": "2027-p4-korean_geography-q05",
+      "decision": "answered",
+      "answer": 5,
+      "explanation": "(가)는 2005~2025년 인구 증가율이 매우 낮고 통근·통학 인구가 많아, 삽입도에 표시된 서울 강남 일대 지역군으로 판단됩니다. 나머지는 인구가 크게 늘어난 경기도 지역군입니다. 업무 기능이 모인 (가)의 주간 인구 지수가 가장 높으므로 ⑤가 옳습니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_geography-q06": {
+      "question_id": "2027-p4-korean_geography-q06",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "대도시 근교에서 체험형 주말 농장과 스마트 팜이 성장하는 (가)는 남양주시이고 ㉠은 채소입니다. 사계절 농사가 가능하고 열대·아열대 과일을 재배하는 (나)는 서귀포시이고 ㉡은 과수이므로, 남은 (다)는 예산군입니다. 예당평야가 있는 예산군은 채소보다 벼 재배 면적이 넓으므로 ①이 옳습니다. 나머지 선지는 겸업농가 비율은 제주가 충남보다 높고, 시설 재배 비율은 채소가 과수보다 높으며, 과수 재배 면적은 경북이 가장 넓다는 점 등에서 틀립니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_geography-q04": {
+      "question_id": "2027-p4-korean_geography-q04",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "(가)는 산방산(종상 화산), (나)는 주상절리, (다)는 성산 일출봉(응회구), (라)는 거문오름 용암동굴계의 만장굴(용암동굴)이다. 용암동굴은 흐르는 용암의 표면이 먼저 식어 굳고 내부의 용암은 계속 흘러 빠져나가면서 만들어지므로 ④가 옳다. 산방산은 점성이 큰 용암으로 형성되었고, 성산 일출봉 정상부는 칼데라가 아닌 분화구이다. 제주도는 기반암의 투수성이 커서 논보다 밭이 주로 나타난다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_geography-q03": {
+      "question_id": "2027-p4-korean_geography-q03",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "㉠ 화진포는 석호, ㉡ 정동진의 계단 모양 지형은 해안 단구, ㉢ 추암의 촛대바위는 시 스택입니다. 석호는 후빙기 해수면 상승으로 생긴 만의 입구에 사주가 발달해 바다와 분리되면서 형성되므로 ①이 옳습니다. 해안 단구는 융기로 생긴 지형이고 석호보다 먼저 형성되었으며, 석호는 퇴적으로, 시 스택은 침식으로 규모가 점차 작아집니다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_geography-q01": {
+      "question_id": "2027-p4-korean_geography-q01",
+      "decision": "answered",
+      "answer": 1,
+      "explanation": "(라) 독도 주변 200해리 안에는 독도 영해와 한·일 중간 수역이 포함되므로 모두 우리나라 배타적 경제 수역은 아니다. 독도는 1.5미이터암보다 동쪽에 있어 태양이 더 일찍 남중하고, 절명서·서격렬비도·1.5미이터암은 모두 직선 기선의 기점이다. 1.5미이터암이 있는 대한 해협은 영해가 3해리이므로 넷째 질문의 답은 '아니요'이며, 이렇게 모두 옳게 답한 학생은 갑이다.",
+      "abstain_reason": null
+    },
+    "2027-p4-korean_geography-q02": {
+      "question_id": "2027-p4-korean_geography-q02",
+      "decision": "answered",
+      "answer": 4,
+      "explanation": "㉠은 오호츠크해 기단이 일시적으로 세력을 확장할 때 부는 높새바람입니다. 낮에 고온 건조한 (가)는 바람이 산을 넘어간 쪽인 영서의 홍천이고, 서늘하고 습한 (나)는 바람을 맞는 쪽인 영동의 강릉입니다. 높새바람으로 인한 가뭄 피해는 (나)가 아니라 영서인 (가)에서 나타나고, 최한월 평균 기온은 (나) 강릉이 (가) 홍천보다 높으므로 옳은 것은 ㄴ, ㄹ입니다.",
+      "abstain_reason": null
+    },
     "2027-p4-earth_science2-q01": {
       "question_id": "2027-p4-earth_science2-q01",
       "decision": "answered",
@@ -2125,248 +2545,7 @@
       "abstain_reason": null
     }
   },
-  "errors": {
-    "2027-p4-korean_geography-q01": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-korean_geography-q02": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-korean_geography-q03": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-korean_geography-q04": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-korean_geography-q05": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-korean_geography-q06": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-korean_geography-q07": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-korean_geography-q08": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-korean_geography-q09": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-korean_geography-q10": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-korean_geography-q11": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-korean_geography-q12": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-korean_geography-q13": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-korean_geography-q14": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-korean_geography-q15": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-korean_geography-q16": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-korean_geography-q17": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-korean_geography-q18": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-korean_geography-q19": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-korean_geography-q20": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-physics1-q01": {
-      "status": "error",
-      "message": "MODEL_MISMATCH: Claude answered with a different model"
-    },
-    "2027-p4-physics1-q02": {
-      "status": "error",
-      "message": "MODEL_MISMATCH: Claude answered with a different model"
-    },
-    "2027-p4-physics1-q03": {
-      "status": "error",
-      "message": "MODEL_MISMATCH: Claude answered with a different model"
-    },
-    "2027-p4-physics1-q04": {
-      "status": "error",
-      "message": "MODEL_MISMATCH: Claude answered with a different model"
-    },
-    "2027-p4-physics1-q05": {
-      "status": "error",
-      "message": "MODEL_MISMATCH: Claude answered with a different model"
-    },
-    "2027-p4-physics1-q06": {
-      "status": "error",
-      "message": "MODEL_MISMATCH: Claude answered with a different model"
-    },
-    "2027-p4-physics1-q07": {
-      "status": "error",
-      "message": "MODEL_MISMATCH: Claude answered with a different model"
-    },
-    "2027-p4-physics1-q08": {
-      "status": "error",
-      "message": "MODEL_MISMATCH: Claude answered with a different model"
-    },
-    "2027-p4-physics1-q09": {
-      "status": "error",
-      "message": "MODEL_MISMATCH: Claude answered with a different model"
-    },
-    "2027-p4-physics1-q10": {
-      "status": "error",
-      "message": "MODEL_MISMATCH: Claude answered with a different model"
-    },
-    "2027-p4-physics1-q11": {
-      "status": "error",
-      "message": "MODEL_MISMATCH: Claude answered with a different model"
-    },
-    "2027-p4-physics1-q12": {
-      "status": "error",
-      "message": "MODEL_MISMATCH: Claude answered with a different model"
-    },
-    "2027-p4-physics1-q13": {
-      "status": "error",
-      "message": "MODEL_MISMATCH: Claude answered with a different model"
-    },
-    "2027-p4-physics1-q14": {
-      "status": "error",
-      "message": "MODEL_MISMATCH: Claude answered with a different model"
-    },
-    "2027-p4-physics1-q15": {
-      "status": "error",
-      "message": "MODEL_MISMATCH: Claude answered with a different model"
-    },
-    "2027-p4-physics1-q16": {
-      "status": "error",
-      "message": "MODEL_MISMATCH: Claude answered with a different model"
-    },
-    "2027-p4-physics1-q17": {
-      "status": "error",
-      "message": "MODEL_MISMATCH: Claude answered with a different model"
-    },
-    "2027-p4-physics1-q18": {
-      "status": "error",
-      "message": "MODEL_MISMATCH: Claude answered with a different model"
-    },
-    "2027-p4-physics1-q19": {
-      "status": "error",
-      "message": "MODEL_MISMATCH: Claude answered with a different model"
-    },
-    "2027-p4-physics1-q20": {
-      "status": "error",
-      "message": "MODEL_MISMATCH: Claude answered with a different model"
-    },
-    "2027-p4-earth_science1-q01": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-earth_science1-q02": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-earth_science1-q03": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-earth_science1-q04": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-earth_science1-q05": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-earth_science1-q06": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-earth_science1-q07": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-earth_science1-q08": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-earth_science1-q09": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-earth_science1-q10": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-earth_science1-q11": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-earth_science1-q12": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-earth_science1-q13": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-earth_science1-q14": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-earth_science1-q15": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-earth_science1-q16": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-earth_science1-q17": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-earth_science1-q18": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-earth_science1-q19": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    },
-    "2027-p4-earth_science1-q20": {
-      "status": "error",
-      "message": "CLAUDE_ABORTED: request cancelled or timed out"
-    }
-  },
+  "errors": {},
   "groups": {
     "2027-p4-korean_history": {
       "attempts": [
@@ -3749,6 +3928,2046 @@
           "finished_at": "2026-12-11T02:36:31.606Z"
         }
       ]
+    },
+    "2027-p4-korean_geography--retry3-q01": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-12T18:49:42.878Z",
+          "question_ids": [
+            "2027-p4-korean_geography-q01"
+          ],
+          "user_retry": 3,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "35d414314763ffc8de561182f831addc8dee511c3b2d6d8d6733fa9dd7e8183e",
+            "11cd57f7d40ae7f4a65afd9630ad80ccd8862cfe6ba68977386708dcf917f337",
+            "1f5b17b4c2b1cb0b523ca5cc8c052fd6730e9e3c4b8d68d77292c9153b0b8334",
+            "e6d71f28dc331c5d71917cd8cd6fcf93dbdaf827257c0f6f3328670b1d9c7d7b"
+          ],
+          "usage": {
+            "input_tokens": 23455,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 21367,
+            "output_tokens": 5259,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 49.562,
+          "thread_id": "940937db-27cf-475b-9365-c2a189e64b18",
+          "status": "completed",
+          "estimated_cost_usd": 0.27584509999999995,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-korean_geography-q01\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"(라) 독도 주변 200해리 안에는 독도 영해와 한·일 중간 수역이 포함되므로 모두 우리나라 배타적 경제 수역은 아니다. 독도는 1.5미이터암보다 동쪽에 있어 태양이 더 일찍 남중하고, 절명서·서격렬비도·1.5미이터암은 모두 직선 기선의 기점이다. 1.5미이터암이 있는 대한 해협은 영해가 3해리이므로 넷째 질문의 답은 '아니요'이며, 이렇게 모두 옳게 답한 학생은 갑이다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 48.025,
+          "finished_at": "2026-12-12T18:50:32.440Z"
+        }
+      ],
+      "original_group_id": "2027-p4-korean_geography"
+    },
+    "2027-p4-korean_geography--retry3-q02": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-12T18:49:43.005Z",
+          "question_ids": [
+            "2027-p4-korean_geography-q02"
+          ],
+          "user_retry": 3,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "35d414314763ffc8de561182f831addc8dee511c3b2d6d8d6733fa9dd7e8183e",
+            "11cd57f7d40ae7f4a65afd9630ad80ccd8862cfe6ba68977386708dcf917f337",
+            "1f5b17b4c2b1cb0b523ca5cc8c052fd6730e9e3c4b8d68d77292c9153b0b8334",
+            "e6d71f28dc331c5d71917cd8cd6fcf93dbdaf827257c0f6f3328670b1d9c7d7b"
+          ],
+          "usage": {
+            "input_tokens": 23456,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 21368,
+            "output_tokens": 2830,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 25.793,
+          "thread_id": "c79b2110-8db9-4095-89d4-6bf8bf35c8b2",
+          "status": "completed",
+          "estimated_cost_usd": 0.2272146,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-korean_geography-q02\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"㉠은 오호츠크해 기단이 일시적으로 세력을 확장할 때 부는 높새바람입니다. 낮에 고온 건조한 (가)는 바람이 산을 넘어간 쪽인 영서의 홍천이고, 서늘하고 습한 (나)는 바람을 맞는 쪽인 영동의 강릉입니다. 높새바람으로 인한 가뭄 피해는 (나)가 아니라 영서인 (가)에서 나타나고, 최한월 평균 기온은 (나) 강릉이 (가) 홍천보다 높으므로 옳은 것은 ㄴ, ㄹ입니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 24.216,
+          "finished_at": "2026-12-12T18:50:08.798Z"
+        }
+      ],
+      "original_group_id": "2027-p4-korean_geography"
+    },
+    "2027-p4-korean_geography--retry3-q03": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-12T18:50:32.601Z",
+          "question_ids": [
+            "2027-p4-korean_geography-q03"
+          ],
+          "user_retry": 3,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "35d414314763ffc8de561182f831addc8dee511c3b2d6d8d6733fa9dd7e8183e",
+            "11cd57f7d40ae7f4a65afd9630ad80ccd8862cfe6ba68977386708dcf917f337",
+            "1f5b17b4c2b1cb0b523ca5cc8c052fd6730e9e3c4b8d68d77292c9153b0b8334",
+            "e6d71f28dc331c5d71917cd8cd6fcf93dbdaf827257c0f6f3328670b1d9c7d7b"
+          ],
+          "usage": {
+            "input_tokens": 23456,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20715,
+            "output_tokens": 1136,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 10.209,
+          "thread_id": "c0f0b39c-2032-4464-a80e-64230afba0dc",
+          "status": "completed",
+          "estimated_cost_usd": 0.1851797,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-korean_geography-q03\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"㉠ 화진포는 석호, ㉡ 정동진의 계단 모양 지형은 해안 단구, ㉢ 추암의 촛대바위는 시 스택입니다. 석호는 후빙기 해수면 상승으로 생긴 만의 입구에 사주가 발달해 바다와 분리되면서 형성되므로 ①이 옳습니다. 해안 단구는 융기로 생긴 지형이고 석호보다 먼저 형성되었으며, 석호는 퇴적으로, 시 스택은 침식으로 규모가 점차 작아집니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 8.769,
+          "finished_at": "2026-12-12T18:50:42.810Z"
+        }
+      ],
+      "original_group_id": "2027-p4-korean_geography"
+    },
+    "2027-p4-korean_geography--retry3-q04": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-12T18:50:32.730Z",
+          "question_ids": [
+            "2027-p4-korean_geography-q04"
+          ],
+          "user_retry": 3,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "35d414314763ffc8de561182f831addc8dee511c3b2d6d8d6733fa9dd7e8183e",
+            "11cd57f7d40ae7f4a65afd9630ad80ccd8862cfe6ba68977386708dcf917f337",
+            "1f5b17b4c2b1cb0b523ca5cc8c052fd6730e9e3c4b8d68d77292c9153b0b8334",
+            "e6d71f28dc331c5d71917cd8cd6fcf93dbdaf827257c0f6f3328670b1d9c7d7b"
+          ],
+          "usage": {
+            "input_tokens": 23457,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20716,
+            "output_tokens": 1057,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 11.149,
+          "thread_id": "4dcfea6d-152e-4533-8ca3-05f0a0519f37",
+          "status": "completed",
+          "estimated_cost_usd": 0.18666919999999998,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-korean_geography-q04\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"(가)는 산방산(종상 화산), (나)는 주상절리, (다)는 성산 일출봉(응회구), (라)는 거문오름 용암동굴계의 만장굴(용암동굴)이다. 용암동굴은 흐르는 용암의 표면이 먼저 식어 굳고 내부의 용암은 계속 흘러 빠져나가면서 만들어지므로 ④가 옳다. 산방산은 점성이 큰 용암으로 형성되었고, 성산 일출봉 정상부는 칼데라가 아닌 분화구이다. 제주도는 기반암의 투수성이 커서 논보다 밭이 주로 나타난다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 9.845,
+          "finished_at": "2026-12-12T18:50:43.879Z"
+        }
+      ],
+      "original_group_id": "2027-p4-korean_geography"
+    },
+    "2027-p4-korean_geography--retry3-q05": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-12T18:50:44.033Z",
+          "question_ids": [
+            "2027-p4-korean_geography-q05"
+          ],
+          "user_retry": 3,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "35d414314763ffc8de561182f831addc8dee511c3b2d6d8d6733fa9dd7e8183e",
+            "11cd57f7d40ae7f4a65afd9630ad80ccd8862cfe6ba68977386708dcf917f337",
+            "1f5b17b4c2b1cb0b523ca5cc8c052fd6730e9e3c4b8d68d77292c9153b0b8334",
+            "e6d71f28dc331c5d71917cd8cd6fcf93dbdaf827257c0f6f3328670b1d9c7d7b"
+          ],
+          "usage": {
+            "input_tokens": 23455,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20714,
+            "output_tokens": 43226,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 391.598,
+          "thread_id": "81c44205-abf7-4d22-a8dd-260debfcafbf",
+          "status": "completed",
+          "estimated_cost_usd": 1.0300917,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-korean_geography-q05\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"(가)는 2005~2025년 인구 증가율이 매우 낮고 통근·통학 인구가 많아, 삽입도에 표시된 서울 강남 일대 지역군으로 판단됩니다. 나머지는 인구가 크게 늘어난 경기도 지역군입니다. 업무 기능이 모인 (가)의 주간 인구 지수가 가장 높으므로 ⑤가 옳습니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 390.183,
+          "finished_at": "2026-12-12T18:57:15.631Z"
+        }
+      ],
+      "original_group_id": "2027-p4-korean_geography"
+    },
+    "2027-p4-korean_geography--retry3-q06": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-12T18:50:44.163Z",
+          "question_ids": [
+            "2027-p4-korean_geography-q06"
+          ],
+          "user_retry": 3,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "35d414314763ffc8de561182f831addc8dee511c3b2d6d8d6733fa9dd7e8183e",
+            "11cd57f7d40ae7f4a65afd9630ad80ccd8862cfe6ba68977386708dcf917f337",
+            "1f5b17b4c2b1cb0b523ca5cc8c052fd6730e9e3c4b8d68d77292c9153b0b8334",
+            "e6d71f28dc331c5d71917cd8cd6fcf93dbdaf827257c0f6f3328670b1d9c7d7b"
+          ],
+          "usage": {
+            "input_tokens": 23456,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20715,
+            "output_tokens": 2616,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 22.346,
+          "thread_id": "e748920d-6208-4ec6-b22b-fcef9a2f039c",
+          "status": "completed",
+          "estimated_cost_usd": 0.21534520000000001,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-korean_geography-q06\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"대도시 근교에서 체험형 주말 농장과 스마트 팜이 성장하는 (가)는 남양주시이고 ㉠은 채소입니다. 사계절 농사가 가능하고 열대·아열대 과일을 재배하는 (나)는 서귀포시이고 ㉡은 과수이므로, 남은 (다)는 예산군입니다. 예당평야가 있는 예산군은 채소보다 벼 재배 면적이 넓으므로 ①이 옳습니다. 나머지 선지는 겸업농가 비율은 제주가 충남보다 높고, 시설 재배 비율은 채소가 과수보다 높으며, 과수 재배 면적은 경북이 가장 넓다는 점 등에서 틀립니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 21.219,
+          "finished_at": "2026-12-12T18:51:06.509Z"
+        }
+      ],
+      "original_group_id": "2027-p4-korean_geography"
+    },
+    "2027-p4-korean_geography--retry3-q07": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-12T18:57:15.794Z",
+          "question_ids": [
+            "2027-p4-korean_geography-q07"
+          ],
+          "user_retry": 3,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "35d414314763ffc8de561182f831addc8dee511c3b2d6d8d6733fa9dd7e8183e",
+            "11cd57f7d40ae7f4a65afd9630ad80ccd8862cfe6ba68977386708dcf917f337",
+            "1f5b17b4c2b1cb0b523ca5cc8c052fd6730e9e3c4b8d68d77292c9153b0b8334",
+            "e6d71f28dc331c5d71917cd8cd6fcf93dbdaf827257c0f6f3328670b1d9c7d7b"
+          ],
+          "usage": {
+            "input_tokens": 23456,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20715,
+            "output_tokens": 3629,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 33.302,
+          "thread_id": "f8550028-acab-43e3-b36c-92ee6aa6c6ec",
+          "status": "completed",
+          "estimated_cost_usd": 0.23810119999999999,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-korean_geography-q07\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"㉠은 영덕(대게)의 풍력, ㉡은 충주(사과·탄금대)의 수력, ㉢은 해남(겨울 배추·솔라시도)의 태양광, ㉣은 안산(시화호·다문화 마을)의 조력 발전이다. 강원은 경기보다 수력·풍력 발전량이 훨씬 많고 태양광 발전량도 많거나 비슷하므로 ㉠~㉢의 발전량 총합은 강원이 경기보다 많다. 풍력 발전량은 제주가 충남보다 많고, 경북에서는 풍력 비율이 수력보다 높으며, 조력은 수력보다 기상 영향을 덜 받고 총발전량 비율도 태양광보다 낮으므로 나머지 선지는 틀리다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 32.005,
+          "finished_at": "2026-12-12T18:57:49.096Z"
+        }
+      ],
+      "original_group_id": "2027-p4-korean_geography"
+    },
+    "2027-p4-korean_geography--retry3-q08": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-12T18:57:15.928Z",
+          "question_ids": [
+            "2027-p4-korean_geography-q08"
+          ],
+          "user_retry": 3,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "35d414314763ffc8de561182f831addc8dee511c3b2d6d8d6733fa9dd7e8183e",
+            "11cd57f7d40ae7f4a65afd9630ad80ccd8862cfe6ba68977386708dcf917f337",
+            "1f5b17b4c2b1cb0b523ca5cc8c052fd6730e9e3c4b8d68d77292c9153b0b8334",
+            "e6d71f28dc331c5d71917cd8cd6fcf93dbdaf827257c0f6f3328670b1d9c7d7b"
+          ],
+          "usage": {
+            "input_tokens": 23456,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20715,
+            "output_tokens": 53660,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 496.868,
+          "thread_id": "47bd15dc-af33-4773-a766-4b6475b9439d",
+          "status": "completed",
+          "estimated_cost_usd": 1.2351137,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-korean_geography-q08\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"지도에서 (가)는 충남·전북 서해안을 따라 남북으로 이어지는 노선(서해안 축)으로 판단했고, (나)는 천안에서 대전을 거쳐 영동으로 이어지는 경부 축 노선으로 판단했습니다. (나)는 천안·청주 등 전자 부품 제조업이 발달한 시·군을 지나므로 지나는 시·군의 출하액 총합이 (가)보다 많습니다. 지도에서 노선을 정확히 확인하기 어려워 판독 결과는 확실하지 않습니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 495.525,
+          "finished_at": "2026-12-12T19:05:32.796Z"
+        }
+      ],
+      "original_group_id": "2027-p4-korean_geography"
+    },
+    "2027-p4-korean_geography--retry3-q09": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-12T19:05:32.950Z",
+          "question_ids": [
+            "2027-p4-korean_geography-q09"
+          ],
+          "user_retry": 3,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "35d414314763ffc8de561182f831addc8dee511c3b2d6d8d6733fa9dd7e8183e",
+            "11cd57f7d40ae7f4a65afd9630ad80ccd8862cfe6ba68977386708dcf917f337",
+            "1f5b17b4c2b1cb0b523ca5cc8c052fd6730e9e3c4b8d68d77292c9153b0b8334",
+            "e6d71f28dc331c5d71917cd8cd6fcf93dbdaf827257c0f6f3328670b1d9c7d7b"
+          ],
+          "usage": {
+            "input_tokens": 23454,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20713,
+            "output_tokens": 3889,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 34.357,
+          "thread_id": "7a7e2a92-b756-4f14-a15f-b6df2ae4feb8",
+          "status": "completed",
+          "estimated_cost_usd": 0.24012619999999998,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-korean_geography-q09\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"남동 해안 항만(울산)은 C가 $65.2\\\\%$, A가 $18.9\\\\%$로 높으므로 C는 정유 공장의 석유 정제품, A는 자동차 공장의 차량 및 그 부품으로 판단했습니다. 남해안 항만(광양)은 B가 $26.2\\\\%$로 높아 제철소가 있는 곳의 철강 및 그 제품으로 보았고, 서해안 항만(평택·당진)이 A와 B 비율이 높은 것도 이와 맞습니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 33.116,
+          "finished_at": "2026-12-12T19:06:07.307Z"
+        }
+      ],
+      "original_group_id": "2027-p4-korean_geography"
+    },
+    "2027-p4-korean_geography--retry3-q10": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-12T19:05:33.084Z",
+          "question_ids": [
+            "2027-p4-korean_geography-q10"
+          ],
+          "user_retry": 3,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "35d414314763ffc8de561182f831addc8dee511c3b2d6d8d6733fa9dd7e8183e",
+            "11cd57f7d40ae7f4a65afd9630ad80ccd8862cfe6ba68977386708dcf917f337",
+            "1f5b17b4c2b1cb0b523ca5cc8c052fd6730e9e3c4b8d68d77292c9153b0b8334",
+            "e6d71f28dc331c5d71917cd8cd6fcf93dbdaf827257c0f6f3328670b1d9c7d7b"
+          ],
+          "usage": {
+            "input_tokens": 23456,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20715,
+            "output_tokens": 3287,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 33.322,
+          "thread_id": "9074b5fa-2db3-4fc2-b6f4-1387389ee2c0",
+          "status": "completed",
+          "estimated_cost_usd": 0.2313197,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-korean_geography-q10\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"평가 점수는 A는 $2\\\\times5+1\\\\times3+2\\\\times2=17$, B는 $17$, C는 $2\\\\times5+2\\\\times3+1\\\\times2=18$, D는 $5+6+2=13$, E는 $5+3+4=12$입니다. 점수가 가장 높은 곳은 C이며, C는 충남 북동부에 있는 천안입니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 32.105,
+          "finished_at": "2026-12-12T19:06:06.406Z"
+        }
+      ],
+      "original_group_id": "2027-p4-korean_geography"
+    },
+    "2027-p4-korean_geography--retry3-q11": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-12T19:06:07.466Z",
+          "question_ids": [
+            "2027-p4-korean_geography-q11"
+          ],
+          "user_retry": 3,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "35d414314763ffc8de561182f831addc8dee511c3b2d6d8d6733fa9dd7e8183e",
+            "11cd57f7d40ae7f4a65afd9630ad80ccd8862cfe6ba68977386708dcf917f337",
+            "1f5b17b4c2b1cb0b523ca5cc8c052fd6730e9e3c4b8d68d77292c9153b0b8334",
+            "e6d71f28dc331c5d71917cd8cd6fcf93dbdaf827257c0f6f3328670b1d9c7d7b"
+          ],
+          "usage": {
+            "input_tokens": 23457,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20716,
+            "output_tokens": 18371,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 168.611,
+          "thread_id": "450ebc82-f5b5-4eb9-9390-742ae0723329",
+          "status": "completed",
+          "estimated_cost_usd": 0.5330077,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-korean_geography-q11\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"지도와 선택지를 맞춰 보면 A는 춘천, B는 횡성, C는 여주, D는 이천입니다. B(횡성)는 세 질문에 모두 '예'입니다. 영동 고속 국도가 지나고, 기업도시가 있는 원주와 맞닿아 있으며, 지리적 표시제에 등록된 횡성 한우가 생산됩니다. A(춘천)는 영동 고속 국도가 지나지 않고, D(이천)는 영동 고속 국도는 지나지만 기업도시 지역과 맞닿지 않으며, C(여주)는 원주·충주와 맞닿아 있지만 지리적 표시 한우가 없으므로 (가)는 ㄱ, (나)는 ㄴ, (다)는 ㄷ입니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 167.122,
+          "finished_at": "2026-12-12T19:08:56.077Z"
+        }
+      ],
+      "original_group_id": "2027-p4-korean_geography"
+    },
+    "2027-p4-korean_geography--retry3-q12": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-12T19:06:07.623Z",
+          "question_ids": [
+            "2027-p4-korean_geography-q12"
+          ],
+          "user_retry": 3,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "35d414314763ffc8de561182f831addc8dee511c3b2d6d8d6733fa9dd7e8183e",
+            "11cd57f7d40ae7f4a65afd9630ad80ccd8862cfe6ba68977386708dcf917f337",
+            "1f5b17b4c2b1cb0b523ca5cc8c052fd6730e9e3c4b8d68d77292c9153b0b8334",
+            "e6d71f28dc331c5d71917cd8cd6fcf93dbdaf827257c0f6f3328670b1d9c7d7b"
+          ],
+          "usage": {
+            "input_tokens": 23455,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20714,
+            "output_tokens": 14450,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 130.082,
+          "thread_id": "aed9c418-6408-4892-8ee5-db8a068b95c3",
+          "status": "completed",
+          "estimated_cost_usd": 0.45147119999999996,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-korean_geography-q12\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"(가)는 칠곡과 대구(군위 편입 후)에 맞닿은 구미입니다. (나)는 청도·울산과 맞닿은 경주이고, (다)는 김해·창녕과 맞닿은 창원입니다. 기계 공업 중심지인 창원은 경주보다 기타 기계 및 장비 제조업 출하액이 많으므로 ②가 옳고, 구미의 인구가 경주보다 많으므로 ①은 틀립니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 128.781,
+          "finished_at": "2026-12-12T19:08:17.705Z"
+        }
+      ],
+      "original_group_id": "2027-p4-korean_geography"
+    },
+    "2027-p4-korean_geography--retry3-q13": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-12T19:08:56.233Z",
+          "question_ids": [
+            "2027-p4-korean_geography-q13"
+          ],
+          "user_retry": 3,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "35d414314763ffc8de561182f831addc8dee511c3b2d6d8d6733fa9dd7e8183e",
+            "11cd57f7d40ae7f4a65afd9630ad80ccd8862cfe6ba68977386708dcf917f337",
+            "1f5b17b4c2b1cb0b523ca5cc8c052fd6730e9e3c4b8d68d77292c9153b0b8334",
+            "e6d71f28dc331c5d71917cd8cd6fcf93dbdaf827257c0f6f3328670b1d9c7d7b"
+          ],
+          "usage": {
+            "input_tokens": 23456,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20715,
+            "output_tokens": 1278,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 12.947,
+          "thread_id": "8ef236b0-2800-40f1-a3fc-37d4145197e9",
+          "status": "completed",
+          "estimated_cost_usd": 0.1911397,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-korean_geography-q13\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"기온이 영하권으로 급락하는 (가)는 한파, 낮 최고 기온이 35~38°C인 (나)는 폭염, 강한 비와 바람이 함께 나타나는 (다)는 태풍입니다. 정주간은 추위에 대비한 시설이고, 꽃샘추위는 봄에 나타나므로 ㄱ과 ㄴ은 틀렸습니다. 선박 피해는 한파보다 태풍으로 인한 것이 훨씬 많으므로 ㄷ만 옳습니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 11.499,
+          "finished_at": "2026-12-12T19:09:09.180Z"
+        }
+      ],
+      "original_group_id": "2027-p4-korean_geography"
+    },
+    "2027-p4-korean_geography--retry3-q14": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-12T19:08:56.362Z",
+          "question_ids": [
+            "2027-p4-korean_geography-q14"
+          ],
+          "user_retry": 3,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "35d414314763ffc8de561182f831addc8dee511c3b2d6d8d6733fa9dd7e8183e",
+            "11cd57f7d40ae7f4a65afd9630ad80ccd8862cfe6ba68977386708dcf917f337",
+            "1f5b17b4c2b1cb0b523ca5cc8c052fd6730e9e3c4b8d68d77292c9153b0b8334",
+            "e6d71f28dc331c5d71917cd8cd6fcf93dbdaf827257c0f6f3328670b1d9c7d7b"
+          ],
+          "usage": {
+            "input_tokens": 23456,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20715,
+            "output_tokens": 1980,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 20.3,
+          "thread_id": "6ea7ea31-33cb-4952-abac-4824cbaf8588",
+          "status": "completed",
+          "estimated_cost_usd": 0.20517970000000002,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-korean_geography-q14\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"(가)는 양구 펀치볼로, 차별 침식으로 만들어진 침식 분지입니다. A는 분지 바닥의 중생대 화강암이고, B는 주변 산지의 시·원생대 변성암입니다. D는 철원 용암 대지로, 신생대 제4기에 열하 분출로 생긴 현무암이므로 A의 기반암이 더 먼저 형성되었습니다. C의 사주는 후빙기 해수면 상승 이후에 형성되었으므로 ④는 틀립니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 19.162,
+          "finished_at": "2026-12-12T19:09:16.662Z"
+        }
+      ],
+      "original_group_id": "2027-p4-korean_geography"
+    },
+    "2027-p4-korean_geography--retry3-q15": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-12T19:09:16.806Z",
+          "question_ids": [
+            "2027-p4-korean_geography-q15"
+          ],
+          "user_retry": 3,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "35d414314763ffc8de561182f831addc8dee511c3b2d6d8d6733fa9dd7e8183e",
+            "11cd57f7d40ae7f4a65afd9630ad80ccd8862cfe6ba68977386708dcf917f337",
+            "1f5b17b4c2b1cb0b523ca5cc8c052fd6730e9e3c4b8d68d77292c9153b0b8334",
+            "e6d71f28dc331c5d71917cd8cd6fcf93dbdaf827257c0f6f3328670b1d9c7d7b"
+          ],
+          "usage": {
+            "input_tokens": 23456,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20715,
+            "output_tokens": 69091,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 603.334,
+          "thread_id": "2295cd45-1984-45b3-81d1-d821b0e0324a",
+          "status": "completed",
+          "estimated_cost_usd": 1.5438897000000003,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-korean_geography-q15\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"강수량이 가장 많고 겨울이 가장 따뜻한 (라)는 거제입니다. 연강수량이 가장 적고 12월이 따뜻한 (가)는 목포, 1월 기온이 가장 낮은 (나)는 군산, 여름이 서늘하고 가을 강수가 많은 (다)는 속초로 보았습니다. 따라서 ㄴ($3.4^{\\\\circ}$ 대 $1.2^{\\\\circ}$)과 ㄷ(서해안의 군산이 동해안의 속초보다 연교차가 큼)은 옳고, ㄱ(속초가 여름 강수 집중률이 더 낮음)과 ㄹ은 틀립니다. 다만 ㄹ은 확대 그림의 점을 확실히 읽지 못해 평년 기온값으로 추정했습니다(군산–속초 약 $0.3^{\\\\circ}\\\\mathrm{C}$, 거제–목포 약 $1^{\\\\circ}\\\\mathrm{C}$).\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 602.104,
+          "finished_at": "2026-12-12T19:19:20.140Z"
+        }
+      ],
+      "original_group_id": "2027-p4-korean_geography"
+    },
+    "2027-p4-korean_geography--retry3-q16": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-12T19:09:16.935Z",
+          "question_ids": [
+            "2027-p4-korean_geography-q16"
+          ],
+          "user_retry": 3,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "35d414314763ffc8de561182f831addc8dee511c3b2d6d8d6733fa9dd7e8183e",
+            "11cd57f7d40ae7f4a65afd9630ad80ccd8862cfe6ba68977386708dcf917f337",
+            "1f5b17b4c2b1cb0b523ca5cc8c052fd6730e9e3c4b8d68d77292c9153b0b8334",
+            "e6d71f28dc331c5d71917cd8cd6fcf93dbdaf827257c0f6f3328670b1d9c7d7b"
+          ],
+          "usage": {
+            "input_tokens": 23456,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20715,
+            "output_tokens": 7315,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 68.242,
+          "thread_id": "2e7e58d8-969e-4a4d-bce6-49d2da5dd2b8",
+          "status": "completed",
+          "estimated_cost_usd": 0.3118797,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-korean_geography-q16\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"(나)는 충북 혁신도시가 걸쳐 있는 진천·음성이고, (다)는 수도권 접경 지역인 연천·동두천입니다. (가)는 인구가 10년 동안 약 10% 줄어든 경북 농촌 지역군으로, 노년층 비율이 매우 높습니다. 따라서 세 지역군 중 (가)의 총부양비가 가장 높습니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 67.143,
+          "finished_at": "2026-12-12T19:10:25.177Z"
+        }
+      ],
+      "original_group_id": "2027-p4-korean_geography"
+    },
+    "2027-p4-korean_geography--retry3-q17": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-12T19:19:20.296Z",
+          "question_ids": [
+            "2027-p4-korean_geography-q17"
+          ],
+          "user_retry": 3,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "35d414314763ffc8de561182f831addc8dee511c3b2d6d8d6733fa9dd7e8183e",
+            "11cd57f7d40ae7f4a65afd9630ad80ccd8862cfe6ba68977386708dcf917f337",
+            "1f5b17b4c2b1cb0b523ca5cc8c052fd6730e9e3c4b8d68d77292c9153b0b8334",
+            "e6d71f28dc331c5d71917cd8cd6fcf93dbdaf827257c0f6f3328670b1d9c7d7b"
+          ],
+          "usage": {
+            "input_tokens": 23456,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20715,
+            "output_tokens": 8003,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 77.123,
+          "thread_id": "afdc47ff-5e0e-43b0-8e93-c927c8f22f73",
+          "status": "completed",
+          "estimated_cost_usd": 0.3256397,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-korean_geography-q17\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"(가)는 양파 특산물, 람사르 협약에 등록된 무안 갯벌, 회산 백련지 연꽃 축제, 전남도청 소재지라는 단서로 보아 무안군이며, 서해안에 있는 A입니다. (나)는 나로우주센터를 바탕으로 한 우주항공 도시이자 지리적 표시제에 등록된 유자 산지인 고흥군이며, 남해안 반도에 있는 D입니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 75.594,
+          "finished_at": "2026-12-12T19:20:37.419Z"
+        }
+      ],
+      "original_group_id": "2027-p4-korean_geography"
+    },
+    "2027-p4-korean_geography--retry3-q18": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-12T19:19:20.432Z",
+          "question_ids": [
+            "2027-p4-korean_geography-q18"
+          ],
+          "user_retry": 3,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "35d414314763ffc8de561182f831addc8dee511c3b2d6d8d6733fa9dd7e8183e",
+            "11cd57f7d40ae7f4a65afd9630ad80ccd8862cfe6ba68977386708dcf917f337",
+            "1f5b17b4c2b1cb0b523ca5cc8c052fd6730e9e3c4b8d68d77292c9153b0b8334",
+            "e6d71f28dc331c5d71917cd8cd6fcf93dbdaf827257c0f6f3328670b1d9c7d7b"
+          ],
+          "usage": {
+            "input_tokens": 23457,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20716,
+            "output_tokens": 92495,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 847.134,
+          "thread_id": "5fc1247c-795d-4464-8c34-352b57daef2b",
+          "status": "completed",
+          "estimated_cost_usd": 2.0154877,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-korean_geography-q18\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"(가)는 영월 한반도면의 서강으로, 상류의 감입 곡류 하천입니다. 그래서 하구와의 거리가 멀고 하상의 해발 고도가 높지만 범람원은 좁습니다. (나)는 나주 다시면 부근의 영산강 하류 자유 곡류 하천이라 하구와 가깝고 하상이 낮으며 범람원이 넓습니다. 이 관계에 맞는 그래프를 ①로 골랐지만, 작은 그래프의 실선·점선은 또렷이 보이지 않아 확신도는 중간 정도입니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 845.575,
+          "finished_at": "2026-12-12T19:33:27.566Z"
+        }
+      ],
+      "original_group_id": "2027-p4-korean_geography"
+    },
+    "2027-p4-korean_geography--retry6-q19": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T03:16:03.328Z",
+          "question_ids": [
+            "2027-p4-korean_geography-q19"
+          ],
+          "user_retry": 6,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "35d414314763ffc8de561182f831addc8dee511c3b2d6d8d6733fa9dd7e8183e",
+            "11cd57f7d40ae7f4a65afd9630ad80ccd8862cfe6ba68977386708dcf917f337",
+            "1f5b17b4c2b1cb0b523ca5cc8c052fd6730e9e3c4b8d68d77292c9153b0b8334",
+            "e6d71f28dc331c5d71917cd8cd6fcf93dbdaf827257c0f6f3328670b1d9c7d7b"
+          ],
+          "usage": {
+            "input_tokens": 23455,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 21367,
+            "output_tokens": 10379,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 96.615,
+          "thread_id": "0c268c2a-de65-489d-ae6d-8e9d087ef533",
+          "status": "completed",
+          "estimated_cost_usd": 0.3782451,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-korean_geography-q19\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"인구 변화 그래프의 1990년 값과 도시 규모별 비율을 보면 (가) 호남권, (나) 영남권, (다) 충청권, (라) 수도권이고, A 영남권, B 호남권, C 충청권, D 수도권입니다. 영남권의 2위 도시(대구 약 236만 명)와 3위 도시(울산 약 110만 명)의 인구 차는 충청권의 청주(약 85만 명)와 천안(약 66만 명)의 차보다 훨씬 큽니다. 인구와 지역 내 총생산은 수도권이 가장 많고, 군 지역 인구 비율은 호남권이 영남권보다 높으며, 수도권에서 빠져나가는 인구는 호남권보다 충청권으로 더 많이 갑니다. 따라서 ③만 옳습니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 95.033,
+          "finished_at": "2026-12-13T03:17:39.943Z"
+        }
+      ],
+      "original_group_id": "2027-p4-korean_geography"
+    },
+    "2027-p4-korean_geography--retry6-q20": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T03:16:03.464Z",
+          "question_ids": [
+            "2027-p4-korean_geography-q20"
+          ],
+          "user_retry": 6,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "35d414314763ffc8de561182f831addc8dee511c3b2d6d8d6733fa9dd7e8183e",
+            "11cd57f7d40ae7f4a65afd9630ad80ccd8862cfe6ba68977386708dcf917f337",
+            "1f5b17b4c2b1cb0b523ca5cc8c052fd6730e9e3c4b8d68d77292c9153b0b8334",
+            "e6d71f28dc331c5d71917cd8cd6fcf93dbdaf827257c0f6f3328670b1d9c7d7b"
+          ],
+          "usage": {
+            "input_tokens": 23456,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 21368,
+            "output_tokens": 716,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 9.959,
+          "thread_id": "c3b31142-6f31-4186-9aa6-e32bdaa9b71e",
+          "status": "completed",
+          "estimated_cost_usd": 0.18499310000000002,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-korean_geography-q20\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"ㄴ은 옳습니다. 성장 거점 개발은 중앙 정부가 주도한 하향식 개발 방식입니다. ㄹ도 옳습니다. 지역 불균형을 해소하려고 혁신 도시 건설 등 공공 기관의 지방 이전이 추진되었습니다. ㄱ은 비수도권 인구 비율이 줄어드는 추세라서 틀리고, ㄷ은 도농 통합시 출범(1995년)이 수도권 정비 계획법 제정(1982년)보다 늦어서 틀립니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 8.496,
+          "finished_at": "2026-12-13T03:16:13.423Z"
+        }
+      ],
+      "original_group_id": "2027-p4-korean_geography"
+    },
+    "2027-p4-physics1--retry7-q01": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T03:17:40.784Z",
+          "question_ids": [
+            "2027-p4-physics1-q01"
+          ],
+          "user_retry": 7,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "dbdd2f0a9413fe364afbc80804cf937fe0bf290b5768345af0a31026e40fa04b",
+            "be7e884c61bf47917bb02d340ebe846ad211a7987c06faac6bde511a522149d2",
+            "4c5a026f3b77044b71b1d7cf716ac3eb556e8151ce7f73242659bfef42cc3167",
+            "0f5723c175288c6b73542a08844533ccadde5c16b6b0a265e6b9f76e4d743492"
+          ],
+          "usage": {
+            "input_tokens": 23446,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20709,
+            "output_tokens": 461,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 8.163,
+          "thread_id": "0faef11d-57b6-481f-ac7a-6626e529a98a",
+          "status": "completed",
+          "estimated_cost_usd": 0.1746928,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-physics1-q01\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"마이크로파(㉠)의 진동수는 가시광선(㉡)보다 작으므로 ㄱ은 옳습니다. 가시광선의 파장은 X선보다 길므로 ㄴ은 틀립니다. 진공에서는 모든 전자기파의 속력이 같으므로 ㄷ도 틀립니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 6.688,
+          "finished_at": "2026-12-13T03:17:48.947Z"
+        }
+      ],
+      "original_group_id": "2027-p4-physics1"
+    },
+    "2027-p4-physics1--retry7-q02": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T03:17:40.938Z",
+          "question_ids": [
+            "2027-p4-physics1-q02"
+          ],
+          "user_retry": 7,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "dbdd2f0a9413fe364afbc80804cf937fe0bf290b5768345af0a31026e40fa04b",
+            "be7e884c61bf47917bb02d340ebe846ad211a7987c06faac6bde511a522149d2",
+            "4c5a026f3b77044b71b1d7cf716ac3eb556e8151ce7f73242659bfef42cc3167",
+            "0f5723c175288c6b73542a08844533ccadde5c16b6b0a265e6b9f76e4d743492"
+          ],
+          "usage": {
+            "input_tokens": 23446,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20709,
+            "output_tokens": 526,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 10.305,
+          "thread_id": "d6965a44-8553-446f-b1a1-ce0e70c1faea",
+          "status": "completed",
+          "estimated_cost_usd": 0.17607080000000003,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-physics1-q02\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"I은 직선 구간이고 물체가 한 방향으로 움직이면서 빨라지므로 운동 방향이 바뀌지 않아 ㄱ은 옳다. II에서는 속력은 일정하지만 반원을 따라 돌면서 방향이 바뀌므로 등속도 운동이 아니고, III에서는 속력이 줄어들므로 알짜힘이 운동 방향과 반대여서 ㄴ, ㄷ은 틀리다. 따라서 답은 ㄱ만 고른 ①이다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 8.963,
+          "finished_at": "2026-12-13T03:17:51.243Z"
+        }
+      ],
+      "original_group_id": "2027-p4-physics1"
+    },
+    "2027-p4-physics1--retry7-q03": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T03:17:51.393Z",
+          "question_ids": [
+            "2027-p4-physics1-q03"
+          ],
+          "user_retry": 7,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "dbdd2f0a9413fe364afbc80804cf937fe0bf290b5768345af0a31026e40fa04b",
+            "be7e884c61bf47917bb02d340ebe846ad211a7987c06faac6bde511a522149d2",
+            "4c5a026f3b77044b71b1d7cf716ac3eb556e8151ce7f73242659bfef42cc3167",
+            "0f5723c175288c6b73542a08844533ccadde5c16b6b0a265e6b9f76e4d743492"
+          ],
+          "usage": {
+            "input_tokens": 23448,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20711,
+            "output_tokens": 738,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 13.142,
+          "thread_id": "32292129-b2b4-49aa-9251-3cf23a1df576",
+          "status": "completed",
+          "estimated_cost_usd": 0.18024880000000001,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-physics1-q03\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"(가)에서 질량수와 전하량이 보존되므로 X는 $^{4}_{2}\\\\mathrm{He}$이고, 중성자수는 X와 $^{3}_{1}\\\\mathrm{H}$ 모두 2로 같아 ㄱ은 옳습니다. (나)는 가벼운 원자핵끼리 합쳐지는 핵융합 반응이므로 ㄴ은 틀립니다. 방출 에너지는 (가)가 $4.8\\\\,\\\\mathrm{MeV}$로 (나)의 $17.6\\\\,\\\\mathrm{MeV}$보다 작아 질량 결손도 (가)가 더 작으므로 ㄷ은 옳습니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 11.784,
+          "finished_at": "2026-12-13T03:18:04.535Z"
+        }
+      ],
+      "original_group_id": "2027-p4-physics1"
+    },
+    "2027-p4-physics1--retry7-q04": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T03:17:51.522Z",
+          "question_ids": [
+            "2027-p4-physics1-q04"
+          ],
+          "user_retry": 7,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "dbdd2f0a9413fe364afbc80804cf937fe0bf290b5768345af0a31026e40fa04b",
+            "be7e884c61bf47917bb02d340ebe846ad211a7987c06faac6bde511a522149d2",
+            "4c5a026f3b77044b71b1d7cf716ac3eb556e8151ce7f73242659bfef42cc3167",
+            "0f5723c175288c6b73542a08844533ccadde5c16b6b0a265e6b9f76e4d743492"
+          ],
+          "usage": {
+            "input_tokens": 23448,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20711,
+            "output_tokens": 2351,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 27.762,
+          "thread_id": "86d9db2d-9c74-4640-9ce6-47f659b3ace6",
+          "status": "completed",
+          "estimated_cost_usd": 0.2124113,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-physics1-q04\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"그림에서 a는 $n=4\\\\to1$, b는 $n=3\\\\to2$, c는 $n=4\\\\to3$ 전이입니다. 따라서 $f_{b}+f_{c}$는 $n=4\\\\to2$ 전이의 진동수이므로 ㉠은 $n=2$이고, ㉡은 $n=2\\\\to1$ 전이의 진동수 $f_{a}-f_{b}-f_{c}$입니다. 광자 에너지의 비는 $\\\\frac{E_{0}(\\\\frac{1}{4}-\\\\frac{1}{9})}{E_{0}(\\\\frac{1}{9}-\\\\frac{1}{16})}=\\\\frac{5/36}{7/144}=\\\\frac{20}{7}$이므로 ㄱ, ㄴ, ㄷ이 모두 옳습니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 26.747,
+          "finished_at": "2026-12-13T03:18:19.284Z"
+        }
+      ],
+      "original_group_id": "2027-p4-physics1"
+    },
+    "2027-p4-physics1--retry7-q05": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T03:18:19.479Z",
+          "question_ids": [
+            "2027-p4-physics1-q05"
+          ],
+          "user_retry": 7,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "dbdd2f0a9413fe364afbc80804cf937fe0bf290b5768345af0a31026e40fa04b",
+            "be7e884c61bf47917bb02d340ebe846ad211a7987c06faac6bde511a522149d2",
+            "4c5a026f3b77044b71b1d7cf716ac3eb556e8151ce7f73242659bfef42cc3167",
+            "0f5723c175288c6b73542a08844533ccadde5c16b6b0a265e6b9f76e4d743492"
+          ],
+          "usage": {
+            "input_tokens": 23447,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20710,
+            "output_tokens": 1545,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 18.763,
+          "thread_id": "0596d537-e37f-482f-af7a-fe88de9196ea",
+          "status": "completed",
+          "estimated_cost_usd": 0.1963028,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-physics1-q05\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"B를 매달았을 때와 C를 매달았을 때 모두 저울 측정값이 $1.00\\\\,\\\\mathrm{N}$에서 바뀌므로, A는 B, C 모두와 자기력을 주고받습니다. 따라서 자기장 밖에서도 자기화가 유지되는 A가 강자성체이고, A는 외부 자기장과 같은 방향으로 자기화됩니다. B가 있을 때는 측정값이 $1.02\\\\,\\\\mathrm{N}$으로 커져 A를 밀어내므로 B는 반자성체이고, C가 있을 때는 $0.95\\\\,\\\\mathrm{N}$으로 작아져 A를 끌어당기므로 C는 상자성체입니다. 따라서 ㄱ, ㄴ, ㄷ이 모두 옳습니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 17.483,
+          "finished_at": "2026-12-13T03:18:38.242Z"
+        }
+      ],
+      "original_group_id": "2027-p4-physics1"
+    },
+    "2027-p4-physics1--retry7-q06": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T03:18:19.635Z",
+          "question_ids": [
+            "2027-p4-physics1-q06"
+          ],
+          "user_retry": 7,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "dbdd2f0a9413fe364afbc80804cf937fe0bf290b5768345af0a31026e40fa04b",
+            "be7e884c61bf47917bb02d340ebe846ad211a7987c06faac6bde511a522149d2",
+            "4c5a026f3b77044b71b1d7cf716ac3eb556e8151ce7f73242659bfef42cc3167",
+            "0f5723c175288c6b73542a08844533ccadde5c16b6b0a265e6b9f76e4d743492"
+          ],
+          "usage": {
+            "input_tokens": 23448,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20711,
+            "output_tokens": 968,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 13.182,
+          "thread_id": "7a57d633-1080-4271-812c-113184fd855e",
+          "status": "completed",
+          "estimated_cost_usd": 0.18486829999999999,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-physics1-q06\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"$Q_{AB}=Q_{BC}=Q$이므로 흡수한 열은 $2Q$입니다. 부피가 일정한 $C\\\\to D$ 과정에서 방출한 열은 $Q_{AB}$와 같은 $Q$이고, 등온 $D\\\\to A$ 과정에서 방출한 열은 $\\\\frac{3}{5}Q$입니다. 따라서 $W=2Q-\\\\frac{8}{5}Q=\\\\frac{2}{5}Q$이고, 열효율은 $e=\\\\frac{W}{2Q}=\\\\frac{1}{5}$입니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 11.899,
+          "finished_at": "2026-12-13T03:18:32.817Z"
+        }
+      ],
+      "original_group_id": "2027-p4-physics1"
+    },
+    "2027-p4-physics1--retry7-q07": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T03:18:38.423Z",
+          "question_ids": [
+            "2027-p4-physics1-q07"
+          ],
+          "user_retry": 7,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "dbdd2f0a9413fe364afbc80804cf937fe0bf290b5768345af0a31026e40fa04b",
+            "be7e884c61bf47917bb02d340ebe846ad211a7987c06faac6bde511a522149d2",
+            "4c5a026f3b77044b71b1d7cf716ac3eb556e8151ce7f73242659bfef42cc3167",
+            "0f5723c175288c6b73542a08844533ccadde5c16b6b0a265e6b9f76e4d743492"
+          ],
+          "usage": {
+            "input_tokens": 23448,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20711,
+            "output_tokens": 807,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 13.199,
+          "thread_id": "0ab21796-c543-4c0a-9e9c-92577529c19c",
+          "status": "completed",
+          "estimated_cost_usd": 0.1816288,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-physics1-q07\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"$\\\\lambda=\\\\frac{h}{p}$이므로 A와 B는 운동량이 같고, $E_{k}=\\\\frac{p^{2}}{2m}$에서 A의 운동 에너지가 B의 3배이므로 질량은 A가 B의 $\\\\frac{1}{3}$배입니다(ㄱ 틀림). $p_{A}=\\\\frac{h}{\\\\lambda_{0}}>p_{C}=\\\\frac{h}{2\\\\lambda_{0}}$이므로 ㄴ은 옳습니다. $v=\\\\frac{2E_{k}}{p}$에서 B와 C의 운동 에너지는 같고 운동량은 B가 C의 2배이므로, 속력은 B가 C의 $\\\\frac{1}{2}$배입니다(ㄷ 옳음).\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 11.76,
+          "finished_at": "2026-12-13T03:18:51.622Z"
+        }
+      ],
+      "original_group_id": "2027-p4-physics1"
+    },
+    "2027-p4-physics1--retry7-q08": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T03:18:38.574Z",
+          "question_ids": [
+            "2027-p4-physics1-q08"
+          ],
+          "user_retry": 7,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "dbdd2f0a9413fe364afbc80804cf937fe0bf290b5768345af0a31026e40fa04b",
+            "be7e884c61bf47917bb02d340ebe846ad211a7987c06faac6bde511a522149d2",
+            "4c5a026f3b77044b71b1d7cf716ac3eb556e8151ce7f73242659bfef42cc3167",
+            "0f5723c175288c6b73542a08844533ccadde5c16b6b0a265e6b9f76e4d743492"
+          ],
+          "usage": {
+            "input_tokens": 23448,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20711,
+            "output_tokens": 1919,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 20.598,
+          "thread_id": "dcf233af-1722-46f3-bfac-99e2ed48298b",
+          "status": "completed",
+          "estimated_cost_usd": 0.2039468,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-physics1-q08\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"I에서 A의 속도는 충돌 시간 $t_{0}$ 동안 $5v_{0}$에서 $2v_{0}$로 줄므로 $F_{B}=\\\\frac{3m_{A}v_{0}}{t_{0}}$입니다. II에서 마찰 구간을 지난 뒤의 속도를 $v'$이라 하면 $F_{C}=9f$에서 $v'-v_{0}=9(5v_{0}-v')$이므로 $v'=4.6v_{0}$이고, $F_{C}=\\\\frac{m_{A}(4.6v_{0}-v_{0})}{2t_{0}}=\\\\frac{1.8m_{A}v_{0}}{t_{0}}$입니다. 따라서 $\\\\frac{F_{B}}{F_{C}}=\\\\frac{3}{1.8}=\\\\frac{5}{3}$입니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 19.519,
+          "finished_at": "2026-12-13T03:18:59.172Z"
+        }
+      ],
+      "original_group_id": "2027-p4-physics1"
+    },
+    "2027-p4-physics1--retry7-q09": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T03:18:59.341Z",
+          "question_ids": [
+            "2027-p4-physics1-q09"
+          ],
+          "user_retry": 7,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "dbdd2f0a9413fe364afbc80804cf937fe0bf290b5768345af0a31026e40fa04b",
+            "be7e884c61bf47917bb02d340ebe846ad211a7987c06faac6bde511a522149d2",
+            "4c5a026f3b77044b71b1d7cf716ac3eb556e8151ce7f73242659bfef42cc3167",
+            "0f5723c175288c6b73542a08844533ccadde5c16b6b0a265e6b9f76e4d743492"
+          ],
+          "usage": {
+            "input_tokens": 23448,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20711,
+            "output_tokens": 12766,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 125.213,
+          "thread_id": "e185ff1a-6285-4959-b1fa-3287fccf7870",
+          "status": "completed",
+          "estimated_cost_usd": 0.4208088,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-physics1-q09\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"$t=0$일 때 R 왼쪽은 마루이고 파동은 $+x$ 방향으로 진행하므로, R은 먼저 올라갔다가 $\\\\frac{3}{4}T=1.5\\\\,\\\\mathrm{s}$일 때 처음 $-1\\\\,\\\\mathrm{m}$가 됩니다. 따라서 $T=2\\\\,\\\\mathrm{s}$이고 $\\\\lambda_{I}=1.5\\\\times 2=3\\\\,\\\\mathrm{m}$이므로 ㄱ은 옳습니다. $\\\\overline{PQ}=\\\\frac{\\\\lambda_{I}}{2}+\\\\frac{\\\\lambda_{II}}{2}=4\\\\,\\\\mathrm{m}$에서 $\\\\lambda_{II}=5\\\\,\\\\mathrm{m}$, $v_{II}=\\\\frac{5}{2}=2.5\\\\,\\\\mathrm{m/s}$이므로 ㄷ은 옳습니다. 그림을 $x=0$에서 마루로 읽으면 $x_{P}=\\\\frac{3}{4}\\\\lambda_{I}=2.25\\\\,\\\\mathrm{m}$, $x_{R}=2.25+4+2.5=8.75\\\\,\\\\mathrm{m}$이므로 ㄴ은 틀립니다(ㄴ의 판정은 그림을 이렇게 읽은 결과에 따름).\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 123.978,
+          "finished_at": "2026-12-13T03:21:04.554Z"
+        }
+      ],
+      "original_group_id": "2027-p4-physics1"
+    },
+    "2027-p4-physics1--retry7-q10": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T03:18:59.483Z",
+          "question_ids": [
+            "2027-p4-physics1-q10"
+          ],
+          "user_retry": 7,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "dbdd2f0a9413fe364afbc80804cf937fe0bf290b5768345af0a31026e40fa04b",
+            "be7e884c61bf47917bb02d340ebe846ad211a7987c06faac6bde511a522149d2",
+            "4c5a026f3b77044b71b1d7cf716ac3eb556e8151ce7f73242659bfef42cc3167",
+            "0f5723c175288c6b73542a08844533ccadde5c16b6b0a265e6b9f76e4d743492"
+          ],
+          "usage": {
+            "input_tokens": 23448,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20711,
+            "output_tokens": 1218,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 16.311,
+          "thread_id": "85244671-ce44-4682-861e-e8dc2a39df56",
+          "status": "completed",
+          "estimated_cost_usd": 0.1898683,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-physics1-q10\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"A와 B를 한 계로 보면 $N=(m_{A}+m)g=4mg$이므로 $m_{A}=3m$이고, ㄱ은 틀렸다. A가 평형을 이루려면 자기력은 위쪽 방향인 척력이어야 하므로 $2m_{A}g=m_{A}g+T$에서 $T=m_{A}g=3mg$이고, ㄴ은 옳다. A가 B에 작용하는 자기력은 $6mg$로 수평면이 B를 떠받치는 힘 $4mg$보다 크므로 ㄷ은 틀렸다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 15.022,
+          "finished_at": "2026-12-13T03:19:15.794Z"
+        }
+      ],
+      "original_group_id": "2027-p4-physics1"
+    },
+    "2027-p4-physics1--retry7-q11": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T03:21:04.860Z",
+          "question_ids": [
+            "2027-p4-physics1-q11"
+          ],
+          "user_retry": 7,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "dbdd2f0a9413fe364afbc80804cf937fe0bf290b5768345af0a31026e40fa04b",
+            "be7e884c61bf47917bb02d340ebe846ad211a7987c06faac6bde511a522149d2",
+            "4c5a026f3b77044b71b1d7cf716ac3eb556e8151ce7f73242659bfef42cc3167",
+            "0f5723c175288c6b73542a08844533ccadde5c16b6b0a265e6b9f76e4d743492"
+          ],
+          "usage": {
+            "input_tokens": 44892,
+            "cached_input_tokens": 1306,
+            "cache_write_input_tokens": 41500,
+            "output_tokens": 169389,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 1557.31,
+          "thread_id": "99e4f43c-ff3a-492a-b1ab-e68a98f20314",
+          "status": "completed",
+          "estimated_cost_usd": 3.719797399999999,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-physics1-q11\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"$\\\\lambda=8\\\\text{ cm}$, $v=2\\\\text{ cm/s}$이므로 $T=\\\\frac{8}{2}=4\\\\text{ s}$입니다. 그림을 마루와 골이 대칭으로 그려진 것으로 읽으면, P와 Q는 마루와 골이 만나 항상 상쇄 간섭이 일어나고, R는 골과 골이 만나 보강 간섭이 일어나므로 ㄴ은 틀립니다. $\\\\overline{PQ}$ 위에서 위상차는 $-3\\\\pi$에서 $3\\\\pi$까지 변하므로 위상차가 $0, \\\\pm 2\\\\pi$인 3곳에서 보강 간섭이 일어나고(ㄱ 옳음), $t=3\\\\text{ s}=\\\\frac{3}{4}T$일 때 R의 높이 $-2A\\\\cos\\\\frac{3\\\\pi}{2}=0$은 항상 0인 Q의 높이와 같습니다(ㄷ 옳음). 실선·점선 구분은 그림 해상도 때문에 확실하지 않아 대칭 배치를 가정했으며, 이 가정이 틀리면 답은 ⑤가 됩니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 1555.844,
+          "finished_at": "2026-12-13T03:47:02.170Z"
+        }
+      ],
+      "original_group_id": "2027-p4-physics1"
+    },
+    "2027-p4-physics1--retry7-q12": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T03:21:05.004Z",
+          "question_ids": [
+            "2027-p4-physics1-q12"
+          ],
+          "user_retry": 7,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "dbdd2f0a9413fe364afbc80804cf937fe0bf290b5768345af0a31026e40fa04b",
+            "be7e884c61bf47917bb02d340ebe846ad211a7987c06faac6bde511a522149d2",
+            "4c5a026f3b77044b71b1d7cf716ac3eb556e8151ce7f73242659bfef42cc3167",
+            "0f5723c175288c6b73542a08844533ccadde5c16b6b0a265e6b9f76e4d743492"
+          ],
+          "usage": {
+            "input_tokens": 23446,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20709,
+            "output_tokens": 1719,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 21.517,
+          "thread_id": "f76e03bb-ebf5-46a8-bd90-7becdb898c35",
+          "status": "completed",
+          "estimated_cost_usd": 0.1997553,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-physics1-q12\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"ㄱ은 틀렸습니다. A의 관성계에서는 움직이는 B의 시간이 A의 시간보다 느리게 갑니다. ㄴ은 맞습니다. B의 관성계에서 P, 광원, Q는 모두 $-x$ 방향으로 움직이므로, 빛이 P와 Q에 동시에 도달하려면 광원에서 P까지의 거리가 광원에서 Q까지의 거리보다 짧아야 합니다. 따라서 A의 관성계에서도 빛은 Q보다 P에 먼저 도달합니다. ㄷ은 틀렸습니다. $v_{2}>v_{1}$이므로 C의 관성계에서 길이 수축이 더 크게 일어나 P와 Q 사이의 거리가 더 짧습니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 20.394,
+          "finished_at": "2026-12-13T03:21:26.521Z"
+        }
+      ],
+      "original_group_id": "2027-p4-physics1"
+    },
+    "2027-p4-physics1--retry7-q13": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T03:47:02.705Z",
+          "question_ids": [
+            "2027-p4-physics1-q13"
+          ],
+          "user_retry": 7,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "dbdd2f0a9413fe364afbc80804cf937fe0bf290b5768345af0a31026e40fa04b",
+            "be7e884c61bf47917bb02d340ebe846ad211a7987c06faac6bde511a522149d2",
+            "4c5a026f3b77044b71b1d7cf716ac3eb556e8151ce7f73242659bfef42cc3167",
+            "0f5723c175288c6b73542a08844533ccadde5c16b6b0a265e6b9f76e4d743492"
+          ],
+          "usage": {
+            "input_tokens": 23447,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20710,
+            "output_tokens": 6541,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 59.9,
+          "thread_id": "e506d19a-0f1b-40e1-8ad3-bc6c0570a145",
+          "status": "completed",
+          "estimated_cost_usd": 0.2962033,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-physics1-q13\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"(가)에서 B와 C를 지날 때 수평 이동 거리의 합은 $d$입니다. $\\\\theta_3>\\\\theta_1$인 (나)에서 빛이 C까지 들어갔다면 왕복 수평 거리가 $2d$보다 커야 하므로, 빛은 B-C 경계면에서 전반사하고 B에서의 굴절각은 $45^{\\\\circ}$입니다(ㄱ 옳음). 전반사 조건 $n_A\\\\sin\\\\theta_3=n_B\\\\sin 45^{\\\\circ}\\\\ge n_C$에서 $n_A>n_C$이고(ㄴ 옳음), $n_A\\\\sin\\\\theta_1=n_D\\\\sin\\\\theta_2$와 $\\\\theta_1>\\\\theta_2$에서 $n_D>n_A>n_C$이므로 빛의 속력은 C에서가 D에서보다 큽니다(ㄷ 옳음).\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 58.379,
+          "finished_at": "2026-12-13T03:48:02.605Z"
+        }
+      ],
+      "original_group_id": "2027-p4-physics1"
+    },
+    "2027-p4-physics1--retry7-q14": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T03:47:02.841Z",
+          "question_ids": [
+            "2027-p4-physics1-q14"
+          ],
+          "user_retry": 7,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "dbdd2f0a9413fe364afbc80804cf937fe0bf290b5768345af0a31026e40fa04b",
+            "be7e884c61bf47917bb02d340ebe846ad211a7987c06faac6bde511a522149d2",
+            "4c5a026f3b77044b71b1d7cf716ac3eb556e8151ce7f73242659bfef42cc3167",
+            "0f5723c175288c6b73542a08844533ccadde5c16b6b0a265e6b9f76e4d743492"
+          ],
+          "usage": {
+            "input_tokens": 23448,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20711,
+            "output_tokens": 3670,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 34.969,
+          "thread_id": "1f2d7514-bc3f-435e-bcd0-6840f7d19e9b",
+          "status": "completed",
+          "estimated_cost_usd": 0.23896679999999998,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-physics1-q14\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"$t_{0}$ 동안 A가 $3d$를 이동하므로 $v_{A}=\\\\frac{3d}{t_{0}}$이고, A의 질량을 $2m$으로 두면 $p=\\\\frac{md}{t_{0}}$입니다. 충돌 후 B는 $\\\\frac{3d}{t_{0}}$로 움직여 $6t_{0}$에 $x=18d$에서 C와 만납니다. 따라서 C는 $+x$ 방향으로 $\\\\frac{2d}{t_{0}}$로 움직이고 질량은 $3m$입니다. 충돌 후 A의 속력은 $\\\\frac{3d}{2t_{0}}$, C의 운동량은 $9p-2p=7p$이므로 속력은 $\\\\frac{7d}{3t_{0}}$입니다. $t=9t_{0}$에서 A는 $3d+12d=15d$, C는 $18d+7d=25d$에 있으므로 둘 사이의 거리는 $10d$입니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 33.534,
+          "finished_at": "2026-12-13T03:47:37.810Z"
+        }
+      ],
+      "original_group_id": "2027-p4-physics1"
+    },
+    "2027-p4-physics1--retry7-q15": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T03:48:02.770Z",
+          "question_ids": [
+            "2027-p4-physics1-q15"
+          ],
+          "user_retry": 7,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "dbdd2f0a9413fe364afbc80804cf937fe0bf290b5768345af0a31026e40fa04b",
+            "be7e884c61bf47917bb02d340ebe846ad211a7987c06faac6bde511a522149d2",
+            "4c5a026f3b77044b71b1d7cf716ac3eb556e8151ce7f73242659bfef42cc3167",
+            "0f5723c175288c6b73542a08844533ccadde5c16b6b0a265e6b9f76e4d743492"
+          ],
+          "usage": {
+            "input_tokens": 23448,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20711,
+            "output_tokens": 80655,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 755.254,
+          "thread_id": "97cbf4a0-67e4-42f2-a119-fc15b16cef3c",
+          "status": "completed",
+          "estimated_cost_usd": 1.7786083000000004,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-physics1-q15\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"S2가 열려 있으면 D5에는 전류가 흐르지 않습니다. ㉠에서 S2를 열면 0개, 닫으면 3개가 켜지려면 D4·D5 사이 마디가 고전위여야 하고, 이때 전류는 D5→D1→D2로 흐릅니다. 따라서 D1은 아래에서 위로 순방향이고, 아래쪽 X는 p형입니다(ㄴ 옳음). 반대 극성인 ㉡에서 S2를 열면 D3, D1, D4가 켜져 ㉢은 3입니다(ㄷ 옳음). ㄱ은 그림의 전원 방향을 a 연결이 ㉡에 해당하는 것으로 읽어 틀린 것으로 판단했지만, 이미지에서 전원 기호의 극성이 잘 보이지 않아 ㄱ 판단의 확신도는 낮습니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 753.89,
+          "finished_at": "2026-12-13T04:00:38.024Z"
+        }
+      ],
+      "original_group_id": "2027-p4-physics1"
+    },
+    "2027-p4-physics1--retry7-q16": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T03:48:02.894Z",
+          "question_ids": [
+            "2027-p4-physics1-q16"
+          ],
+          "user_retry": 7,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "dbdd2f0a9413fe364afbc80804cf937fe0bf290b5768345af0a31026e40fa04b",
+            "be7e884c61bf47917bb02d340ebe846ad211a7987c06faac6bde511a522149d2",
+            "4c5a026f3b77044b71b1d7cf716ac3eb556e8151ce7f73242659bfef42cc3167",
+            "0f5723c175288c6b73542a08844533ccadde5c16b6b0a265e6b9f76e4d743492"
+          ],
+          "usage": {
+            "input_tokens": 23448,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20711,
+            "output_tokens": 19557,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 181.778,
+          "thread_id": "176e9822-6341-4cfc-a4bb-3a1756cdcbc3",
+          "status": "completed",
+          "estimated_cost_usd": 0.5565508,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-physics1-q16\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"종이면에서 나오는 방향을 +로 두면 $B_{I}=-B_{0}$입니다. 고리가 +x로 움직이고 p가 $x=d$에 있을 때 p의 전류가 $-y$이므로 $B_{III}+B_{I}>0$입니다. 또 +y 운동에서 $y=0$일 때 전류가 0이므로 $B_{III}+B_{IV}=0$이고, +x 운동에서 $x=3d$일 때 전류가 0이므로 $B_{II}+B_{IV}=B_{III}+B_{I}$입니다. 이를 연립하면 $B_{II}=5B_{0}$, $B_{III}=3B_{0}$, $B_{IV}=-3B_{0}$이고 $I_{0}=\\\\frac{2B_{0}dv}{R}$입니다. +y 운동에서 $y=2d$일 때 유도 기전력은 $(B_{I}+B_{II})dv=4B_{0}dv$이므로 ㉠은 $2I_{0}$입니다. 이때 나오는 방향의 자기 선속이 증가하므로 전류는 시계 방향으로 흐르고, p에서는 $-y$ 방향입니다. 따라서 ㄱ, ㄴ만 옳습니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 180.564,
+          "finished_at": "2026-12-13T03:51:04.672Z"
+        }
+      ],
+      "original_group_id": "2027-p4-physics1"
+    },
+    "2027-p4-physics1--retry7-q17": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T04:00:38.264Z",
+          "question_ids": [
+            "2027-p4-physics1-q17"
+          ],
+          "user_retry": 7,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "dbdd2f0a9413fe364afbc80804cf937fe0bf290b5768345af0a31026e40fa04b",
+            "be7e884c61bf47917bb02d340ebe846ad211a7987c06faac6bde511a522149d2",
+            "4c5a026f3b77044b71b1d7cf716ac3eb556e8151ce7f73242659bfef42cc3167",
+            "0f5723c175288c6b73542a08844533ccadde5c16b6b0a265e6b9f76e4d743492"
+          ],
+          "usage": {
+            "input_tokens": 23447,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20710,
+            "output_tokens": 7140,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 68.442,
+          "thread_id": "919c2fab-5d4c-4eaa-a6ba-cc8211ca8242",
+          "status": "completed",
+          "estimated_cost_usd": 0.3081833,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-physics1-q17\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"$t=\\\\frac{3}{2}t_{0}$일 때와 $t=\\\\frac{5}{2}t_{0}$일 때 B에 작용하는 알짜힘의 크기가 같으므로 $mg-mg\\\\sin\\\\theta=mg\\\\sin\\\\theta$에서 $\\\\sin\\\\theta=\\\\frac{1}{2}$입니다. $t_{0}$부터 $2t_{0}$까지는 $F=mg$이므로 B, C의 가속도는 $\\\\frac{g}{2}$, $M=2m$이고, 이 값으로 처음 구간의 가속도를 구하면 $\\\\frac{g}{4}$, $F=\\\\frac{3}{2}mg$가 되어 그래프와 일치합니다. $t=2t_{0}$일 때 속력은 $\\\\frac{3}{4}gt_{0}$이고, 이후 B는 $\\\\frac{g}{2}$로 감속하다가 $t=\\\\frac{7}{2}t_{0}$에 방향을 바꾸므로 $S_{B}=\\\\frac{1}{8}gt_{0}^{2}$, C는 가속도 $g$로 떨어지므로 $S_{C}=\\\\frac{9}{4}gt_{0}^{2}$이며, 따라서 $\\\\frac{S_{B}}{S_{C}}=\\\\frac{1}{18}$입니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 67.148,
+          "finished_at": "2026-12-13T04:01:46.706Z"
+        }
+      ],
+      "original_group_id": "2027-p4-physics1"
+    },
+    "2027-p4-physics1--retry7-q18": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T04:00:38.396Z",
+          "question_ids": [
+            "2027-p4-physics1-q18"
+          ],
+          "user_retry": 7,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "dbdd2f0a9413fe364afbc80804cf937fe0bf290b5768345af0a31026e40fa04b",
+            "be7e884c61bf47917bb02d340ebe846ad211a7987c06faac6bde511a522149d2",
+            "4c5a026f3b77044b71b1d7cf716ac3eb556e8151ce7f73242659bfef42cc3167",
+            "0f5723c175288c6b73542a08844533ccadde5c16b6b0a265e6b9f76e4d743492"
+          ],
+          "usage": {
+            "input_tokens": 23448,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20711,
+            "output_tokens": 6547,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 62.797,
+          "thread_id": "fbd5130e-60e1-443e-85a8-af3c6c26c75a",
+          "status": "completed",
+          "estimated_cost_usd": 0.29640930000000004,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-physics1-q18\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"점 $(0,d)$는 C 위에 있으므로, $x\\\\to 0$에서 발산하는 II가 $y=d$이고 I이 $y=0$입니다. C는 $3x-4y+4d=0$이므로 $y=0$ 위의 점까지 거리는 $\\\\frac{3x+4d}{5}$, $y=d$ 위의 점까지 거리는 $\\\\frac{3x}{5}$입니다. A, B, C의 부호를 포함한 $\\\\frac{kI}{d}$를 각각 $a, b, c$라 하면 $\\\\frac{a}{2}+b+\\\\frac{5c}{4}=-5B_{0}$, $\\\\frac{a}{2}+b+\\\\frac{c}{2}=4B_{0}$, $a+\\\\frac{b}{2}+\\\\frac{c}{3}=0$입니다. 이를 풀면 $c=-12B_{0}$, $a=-\\\\frac{4}{3}B_{0}$이므로 $I_{C}=\\\\frac{12}{4/3}I_{0}=9I_{0}$입니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 61.408,
+          "finished_at": "2026-12-13T04:01:41.193Z"
+        }
+      ],
+      "original_group_id": "2027-p4-physics1"
+    },
+    "2027-p4-physics1--retry7-q19": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T04:01:46.891Z",
+          "question_ids": [
+            "2027-p4-physics1-q19"
+          ],
+          "user_retry": 7,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "dbdd2f0a9413fe364afbc80804cf937fe0bf290b5768345af0a31026e40fa04b",
+            "be7e884c61bf47917bb02d340ebe846ad211a7987c06faac6bde511a522149d2",
+            "4c5a026f3b77044b71b1d7cf716ac3eb556e8151ce7f73242659bfef42cc3167",
+            "0f5723c175288c6b73542a08844533ccadde5c16b6b0a265e6b9f76e4d743492"
+          ],
+          "usage": {
+            "input_tokens": 23449,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20712,
+            "output_tokens": 4938,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 43.877,
+          "thread_id": "883ebf64-4427-4060-97c5-ee37ac0b17df",
+          "status": "completed",
+          "estimated_cost_usd": 0.2642373,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-physics1-q19\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"$k=d=1$, $q_B=1$로 두면 $F_0=q_A-\\\\frac{q_C}{4}=q_A\\\\left(\\\\frac{1}{9}+q_C\\\\right)$이고, $|q_C|>1$이므로 $q_C=-c\\\\ (c>1)$, $q_A=-\\\\frac{9c}{32+36c}$이다. 따라서 $|q_A|<\\\\frac{1}{4}<|q_B|$이므로 ㄱ은 옳다. 알짜힘의 합이 $0$이라는 관계를 쓰면 (가)에서 C가 받는 힘은 $-\\\\frac{8c(c+1)}{32+36c}$로 $-x$방향이어서 ㄴ도 옳다. 그러나 (나)에서 B가 받는 힘은 $\\\\frac{9c(c+1)}{32+36c}>F_0=\\\\frac{c(9c-1)}{32+36c}$이므로 ㄷ은 틀리다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 42.585,
+          "finished_at": "2026-12-13T04:02:30.768Z"
+        }
+      ],
+      "original_group_id": "2027-p4-physics1"
+    },
+    "2027-p4-physics1--retry7-q20": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T04:01:47.027Z",
+          "question_ids": [
+            "2027-p4-physics1-q20"
+          ],
+          "user_retry": 7,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "dbdd2f0a9413fe364afbc80804cf937fe0bf290b5768345af0a31026e40fa04b",
+            "be7e884c61bf47917bb02d340ebe846ad211a7987c06faac6bde511a522149d2",
+            "4c5a026f3b77044b71b1d7cf716ac3eb556e8151ce7f73242659bfef42cc3167",
+            "0f5723c175288c6b73542a08844533ccadde5c16b6b0a265e6b9f76e4d743492"
+          ],
+          "usage": {
+            "input_tokens": 23448,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20711,
+            "output_tokens": 2887,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 27.183,
+          "thread_id": "81411290-474e-4443-8c49-dfc58ccad395",
+          "status": "completed",
+          "estimated_cost_usd": 0.2231313,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-physics1-q20\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"$t_{st}=T$, $t_{rs}=\\\\frac{T}{2}$이고 B의 가속도 크기가 $\\\\frac{gh}{l}$이므로 $v_s^{2}=\\\\frac{8}{5}gh$, $v_r^{2}=\\\\frac{18}{5}gh$입니다. 충돌 직후 B의 속력 제곱은 $v_{B}^{2}=4v_s^{2}=\\\\frac{32}{5}gh$이므로 $H_r=\\\\frac{7}{5}h$입니다. 운동량 보존 $4mv_A=5mv_B$에서 $v_A^{2}=10gh$이고, A는 가속도 $\\\\frac{gh}{2l}$로 시간 $T$ 동안 $2l$을 이동하므로 $v_q^{2}=\\\\frac{18}{5}gh$, $H_q=\\\\frac{16}{5}h$입니다. 따라서 q와 r의 높이차는 $\\\\frac{16}{5}h-\\\\frac{7}{5}h=\\\\frac{9}{5}h$입니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 26.115,
+          "finished_at": "2026-12-13T04:02:14.210Z"
+        }
+      ],
+      "original_group_id": "2027-p4-physics1"
+    },
+    "2027-p4-earth_science1--retry8-q01": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T04:02:31.502Z",
+          "question_ids": [
+            "2027-p4-earth_science1-q01"
+          ],
+          "user_retry": 8,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "1537301fa150cf71fa4fd4329353a500eb4cd08f58ff85d63521d58c068de88e",
+            "a33b015912b284a40ac9fd1d41ddff25aedcfbfef0f89c0abbaaa1260dcc3a8a",
+            "87e8af96f8b495480b4b30c353a38bfe6989343fe1fca9c52f51280636a14b2f",
+            "a163a4969ed9143c01e35b191d925db79e68c6226056a7eb1948c7be149c9284"
+          ],
+          "usage": {
+            "input_tokens": 23455,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20714,
+            "output_tokens": 1087,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 15.667,
+          "thread_id": "c07f7535-4ee2-4de9-9ce3-6455c6b23e08",
+          "status": "completed",
+          "estimated_cost_usd": 0.1872922,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-earth_science1-q01\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"(가)는 각 층 아래쪽에 굵은 입자가 있고 위로 갈수록 입자가 작아지므로 점이층리이고, (나)는 비스듬한 층리이므로 사층리, (다)는 다각형으로 갈라진 틈이므로 건열입니다. 사층리는 주로 사암층에서 나타나므로 ㄴ도 옳습니다. 건열은 물이 얕은 곳이 공기 중에 드러나 마르면서 생기므로 ㄷ은 틀립니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 14.263,
+          "finished_at": "2026-12-13T04:02:47.169Z"
+        }
+      ],
+      "original_group_id": "2027-p4-earth_science1"
+    },
+    "2027-p4-earth_science1--retry8-q02": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T04:02:31.642Z",
+          "question_ids": [
+            "2027-p4-earth_science1-q02"
+          ],
+          "user_retry": 8,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "1537301fa150cf71fa4fd4329353a500eb4cd08f58ff85d63521d58c068de88e",
+            "a33b015912b284a40ac9fd1d41ddff25aedcfbfef0f89c0abbaaa1260dcc3a8a",
+            "87e8af96f8b495480b4b30c353a38bfe6989343fe1fca9c52f51280636a14b2f",
+            "a163a4969ed9143c01e35b191d925db79e68c6226056a7eb1948c7be149c9284"
+          ],
+          "usage": {
+            "input_tokens": 23456,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20715,
+            "output_tokens": 944,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 12.973,
+          "thread_id": "512b4e87-006c-4eb2-ac60-f42e430ab056",
+          "status": "completed",
+          "estimated_cost_usd": 0.1844402,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-earth_science1-q02\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"A는 아시아 대륙 아래에서 섭입한 판 물질이 가라앉는 곳이므로 차가운 플룸이고, B는 태평양 아래에서 위로 솟아올라 화산을 만드는 뜨거운 플룸입니다. 열점 화산 활동은 뜨거운 플룸 B로 설명할 수 있어 ㄴ만 옳습니다. 뜨거운 플룸은 외핵과 내핵의 경계가 아니라 맨틀과 외핵의 경계 부근에서 생성되므로 ㄷ은 틀립니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 11.694,
+          "finished_at": "2026-12-13T04:02:44.615Z"
+        }
+      ],
+      "original_group_id": "2027-p4-earth_science1"
+    },
+    "2027-p4-earth_science1--retry8-q03": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T04:02:47.337Z",
+          "question_ids": [
+            "2027-p4-earth_science1-q03"
+          ],
+          "user_retry": 8,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "1537301fa150cf71fa4fd4329353a500eb4cd08f58ff85d63521d58c068de88e",
+            "a33b015912b284a40ac9fd1d41ddff25aedcfbfef0f89c0abbaaa1260dcc3a8a",
+            "87e8af96f8b495480b4b30c353a38bfe6989343fe1fca9c52f51280636a14b2f",
+            "a163a4969ed9143c01e35b191d925db79e68c6226056a7eb1948c7be149c9284"
+          ],
+          "usage": {
+            "input_tokens": 23457,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20716,
+            "output_tokens": 12145,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 115.478,
+          "thread_id": "17416399-f149-4b30-b323-bd524b737a10",
+          "status": "completed",
+          "estimated_cost_usd": 0.4084682,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-earth_science1-q03\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"ㄱ: 8월 A의 염분은 약 31.8 psu로 B의 약 32.5 psu보다 낮으므로 옳습니다. ㄴ: 8월 수온에서 2월 수온을 뺀 값은 A가 약 25−4=21℃, B가 약 25−11=14℃로 A가 더 크므로 옳습니다. ㄷ: 2월 B는 약 34.3 psu, 11℃로 A(약 32.2 psu, 4℃)보다 밀도가 큰 쪽의 등밀도선 영역(그림의 오른쪽 아래)에 있으므로 A의 밀도가 더 작아 옳습니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 114.066,
+          "finished_at": "2026-12-13T04:04:42.815Z"
+        }
+      ],
+      "original_group_id": "2027-p4-earth_science1"
+    },
+    "2027-p4-earth_science1--retry8-q04": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T04:02:47.490Z",
+          "question_ids": [
+            "2027-p4-earth_science1-q04"
+          ],
+          "user_retry": 8,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "1537301fa150cf71fa4fd4329353a500eb4cd08f58ff85d63521d58c068de88e",
+            "a33b015912b284a40ac9fd1d41ddff25aedcfbfef0f89c0abbaaa1260dcc3a8a",
+            "87e8af96f8b495480b4b30c353a38bfe6989343fe1fca9c52f51280636a14b2f",
+            "a163a4969ed9143c01e35b191d925db79e68c6226056a7eb1948c7be149c9284"
+          ],
+          "usage": {
+            "input_tokens": 23456,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20715,
+            "output_tokens": 3553,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 35.326,
+          "thread_id": "85e274f9-6ead-4357-9016-6f1db566707c",
+          "status": "completed",
+          "estimated_cost_usd": 0.2335977,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-earth_science1-q04\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"ㄱ: 한랭 전선 부근에는 적운형 구름(㉠), 온난 전선 부근에는 층운형 구름(㉡)이 생기므로 옳습니다. ㄴ: 투명 용지를 동쪽으로 옮기는 ㉢은 편서풍을 따라 온대 저기압이 이동하는 과정을 나타내므로 옳습니다. ㄷ: A는 저기압 중심의 남쪽에 있어 두 전선이 차례로 지나가며, 풍향이 남동풍 → 남서풍 → 북서풍으로 시계 방향으로 바뀌므로 옳습니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 34.21,
+          "finished_at": "2026-12-13T04:03:22.816Z"
+        }
+      ],
+      "original_group_id": "2027-p4-earth_science1"
+    },
+    "2027-p4-earth_science1--retry8-q05": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T04:04:42.985Z",
+          "question_ids": [
+            "2027-p4-earth_science1-q05"
+          ],
+          "user_retry": 8,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "1537301fa150cf71fa4fd4329353a500eb4cd08f58ff85d63521d58c068de88e",
+            "a33b015912b284a40ac9fd1d41ddff25aedcfbfef0f89c0abbaaa1260dcc3a8a",
+            "87e8af96f8b495480b4b30c353a38bfe6989343fe1fca9c52f51280636a14b2f",
+            "a163a4969ed9143c01e35b191d925db79e68c6226056a7eb1948c7be149c9284"
+          ],
+          "usage": {
+            "input_tokens": 23455,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20714,
+            "output_tokens": 1016,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 16.843,
+          "thread_id": "40026531-9d56-445e-b43c-38f100c797c7",
+          "status": "completed",
+          "estimated_cost_usd": 0.1858722,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-earth_science1-q05\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"(가)는 전체 질량에 대한 성간 물질의 비율이 작으므로 타원 은하이고, (나)는 불규칙 은하입니다. 따라서 ㄱ은 옳습니다. 주계열성의 평균 나이는 타원 은하가 더 많은데 P는 (나)가 더 크므로 ㄴ은 틀립니다. 표면 온도가 10000 K 이상인 젊고 뜨거운 주계열성의 비율은 불규칙 은하인 (나)가 더 높으므로 ㄷ도 틀립니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 15.585,
+          "finished_at": "2026-12-13T04:04:59.828Z"
+        }
+      ],
+      "original_group_id": "2027-p4-earth_science1"
+    },
+    "2027-p4-earth_science1--retry8-q06": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T04:04:43.132Z",
+          "question_ids": [
+            "2027-p4-earth_science1-q06"
+          ],
+          "user_retry": 8,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "1537301fa150cf71fa4fd4329353a500eb4cd08f58ff85d63521d58c068de88e",
+            "a33b015912b284a40ac9fd1d41ddff25aedcfbfef0f89c0abbaaa1260dcc3a8a",
+            "87e8af96f8b495480b4b30c353a38bfe6989343fe1fca9c52f51280636a14b2f",
+            "a163a4969ed9143c01e35b191d925db79e68c6226056a7eb1948c7be149c9284"
+          ],
+          "usage": {
+            "input_tokens": 23455,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20714,
+            "output_tokens": 22292,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 217.335,
+          "thread_id": "85238f02-ecb6-45ca-846a-f63ea7afb5a6",
+          "status": "completed",
+          "estimated_cost_usd": 0.6113922,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-earth_science1-q06\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"㉠은 해양 지각 연령이 증가하다가 대륙 지각과 만나는 섭입대이므로 안산암질 마그마가 생성되고, 이 마그마가 지하에서 굳으면 섬록암이 될 수 있다(ㄱ 옳음). ㉡은 연령이 0이고 양쪽으로 갈수록 증가하는 해령이므로 압력 감소로 맨틀 물질이 녹는다(ㄴ 옳음). 얕은 곳에서 온도가 높은 ⓑ는 해령 ㉡의 지하 온도 분포이므로 ㄷ은 틀리다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 216.206,
+          "finished_at": "2026-12-13T04:08:20.467Z"
+        }
+      ],
+      "original_group_id": "2027-p4-earth_science1"
+    },
+    "2027-p4-earth_science1--retry8-q07": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T04:08:20.625Z",
+          "question_ids": [
+            "2027-p4-earth_science1-q07"
+          ],
+          "user_retry": 8,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "1537301fa150cf71fa4fd4329353a500eb4cd08f58ff85d63521d58c068de88e",
+            "a33b015912b284a40ac9fd1d41ddff25aedcfbfef0f89c0abbaaa1260dcc3a8a",
+            "87e8af96f8b495480b4b30c353a38bfe6989343fe1fca9c52f51280636a14b2f",
+            "a163a4969ed9143c01e35b191d925db79e68c6226056a7eb1948c7be149c9284"
+          ],
+          "usage": {
+            "input_tokens": 23456,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20715,
+            "output_tokens": 15150,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 152.45,
+          "thread_id": "67bb41bd-1084-49a8-9b78-ecc3b401ace0",
+          "status": "completed",
+          "estimated_cost_usd": 0.46856020000000004,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-earth_science1-q07\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"ㄱ은 틀리다. 태풍은 북상하면서 육지를 지나 약해지므로, 소멸 직전인 t5의 중심 기압이 t3보다 높다. ㄴ은 맞다. 관측소 A는 태풍 진행 경로의 오른쪽에 있으므로 위험 반원에 놓인다. ㄷ은 이미지 판독에 기댄 판단이라 덜 확실하지만, 적외 영상에서 ㉠이 ㉡보다 어둡게 보이므로 구름 최상부 온도는 ㉠이 더 높다고 보았다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 151.036,
+          "finished_at": "2026-12-13T04:10:53.075Z"
+        }
+      ],
+      "original_group_id": "2027-p4-earth_science1"
+    },
+    "2027-p4-earth_science1--retry8-q08": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T04:08:20.762Z",
+          "question_ids": [
+            "2027-p4-earth_science1-q08"
+          ],
+          "user_retry": 8,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "1537301fa150cf71fa4fd4329353a500eb4cd08f58ff85d63521d58c068de88e",
+            "a33b015912b284a40ac9fd1d41ddff25aedcfbfef0f89c0abbaaa1260dcc3a8a",
+            "87e8af96f8b495480b4b30c353a38bfe6989343fe1fca9c52f51280636a14b2f",
+            "a163a4969ed9143c01e35b191d925db79e68c6226056a7eb1948c7be149c9284"
+          ],
+          "usage": {
+            "input_tokens": 23456,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20715,
+            "output_tokens": 1904,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 22.23,
+          "thread_id": "97ec26bb-ece2-4707-b0c1-c3cb75ad5657",
+          "status": "completed",
+          "estimated_cost_usd": 0.2036402,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-earth_science1-q08\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"$S=\\\\frac{L}{4\\\\pi r^{2}}$에서 같은 시기에 $S$가 ㉠이 ㉡보다 작으므로 공전 궤도 반지름은 ㉠이 더 큽니다(ㄱ 옳음). ㉠의 궤도 반지름은 그대로인데 $S$가 $0.51$에서 $0.82$로 늘었으므로 X의 광도는 $T_{1}$보다 $T_{2}$에 큽니다. 따라서 생명 가능 지대는 $T_{2}$에 더 넓고 바깥쪽으로 이동합니다(ㄴ 틀림). 안쪽 경계도 $T_{2}$에 ㉠ 쪽으로 다가오므로, ㉠에서 안쪽 경계까지의 거리는 $T_{1}$이 더 멉니다(ㄷ 틀림).\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 21.162,
+          "finished_at": "2026-12-13T04:08:42.992Z"
+        }
+      ],
+      "original_group_id": "2027-p4-earth_science1"
+    },
+    "2027-p4-earth_science1--retry8-q09": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T04:10:53.239Z",
+          "question_ids": [
+            "2027-p4-earth_science1-q09"
+          ],
+          "user_retry": 8,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "1537301fa150cf71fa4fd4329353a500eb4cd08f58ff85d63521d58c068de88e",
+            "a33b015912b284a40ac9fd1d41ddff25aedcfbfef0f89c0abbaaa1260dcc3a8a",
+            "87e8af96f8b495480b4b30c353a38bfe6989343fe1fca9c52f51280636a14b2f",
+            "a163a4969ed9143c01e35b191d925db79e68c6226056a7eb1948c7be149c9284"
+          ],
+          "usage": {
+            "input_tokens": 23455,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20714,
+            "output_tokens": 58630,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 561.299,
+          "thread_id": "c63df010-47d4-4336-ad6a-74b80d235860",
+          "status": "completed",
+          "estimated_cost_usd": 1.3380937000000002,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-earth_science1-q09\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"㉠은 해령에서 약 150 km(나이 약 500만 년), ㉡은 약 50 km(나이 약 170만 년) 떨어져 있습니다. ㉠이 더 오래된 지각이므로 퇴적물이 더 두껍고(ㄱ 옳음), 판 B는 해령에서 3 cm/년으로 생성됩니다. 6 cm/년은 두 판이 서로 멀어지는 속도입니다(ㄴ 틀림). (나)에서 500만 년 전은 현재(0년)와 같은 검은색, 즉 정자극기로 읽었으므로 ㄷ은 틀렸다고 판단했습니다. 다만 이 지점이 줄무늬 경계에 가까워 판독이 불확실합니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 559.9,
+          "finished_at": "2026-12-13T04:20:14.538Z"
+        }
+      ],
+      "original_group_id": "2027-p4-earth_science1"
+    },
+    "2027-p4-earth_science1--retry8-q10": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T04:10:53.382Z",
+          "question_ids": [
+            "2027-p4-earth_science1-q10"
+          ],
+          "user_retry": 8,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "1537301fa150cf71fa4fd4329353a500eb4cd08f58ff85d63521d58c068de88e",
+            "a33b015912b284a40ac9fd1d41ddff25aedcfbfef0f89c0abbaaa1260dcc3a8a",
+            "87e8af96f8b495480b4b30c353a38bfe6989343fe1fca9c52f51280636a14b2f",
+            "a163a4969ed9143c01e35b191d925db79e68c6226056a7eb1948c7be149c9284"
+          ],
+          "usage": {
+            "input_tokens": 23456,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20715,
+            "output_tokens": 1519,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 17.977,
+          "thread_id": "2f1a0bac-730e-47d4-bf62-3349925bc91c",
+          "status": "completed",
+          "estimated_cost_usd": 0.1959402,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-earth_science1-q10\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"사건을 시간 순서로 놓으면 최초의 삼엽충 출현(캄브리아기), 방추충 멸종(페름기 말), 대서양 확장 시작(중생대, 약 2억 년 전), 히말라야산맥 형성 시작(신생대) 순입니다. 따라서 ㉢은 (가)이고, B 기간(트라이아스기 무렵)의 지층에서는 겉씨식물 화석이 발견되므로 ㄱ과 ㄴ이 옳습니다. ㄷ은 틀립니다. A 기간(약 2.7억 년 이상)이 C 기간(약 1.5억 년)보다 길기 때문입니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 16.87,
+          "finished_at": "2026-12-13T04:11:11.359Z"
+        }
+      ],
+      "original_group_id": "2027-p4-earth_science1"
+    },
+    "2027-p4-earth_science1--retry8-q11": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T04:20:14.762Z",
+          "question_ids": [
+            "2027-p4-earth_science1-q11"
+          ],
+          "user_retry": 8,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "1537301fa150cf71fa4fd4329353a500eb4cd08f58ff85d63521d58c068de88e",
+            "a33b015912b284a40ac9fd1d41ddff25aedcfbfef0f89c0abbaaa1260dcc3a8a",
+            "87e8af96f8b495480b4b30c353a38bfe6989343fe1fca9c52f51280636a14b2f",
+            "a163a4969ed9143c01e35b191d925db79e68c6226056a7eb1948c7be149c9284"
+          ],
+          "usage": {
+            "input_tokens": 49688,
+            "cached_input_tokens": 22021,
+            "cache_write_input_tokens": 25577,
+            "output_tokens": 5280,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 52.73,
+          "thread_id": "450f3197-81f5-4ba0-a1ca-29c0775da7a2",
+          "status": "completed",
+          "estimated_cost_usd": 0.31424030000000003,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-earth_science1-q11\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"(가)는 주계열 단계에 더 오래 머물므로 질량이 태양의 1배이고 (나)는 5배입니다. 두 별의 차이가 큰 B(절대 등급 차 $7.1$, 표면 온도 차 $12000\\\\,\\\\mathrm{K}$)가 주계열 단계이고 A는 거성 단계입니다. 헬륨 연소 직전인 A의 중심핵 온도는 주계열인 B보다 높아 ㄱ은 옳습니다. 주계열 단계에서 (가)는 바깥층에서, (나)는 중심핵에서 대류가 일어나므로 깊이 비는 (나)가 더 커 ㄴ은 틀립니다. 두 별 모두 A에서 더 밝아지므로 (가)의 등급 변화 폭은 (나)보다 $7.1\\\\pm0.5$만큼 커서 ㄷ은 옳습니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 51.439,
+          "finished_at": "2026-12-13T04:21:07.492Z"
+        }
+      ],
+      "original_group_id": "2027-p4-earth_science1"
+    },
+    "2027-p4-earth_science1--retry8-q12": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T04:20:14.938Z",
+          "question_ids": [
+            "2027-p4-earth_science1-q12"
+          ],
+          "user_retry": 8,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "1537301fa150cf71fa4fd4329353a500eb4cd08f58ff85d63521d58c068de88e",
+            "a33b015912b284a40ac9fd1d41ddff25aedcfbfef0f89c0abbaaa1260dcc3a8a",
+            "87e8af96f8b495480b4b30c353a38bfe6989343fe1fca9c52f51280636a14b2f",
+            "a163a4969ed9143c01e35b191d925db79e68c6226056a7eb1948c7be149c9284"
+          ],
+          "usage": {
+            "input_tokens": 23456,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20715,
+            "output_tokens": 3561,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 37.663,
+          "thread_id": "ec0ccfca-d9d3-4fa7-8288-100c8276611b",
+          "status": "completed",
+          "estimated_cost_usd": 0.2367802,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-earth_science1-q12\",\"decision\":\"answered\",\"answer\":4,\"explanation\":\"(가)에서 B 시기의 (서태평양 − 동태평양) 20℃ 등수온선 깊이 편차 차가 크게 음(−)이므로 B는 엘니뇨이고, A는 라니냐입니다. (나)는 적도 부근에 서풍 편차(+)가 나타나 무역풍이 약해진 엘니뇨 시기이므로 B에 해당하며, ㄱ은 틀립니다. 라니냐(A)일 때는 서태평양 기압이 낮고 동태평양 기압이 높아 기압비가 작고, 서태평양 해수면이 높아져 해수면 높이 편차 차가 크므로 ㄴ과 ㄷ이 옳습니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 36.553,
+          "finished_at": "2026-12-13T04:20:52.601Z"
+        }
+      ],
+      "original_group_id": "2027-p4-earth_science1"
+    },
+    "2027-p4-earth_science1--retry8-q13": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T04:21:07.687Z",
+          "question_ids": [
+            "2027-p4-earth_science1-q13"
+          ],
+          "user_retry": 8,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "1537301fa150cf71fa4fd4329353a500eb4cd08f58ff85d63521d58c068de88e",
+            "a33b015912b284a40ac9fd1d41ddff25aedcfbfef0f89c0abbaaa1260dcc3a8a",
+            "87e8af96f8b495480b4b30c353a38bfe6989343fe1fca9c52f51280636a14b2f",
+            "a163a4969ed9143c01e35b191d925db79e68c6226056a7eb1948c7be149c9284"
+          ],
+          "usage": {
+            "input_tokens": 23457,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20716,
+            "output_tokens": 11786,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 114.492,
+          "thread_id": "b6300320-c3c1-47d4-9e98-f8dfb302e8c7",
+          "status": "completed",
+          "estimated_cost_usd": 0.4012882,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-earth_science1-q13\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"ㄱ: $45^{\\\\circ}\\\\mathrm{N}$에서 1월은 약 $6\\\\times10^{15}\\\\,\\\\mathrm{W}$, 7월은 약 $2\\\\times10^{15}\\\\,\\\\mathrm{W}$이므로 1월이 더 많습니다. ㄴ: 위쪽(양의 값 영역)이 북반구이므로 A는 약 $30^{\\\\circ}\\\\mathrm{N}$이고, 쿠로시오 해류는 북태평양 서쪽의 이 위도대에서 흐릅니다. ㄷ: B는 적도 부근으로, 무역풍에 의한 에크만 수송으로 표층 해수가 발산하므로 ㄱ, ㄴ, ㄷ 모두 옳습니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 113.071,
+          "finished_at": "2026-12-13T04:23:02.179Z"
+        }
+      ],
+      "original_group_id": "2027-p4-earth_science1"
+    },
+    "2027-p4-earth_science1--retry8-q14": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T04:21:07.829Z",
+          "question_ids": [
+            "2027-p4-earth_science1-q14"
+          ],
+          "user_retry": 8,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "1537301fa150cf71fa4fd4329353a500eb4cd08f58ff85d63521d58c068de88e",
+            "a33b015912b284a40ac9fd1d41ddff25aedcfbfef0f89c0abbaaa1260dcc3a8a",
+            "87e8af96f8b495480b4b30c353a38bfe6989343fe1fca9c52f51280636a14b2f",
+            "a163a4969ed9143c01e35b191d925db79e68c6226056a7eb1948c7be149c9284"
+          ],
+          "usage": {
+            "input_tokens": 23455,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20714,
+            "output_tokens": 4382,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 44.116,
+          "thread_id": "3224ab3e-215e-42cc-9e48-67a482cbf8f5",
+          "status": "completed",
+          "estimated_cost_usd": 0.2531922,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-earth_science1-q14\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"A에서 본 B의 후퇴 속도는 $3\\\\times10^{5}\\\\times\\\\frac{21}{600}=10500$ km/s이므로 ㄱ은 틀리고, 허블 상수는 $H=\\\\frac{10500}{150}=70$ km/s/Mpc입니다. B에서 본 C는 실제 관측 파장이 $615$ nm이고 허블 법칙 예상 파장은 $614$ nm입니다. 따라서 허블 법칙에 따른 속도는 $7000$ km/s, 거리는 $\\\\frac{7000}{70}=100$ Mpc로 105 Mpc보다 가까워 ㄴ은 옳습니다. C에서 본 A의 후퇴 속도는 $10500+7500=18000$ km/s이므로 흡수선은 $600\\\\times(1+0.06)=636$ nm로 관측되어 ㄷ은 틀립니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 42.999,
+          "finished_at": "2026-12-13T04:21:51.945Z"
+        }
+      ],
+      "original_group_id": "2027-p4-earth_science1"
+    },
+    "2027-p4-earth_science1--retry8-q15": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T04:23:02.379Z",
+          "question_ids": [
+            "2027-p4-earth_science1-q15"
+          ],
+          "user_retry": 8,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "1537301fa150cf71fa4fd4329353a500eb4cd08f58ff85d63521d58c068de88e",
+            "a33b015912b284a40ac9fd1d41ddff25aedcfbfef0f89c0abbaaa1260dcc3a8a",
+            "87e8af96f8b495480b4b30c353a38bfe6989343fe1fca9c52f51280636a14b2f",
+            "a163a4969ed9143c01e35b191d925db79e68c6226056a7eb1948c7be149c9284"
+          ],
+          "usage": {
+            "input_tokens": 23455,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20714,
+            "output_tokens": 26152,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 245.085,
+          "thread_id": "3da877de-c269-441f-bcd2-1a46a1671abe",
+          "status": "completed",
+          "estimated_cost_usd": 0.6885922,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-earth_science1-q15\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"ㄱ은 틀렸습니다. 이심률은 변하지 않으므로 근일점·원일점 거리가 같고, 두 시기의 복사 에너지양 차이도 같습니다. ㄴ은 맞습니다. (나)는 남·북반구 모두 여름 고위도에서 편차가 음(-), 겨울에서 양(+)이므로, 경사 방향은 현재와 같고 경사각만 현재보다 작은 B 시기의 자료입니다. ㄷ은 틀렸습니다. 세차 운동이 공전 방향과 반대이므로, 현재보다 약 1/4 주기 앞선 C 시기에는 근일점에서 북반구가 가을입니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 243.644,
+          "finished_at": "2026-12-13T04:27:07.464Z"
+        }
+      ],
+      "original_group_id": "2027-p4-earth_science1"
+    },
+    "2027-p4-earth_science1--retry8-q16": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T04:23:02.540Z",
+          "question_ids": [
+            "2027-p4-earth_science1-q16"
+          ],
+          "user_retry": 8,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "1537301fa150cf71fa4fd4329353a500eb4cd08f58ff85d63521d58c068de88e",
+            "a33b015912b284a40ac9fd1d41ddff25aedcfbfef0f89c0abbaaa1260dcc3a8a",
+            "87e8af96f8b495480b4b30c353a38bfe6989343fe1fca9c52f51280636a14b2f",
+            "a163a4969ed9143c01e35b191d925db79e68c6226056a7eb1948c7be149c9284"
+          ],
+          "usage": {
+            "input_tokens": 23456,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20715,
+            "output_tokens": 38846,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 356.493,
+          "thread_id": "3aebb2b2-8d1a-453b-9c8e-d4824a47962d",
+          "status": "completed",
+          "estimated_cost_usd": 0.9424802,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-earth_science1-q16\",\"decision\":\"answered\",\"answer\":3,\"explanation\":\"고지자기극이 화산섬의 반대쪽 경도에 있으므로 화산섬은 북쪽으로 이동했습니다. 따라서 P는 60 Ma 화산섬의 현재 위치보다 저위도에 있습니다(ㄱ 옳음). 그림에서 읽은 값은 40 Ma 극 약 $75^{\\\\circ}$N, 60 Ma 극 약 $60^{\\\\circ}$N입니다. 그러면 60~40 Ma에는 $20$ Myr 동안 $15^{\\\\circ}$, 40~0 Ma에는 $40$ Myr 동안 $15^{\\\\circ}$ 이동해 앞 시기가 더 빠르므로 ㄴ도 옳습니다. 40 Ma 화산섬의 현재 위치를 약 $45^{\\\\circ}$N으로 읽으면 P의 위도는 $45^{\\\\circ}-15^{\\\\circ}=30^{\\\\circ}$이고, 이때 복각은 약 $49^{\\\\circ}$로 $60^{\\\\circ}$보다 작아 ㄷ은 틀립니다. 이 판단은 그림에서 위치를 눈으로 읽은 값에 따른 것입니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 355.218,
+          "finished_at": "2026-12-13T04:28:59.033Z"
+        }
+      ],
+      "original_group_id": "2027-p4-earth_science1"
+    },
+    "2027-p4-earth_science1--retry8-q17": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T04:28:59.199Z",
+          "question_ids": [
+            "2027-p4-earth_science1-q17"
+          ],
+          "user_retry": 8,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "1537301fa150cf71fa4fd4329353a500eb4cd08f58ff85d63521d58c068de88e",
+            "a33b015912b284a40ac9fd1d41ddff25aedcfbfef0f89c0abbaaa1260dcc3a8a",
+            "87e8af96f8b495480b4b30c353a38bfe6989343fe1fca9c52f51280636a14b2f",
+            "a163a4969ed9143c01e35b191d925db79e68c6226056a7eb1948c7be149c9284"
+          ],
+          "usage": {
+            "input_tokens": 23457,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20716,
+            "output_tokens": 4522,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 48.769,
+          "thread_id": "a32b5a72-f096-4048-806d-9a6c761f663e",
+          "status": "completed",
+          "estimated_cost_usd": 0.25600819999999996,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-earth_science1-q17\",\"decision\":\"answered\",\"answer\":5,\"explanation\":\"4억 년 후 X는 처음 양의 $\\\\frac{1}{16}$이 남으므로 반감기가 1억 년이고, Y는 $\\\\frac{1}{25}$이 남으므로 2억 년 뒤에 20%가 남습니다. Y의 반감기는 약 0.86억 년이어서 X와의 차가 약 0.14억 년이므로 ㄱ은 틀립니다. P는 2억 년, Q는 1억 년 전에 생성되었고 P는 부정합 아래에 있으며 Q는 A를 관입하므로 A는 1억~2억 년 전, 즉 중생대에 생성되어 ㄴ이 옳습니다. 1억 년 뒤 P의 X는 $\\\\frac{1}{8}$, Q의 Y는 $\\\\frac{1}{5}$이 남아 비가 $\\\\frac{5}{8}=0.625>0.5$이므로 ㄷ도 옳습니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 47.526,
+          "finished_at": "2026-12-13T04:29:47.968Z"
+        }
+      ],
+      "original_group_id": "2027-p4-earth_science1"
+    },
+    "2027-p4-earth_science1--retry8-q18": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T04:28:59.341Z",
+          "question_ids": [
+            "2027-p4-earth_science1-q18"
+          ],
+          "user_retry": 8,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "1537301fa150cf71fa4fd4329353a500eb4cd08f58ff85d63521d58c068de88e",
+            "a33b015912b284a40ac9fd1d41ddff25aedcfbfef0f89c0abbaaa1260dcc3a8a",
+            "87e8af96f8b495480b4b30c353a38bfe6989343fe1fca9c52f51280636a14b2f",
+            "a163a4969ed9143c01e35b191d925db79e68c6226056a7eb1948c7be149c9284"
+          ],
+          "usage": {
+            "input_tokens": 23456,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20715,
+            "output_tokens": 9896,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 94.806,
+          "thread_id": "4510800c-f606-48f2-acd3-21da1eb10696",
+          "status": "completed",
+          "estimated_cost_usd": 0.36348020000000003,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-earth_science1-q18\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"밝기가 $1\\\\%$ 감소하므로 $\\\\frac{R_{p}}{R_{s}}=0.1$이고, 진입에 $T$가 걸리므로 식 전체는 $11T$, 식의 중앙은 $t_{0}+5.5T$입니다. 따라서 $a-b=2T\\\\omega=2^{\\\\circ}$에서 $\\\\omega=\\\\frac{1^{\\\\circ}}{T}$, 공전 주기는 $360T$입니다. 식 중앙 전인 $t_{0}+3T$에는 중심별이 멀어져 적색 편이, 중앙 후인 $t_{0}+8T$에는 가까워져 청색 편이가 나타나므로 ㄱ은 옳습니다. 시선 속도 크기는 $\\\\sin 24.5^{\\\\circ}<\\\\sin 44.5^{\\\\circ}$이므로 $t_{0}+30T$가 더 작아 ㄴ은 틀리고, $t_{0}+360T$와 $t_{0}+720T$에 식이 2회 일어나므로 ㄷ도 틀립니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 93.542,
+          "finished_at": "2026-12-13T04:30:34.147Z"
+        }
+      ],
+      "original_group_id": "2027-p4-earth_science1"
+    },
+    "2027-p4-earth_science1--retry8-q19": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T04:30:34.325Z",
+          "question_ids": [
+            "2027-p4-earth_science1-q19"
+          ],
+          "user_retry": 8,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "1537301fa150cf71fa4fd4329353a500eb4cd08f58ff85d63521d58c068de88e",
+            "a33b015912b284a40ac9fd1d41ddff25aedcfbfef0f89c0abbaaa1260dcc3a8a",
+            "87e8af96f8b495480b4b30c353a38bfe6989343fe1fca9c52f51280636a14b2f",
+            "a163a4969ed9143c01e35b191d925db79e68c6226056a7eb1948c7be149c9284"
+          ],
+          "usage": {
+            "input_tokens": 48573,
+            "cached_input_tokens": 22021,
+            "cache_write_input_tokens": 24462,
+            "output_tokens": 4189,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 41.965,
+          "thread_id": "cd25a001-3cb6-4379-9a87-18d27440e417",
+          "status": "completed",
+          "estimated_cost_usd": 0.2835978,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-earth_science1-q19\",\"decision\":\"answered\",\"answer\":1,\"explanation\":\"A는 백색 왜성으로 $L_{A}=(0.01)^{2}\\\\times 5^{4}=\\\\frac{1}{16}$이므로 $M_{A}\\\\approx 7.8$이고, $m-M=2$에서 $d_{A}=25\\\\,\\\\mathrm{pc}$입니다. 따라서 $d_{B}=10\\\\,\\\\mathrm{pc}$, $d_{C}=6.25\\\\,\\\\mathrm{pc}$이므로 $d_{A}-d_{B}=15\\\\,\\\\mathrm{pc}<20\\\\,\\\\mathrm{pc}$이고 ㄱ은 옳습니다. $M_{B}=-0.2$, $M_{C}\\\\approx 0.8$에서 $\\\\frac{7.8-0.8}{4.8-(-0.2)}\\\\approx 1.4<1.6$이므로 ㄴ은 틀리고, C는 $L\\\\approx 39$, $R=6.25$인 거성(B가 주계열성)이므로 ㄷ도 틀립니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 40.747,
+          "finished_at": "2026-12-13T04:31:16.290Z"
+        }
+      ],
+      "original_group_id": "2027-p4-earth_science1"
+    },
+    "2027-p4-earth_science1--retry8-q20": {
+      "attempts": [
+        {
+          "iteration": 1,
+          "started_at": "2026-12-13T04:30:34.463Z",
+          "question_ids": [
+            "2027-p4-earth_science1-q20"
+          ],
+          "user_retry": 8,
+          "image_encoding": "lossless WebP, original 200 DPI pixels",
+          "image_hashes": [
+            "1537301fa150cf71fa4fd4329353a500eb4cd08f58ff85d63521d58c068de88e",
+            "a33b015912b284a40ac9fd1d41ddff25aedcfbfef0f89c0abbaaa1260dcc3a8a",
+            "87e8af96f8b495480b4b30c353a38bfe6989343fe1fca9c52f51280636a14b2f",
+            "a163a4969ed9143c01e35b191d925db79e68c6226056a7eb1948c7be149c9284"
+          ],
+          "usage": {
+            "input_tokens": 23454,
+            "cached_input_tokens": 653,
+            "cache_write_input_tokens": 20713,
+            "output_tokens": 3133,
+            "reasoning_output_tokens": 0
+          },
+          "time_seconds": 30.735,
+          "thread_id": "67cff81d-8f3c-4bb8-b9bb-7b52861e19fa",
+          "status": "completed",
+          "estimated_cost_usd": 0.22820419999999997,
+          "response": "{\"answers\":[{\"question_id\":\"2027-p4-earth_science1-q20\",\"decision\":\"answered\",\"answer\":2,\"explanation\":\"보통 물질과 암흑 물질의 비율은 시간이 지나도 일정하므로, 비율이 $15:81$인 A는 보통 물질, C는 암흑 물질, B는 암흑 에너지입니다. 헬륨은 보통 물질인 A에 속하므로 ㄱ은 틀립니다. 암흑 에너지와 물질의 비는 $T_{1}$에서 $\\\\frac{1}{3}$, $T_{2}$에서 $\\\\frac{1}{24}$이므로 $\\\\frac{1+z_{2}}{1+z_{1}}=2$입니다. 이를 $\\\\lambda_{0}z_{1}=340$, $\\\\lambda_{0}z_{2}=1080$과 함께 풀면 $\\\\lambda_{0}=400$ nm로 340 nm보다 길어 ㄴ은 옳습니다. 또 $1+z_{2}=3.7$이므로 $T_{2}$의 우주 배경 복사 온도는 현재의 3.7배로, 4배보다 낮아 ㄷ은 틀립니다.\",\"abstain_reason\":null}]}",
+          "model_time_seconds": 29.64,
+          "finished_at": "2026-12-13T04:31:05.198Z"
+        }
+      ],
+      "original_group_id": "2027-p4-earth_science1"
     }
   },
   "iterations": [
@@ -3849,16 +6068,154 @@
       "pending_groups": [
         "2027-p4-physics1"
       ]
+    },
+    {
+      "iteration": 1,
+      "started_at": "2026-12-12T18:49:42.751Z",
+      "pending_groups": [
+        "2027-p4-korean_geography--retry3-q01",
+        "2027-p4-korean_geography--retry3-q02",
+        "2027-p4-korean_geography--retry3-q03",
+        "2027-p4-korean_geography--retry3-q04",
+        "2027-p4-korean_geography--retry3-q05",
+        "2027-p4-korean_geography--retry3-q06",
+        "2027-p4-korean_geography--retry3-q07",
+        "2027-p4-korean_geography--retry3-q08",
+        "2027-p4-korean_geography--retry3-q09",
+        "2027-p4-korean_geography--retry3-q10",
+        "2027-p4-korean_geography--retry3-q11",
+        "2027-p4-korean_geography--retry3-q12",
+        "2027-p4-korean_geography--retry3-q13",
+        "2027-p4-korean_geography--retry3-q14",
+        "2027-p4-korean_geography--retry3-q15",
+        "2027-p4-korean_geography--retry3-q16",
+        "2027-p4-korean_geography--retry3-q17",
+        "2027-p4-korean_geography--retry3-q18",
+        "2027-p4-korean_geography--retry3-q19",
+        "2027-p4-korean_geography--retry3-q20"
+      ]
+    },
+    {
+      "iteration": 1,
+      "started_at": "2026-12-12T19:33:28.043Z",
+      "pending_groups": [
+        "2027-p4-physics1--retry4-q01",
+        "2027-p4-physics1--retry4-q02",
+        "2027-p4-physics1--retry4-q03",
+        "2027-p4-physics1--retry4-q04",
+        "2027-p4-physics1--retry4-q05",
+        "2027-p4-physics1--retry4-q06",
+        "2027-p4-physics1--retry4-q07",
+        "2027-p4-physics1--retry4-q08",
+        "2027-p4-physics1--retry4-q09",
+        "2027-p4-physics1--retry4-q10",
+        "2027-p4-physics1--retry4-q11",
+        "2027-p4-physics1--retry4-q12",
+        "2027-p4-physics1--retry4-q13",
+        "2027-p4-physics1--retry4-q14",
+        "2027-p4-physics1--retry4-q15",
+        "2027-p4-physics1--retry4-q16",
+        "2027-p4-physics1--retry4-q17",
+        "2027-p4-physics1--retry4-q18",
+        "2027-p4-physics1--retry4-q19",
+        "2027-p4-physics1--retry4-q20"
+      ]
+    },
+    {
+      "iteration": 1,
+      "started_at": "2026-12-12T19:33:28.452Z",
+      "pending_groups": [
+        "2027-p4-earth_science1--retry5-q01",
+        "2027-p4-earth_science1--retry5-q02",
+        "2027-p4-earth_science1--retry5-q03",
+        "2027-p4-earth_science1--retry5-q04",
+        "2027-p4-earth_science1--retry5-q05",
+        "2027-p4-earth_science1--retry5-q06",
+        "2027-p4-earth_science1--retry5-q07",
+        "2027-p4-earth_science1--retry5-q08",
+        "2027-p4-earth_science1--retry5-q09",
+        "2027-p4-earth_science1--retry5-q10",
+        "2027-p4-earth_science1--retry5-q11",
+        "2027-p4-earth_science1--retry5-q12",
+        "2027-p4-earth_science1--retry5-q13",
+        "2027-p4-earth_science1--retry5-q14",
+        "2027-p4-earth_science1--retry5-q15",
+        "2027-p4-earth_science1--retry5-q16",
+        "2027-p4-earth_science1--retry5-q17",
+        "2027-p4-earth_science1--retry5-q18",
+        "2027-p4-earth_science1--retry5-q19",
+        "2027-p4-earth_science1--retry5-q20"
+      ]
+    },
+    {
+      "iteration": 1,
+      "started_at": "2026-12-13T03:16:03.183Z",
+      "pending_groups": [
+        "2027-p4-korean_geography--retry6-q19",
+        "2027-p4-korean_geography--retry6-q20"
+      ]
+    },
+    {
+      "iteration": 1,
+      "started_at": "2026-12-13T03:17:40.555Z",
+      "pending_groups": [
+        "2027-p4-physics1--retry7-q01",
+        "2027-p4-physics1--retry7-q02",
+        "2027-p4-physics1--retry7-q03",
+        "2027-p4-physics1--retry7-q04",
+        "2027-p4-physics1--retry7-q05",
+        "2027-p4-physics1--retry7-q06",
+        "2027-p4-physics1--retry7-q07",
+        "2027-p4-physics1--retry7-q08",
+        "2027-p4-physics1--retry7-q09",
+        "2027-p4-physics1--retry7-q10",
+        "2027-p4-physics1--retry7-q11",
+        "2027-p4-physics1--retry7-q12",
+        "2027-p4-physics1--retry7-q13",
+        "2027-p4-physics1--retry7-q14",
+        "2027-p4-physics1--retry7-q15",
+        "2027-p4-physics1--retry7-q16",
+        "2027-p4-physics1--retry7-q17",
+        "2027-p4-physics1--retry7-q18",
+        "2027-p4-physics1--retry7-q19",
+        "2027-p4-physics1--retry7-q20"
+      ]
+    },
+    {
+      "iteration": 1,
+      "started_at": "2026-12-13T04:02:31.359Z",
+      "pending_groups": [
+        "2027-p4-earth_science1--retry8-q01",
+        "2027-p4-earth_science1--retry8-q02",
+        "2027-p4-earth_science1--retry8-q03",
+        "2027-p4-earth_science1--retry8-q04",
+        "2027-p4-earth_science1--retry8-q05",
+        "2027-p4-earth_science1--retry8-q06",
+        "2027-p4-earth_science1--retry8-q07",
+        "2027-p4-earth_science1--retry8-q08",
+        "2027-p4-earth_science1--retry8-q09",
+        "2027-p4-earth_science1--retry8-q10",
+        "2027-p4-earth_science1--retry8-q11",
+        "2027-p4-earth_science1--retry8-q12",
+        "2027-p4-earth_science1--retry8-q13",
+        "2027-p4-earth_science1--retry8-q14",
+        "2027-p4-earth_science1--retry8-q15",
+        "2027-p4-earth_science1--retry8-q16",
+        "2027-p4-earth_science1--retry8-q17",
+        "2027-p4-earth_science1--retry8-q18",
+        "2027-p4-earth_science1--retry8-q19",
+        "2027-p4-earth_science1--retry8-q20"
+      ]
     }
   ],
   "usage": {
-    "input_tokens": 400142,
-    "cached_input_tokens": 10448,
-    "cache_write_input_tokens": 345627,
-    "output_tokens": 809308,
+    "input_tokens": 1880119,
+    "cached_input_tokens": 90405,
+    "cache_write_input_tokens": 1620441,
+    "output_tokens": 1710304,
     "reasoning_output_tokens": 0
   },
-  "wall_time_seconds": 22727.128,
+  "wall_time_seconds": 29863.911000000004,
   "prompt_hash": "737b5f5c60caa8f1600026837e29a887fec6b6e317a11ebc80c90af2fb63e8a2",
   "source_hashes": {
     "exams/pdf/2027/period4/과학탐구_물리학Ⅰ_문제지.pdf": "5f42a2d432cf8e101d78a3f27d817fc29683830f3894d94ff9eb910272cedd0f",
@@ -3880,15 +6237,15 @@
     "exams/pdf/2027/period4/사회탐구_한국지리_문제지.pdf": "e25c10f2c27695d99d8319473cf7d71c75792448af4b17659185a856b0fd5bf7",
     "exams/pdf/2027/period4/한국사영역_문제지.pdf": "d1f8e1fea1ae2fd2d52caf531fd4a0ac55b4220a386c4f405edd52298664ede8"
   },
-  "updated_at": "2026-12-11T06:31:10.964Z",
+  "updated_at": "2026-12-13T04:31:16.304Z",
   "billing": {
     "method": "claude_subscription",
     "api_key_used": false,
     "extra_usage_disabled": true,
     "verification": "live_UI_disabled_extra_usage_and_SDK_accountInfo"
   },
-  "completed": false,
-  "finished_at": "2026-12-11T06:31:10.964Z",
+  "completed": true,
+  "finished_at": "2026-12-13T04:31:16.304Z",
   "protocol_history": [
     {
       "cause": "user_limit_change",
@@ -3910,13 +6267,34 @@
         "subscription_only": true,
         "api_key_fallback": false
       }
+    },
+    {
+      "cause": "user_limit_change",
+      "changed_at": "2026-12-13T03:16:03.171Z",
+      "note": "User decided on 2026-12-13 to triple the reference cost cap for subscription models (25 to 75 USD); the 1800s request time limit is unchanged",
+      "protocol": {
+        "model": "claude-opus-5-5-max",
+        "provider": "anthropic",
+        "effort": "max",
+        "api_model": "claude-opus-5-5",
+        "sdk_version": "0.3.296",
+        "tools": "disabled",
+        "input": "original PDF rendered at 200 DPI",
+        "english_listening": "official transcript rendered as images",
+        "max_iterations": 3,
+        "group_timeout_seconds": 1800,
+        "concurrency": 2,
+        "cost_limit_usd": 25,
+        "subscription_only": true,
+        "api_key_fallback": false
+      }
     }
   ],
   "user_limits": {
     "group_timeout_seconds": 1800,
-    "cost_limit_usd": 25,
-    "note": "User decided on 2026-12-10 to raise the request time limit to 1800s and the reference cost cap to 25 USD for the raised-effort runs, and to rerun only unsubmitted groups",
-    "changed_at": "2026-12-11T00:17:41.565Z"
+    "cost_limit_usd": 75,
+    "note": "User decided on 2026-12-13 to triple the reference cost cap for subscription models (25 to 75 USD); the 1800s request time limit is unchanged",
+    "changed_at": "2026-12-13T03:16:03.171Z"
   },
   "user_retries": [
     {
@@ -3934,7 +6312,60 @@
       "note": "User decided on 2026-12-10 to raise the request time limit to 1800s and the reference cost cap to 25 USD for the raised-effort runs, and to rerun only unsubmitted groups",
       "answers_before": 300,
       "finalization_before": null
+    },
+    {
+      "index": 3,
+      "group": "2027-p4-korean_geography",
+      "authorized_at": "2026-12-12T18:49:42.745Z",
+      "note": "User decided on 2026-12-12 to retry the unsubmitted period 4 questions one per request, because 20-question requests did not finish within 1800s",
+      "answers_before": 300,
+      "finalization_before": null,
+      "batch_max_questions": 1
+    },
+    {
+      "index": 4,
+      "group": "2027-p4-physics1",
+      "authorized_at": "2026-12-12T19:33:28.038Z",
+      "note": "User decided on 2026-12-12 to retry the unsubmitted period 4 questions one per request, because 20-question requests did not finish within 1800s",
+      "answers_before": 318,
+      "finalization_before": null,
+      "batch_max_questions": 1
+    },
+    {
+      "index": 5,
+      "group": "2027-p4-earth_science1",
+      "authorized_at": "2026-12-12T19:33:28.445Z",
+      "note": "User decided on 2026-12-12 to retry the unsubmitted period 4 questions one per request, because 20-question requests did not finish within 1800s",
+      "answers_before": 318,
+      "finalization_before": null,
+      "batch_max_questions": 1
+    },
+    {
+      "index": 6,
+      "group": "2027-p4-korean_geography",
+      "authorized_at": "2026-12-13T03:16:03.178Z",
+      "note": "User decided on 2026-12-12 to retry the unsubmitted period 4 questions one per request, because 20-question requests did not finish within 1800s",
+      "answers_before": 318,
+      "finalization_before": null,
+      "batch_max_questions": 1
+    },
+    {
+      "index": 7,
+      "group": "2027-p4-physics1",
+      "authorized_at": "2026-12-13T03:17:40.549Z",
+      "note": "User decided on 2026-12-12 to retry the unsubmitted period 4 questions one per request, because 20-question requests did not finish within 1800s",
+      "answers_before": 320,
+      "finalization_before": null,
+      "batch_max_questions": 1
+    },
+    {
+      "index": 8,
+      "group": "2027-p4-earth_science1",
+      "authorized_at": "2026-12-13T04:02:31.353Z",
+      "note": "User decided on 2026-12-12 to retry the unsubmitted period 4 questions one per request, because 20-question requests did not finish within 1800s",
+      "answers_before": 340,
+      "finalization_before": null,
+      "batch_max_questions": 1
     }
-  ],
-  "blocked_reason": "MODEL_MISMATCH: Claude answered with a different model"
+  ]
 }
