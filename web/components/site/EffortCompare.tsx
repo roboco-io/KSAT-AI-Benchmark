@@ -54,7 +54,7 @@ export function EffortCompare({ year, families, headingId }: { year: number; fam
                 </td>
                 <td>{score(f.baseScopes.main)} → {score(v.scopes.main)}</td>
                 <td><ScoreDelta value={v.delta.main} /></td>
-                {hasP4 && <td>{v.period4Pending ? `${score(f.baseScopes.period4)} → 진행 중` : `${score(f.baseScopes.period4)} → ${score(v.scopes.period4)}`}</td>}
+                {hasP4 && <td>{v.period4Pending ? `${score(f.baseScopes.period4)} → 미완료` : `${score(f.baseScopes.period4)} → ${score(v.scopes.period4)}`}</td>}
                 {hasP4 && <td><ScoreDelta value={v.delta.period4} /></td>}
                 {hasP4 && <td className={styles.total}><ScoreDelta value={v.delta.total} /></td>}
                 <td>{times(v.wallRatio)}</td>

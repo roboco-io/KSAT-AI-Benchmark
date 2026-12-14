@@ -88,7 +88,7 @@ export function ModelProfile({ year, model, traits, subjects, limitations, recor
       {model.period4Pending && (
         <>
           <h2>4교시 (한국사·탐구)</h2>
-          <p>4교시는 풀이가 진행 중이다. 모든 문항이 제출되면 결과를 싣는다.</p>
+          <p>4교시는 모든 문항이 제출되지 않았다. 일부 문항만 채점한 점수는 싣지 않는다.</p>
         </>
       )}
       {model.period4 && (

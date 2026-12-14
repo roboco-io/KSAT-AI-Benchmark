@@ -77,7 +77,7 @@ export function ModelPanel({ year, row, subjects }: { year: number; row: RankRow
         {row.period4Pending && (
           <>
             <h4 className={styles.h}>4교시 (한국사·탐구)</h4>
-            <p>4교시는 풀이가 진행 중이다. 모든 문항이 제출되면 결과를 싣는다.</p>
+            <p>4교시는 모든 문항이 제출되지 않았다. 일부 문항만 채점한 점수는 싣지 않는다.</p>
           </>
         )}
         {row.period4 && (
