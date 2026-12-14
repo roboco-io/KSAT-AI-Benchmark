@@ -1,12 +1,12 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-13T08:31:51.408Z",
+  "generated_at": "2026-12-14T23:28:48.678Z",
   "academic_year": 2027,
   "repository_url": "https://github.com/roboco-io/KSAT-AI-Benchmark",
   "models": [
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.337Z",
+      "generated_at": "2026-12-14T23:28:48.576Z",
       "run_id": "2027-pre-exam-codex-gpt-6.2-sol",
       "model": "gpt-6.2-sol",
       "engine": "Codex SDK / Ralph loop",
@@ -4224,7 +4224,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.339Z",
+      "generated_at": "2026-12-14T23:28:48.578Z",
       "run_id": "2027-pre-exam-codex-gpt-6.2-astra",
       "model": "gpt-6.2-astra",
       "engine": "Codex SDK / Ralph loop",
@@ -8442,7 +8442,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.341Z",
+      "generated_at": "2026-12-14T23:28:48.580Z",
       "run_id": "2027-pre-exam-codex-gpt-6-luna",
       "model": "gpt-6-luna",
       "engine": "Codex SDK / Ralph loop",
@@ -12660,7 +12660,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.342Z",
+      "generated_at": "2026-12-14T23:28:48.582Z",
       "run_id": "2027-pre-exam-codex-gpt-6.1-terra",
       "model": "gpt-6.1-terra",
       "engine": "Codex SDK / Ralph loop",
@@ -16878,7 +16878,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.345Z",
+      "generated_at": "2026-12-14T23:28:48.585Z",
       "run_id": "2027-pre-exam-claude-claude-fable-5-2",
       "model": "claude-fable-5-2",
       "engine": "Claude Agent SDK / Ralph loop",
@@ -21095,7 +21095,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.347Z",
+      "generated_at": "2026-12-14T23:28:48.587Z",
       "run_id": "2027-pre-exam-claude-claude-opus-5-5",
       "model": "claude-opus-5-5",
       "engine": "Claude Agent SDK / Ralph loop",
@@ -25312,7 +25312,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.349Z",
+      "generated_at": "2026-12-14T23:28:48.589Z",
       "run_id": "2027-pre-exam-claude-claude-sonnet-5-5",
       "model": "claude-sonnet-5-5",
       "engine": "Claude Agent SDK / Ralph loop",
@@ -29529,7 +29529,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.352Z",
+      "generated_at": "2026-12-14T23:28:48.591Z",
       "run_id": "2027-pre-exam-claude-claude-haiku-5-5",
       "model": "claude-haiku-5-5",
       "engine": "Claude Agent SDK / Ralph loop",
@@ -33746,7 +33746,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.354Z",
+      "generated_at": "2026-12-14T23:28:48.593Z",
       "run_id": "2027-pre-exam-pi-gemini-4-neon",
       "model": "gemini-4-neon",
       "engine": "Pi CLI 0.87.1 / Ralph loop",
@@ -37993,7 +37993,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.358Z",
+      "generated_at": "2026-12-14T23:28:48.597Z",
       "run_id": "2027-pre-exam-pi-gemini-4-carbon",
       "model": "gemini-4-carbon",
       "engine": "Pi CLI 0.87.1 / Ralph loop",
@@ -42272,7 +42272,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.360Z",
+      "generated_at": "2026-12-14T23:28:48.599Z",
       "run_id": "2027-pre-exam-pi-deepseek-v4.1-flash",
       "model": "deepseek-v4.1-flash",
       "engine": "Pi CLI 0.87.1 / Ralph loop",
@@ -46538,7 +46538,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.362Z",
+      "generated_at": "2026-12-14T23:28:48.602Z",
       "run_id": "2027-pre-exam-pi-glm-5.3-flash",
       "model": "glm-5.3-flash",
       "engine": "Pi CLI 0.87.1 / Ralph loop",
@@ -50803,7 +50803,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.364Z",
+      "generated_at": "2026-12-14T23:28:48.604Z",
       "run_id": "2027-pre-exam-pi-qwen4-max",
       "model": "qwen4-max",
       "engine": "Pi CLI 0.87.1 / Ralph loop",
@@ -55036,7 +55036,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.365Z",
+      "generated_at": "2026-12-14T23:28:48.606Z",
       "run_id": "2027-pre-exam-pi-kimi-k3.1-pro",
       "model": "kimi-k3.1-pro",
       "engine": "Pi CLI 0.87.1 / Ralph loop",
@@ -59269,7 +59269,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.367Z",
+      "generated_at": "2026-12-14T23:28:48.608Z",
       "run_id": "2027-pre-exam-pi-solar-pro-4",
       "model": "solar-pro-4",
       "engine": "Pi CLI 0.87.1 / Ralph loop",
@@ -63589,7 +63589,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.369Z",
+      "generated_at": "2026-12-14T23:28:48.611Z",
       "run_id": "2027-pre-exam-pi-solar-mini-4-5-preview",
       "model": "solar-mini-4-5-preview",
       "engine": "Pi CLI 0.87.1 / Ralph loop",
@@ -67909,7 +67909,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.371Z",
+      "generated_at": "2026-12-14T23:28:48.613Z",
       "run_id": "2027-pre-exam-pi-solar-mini-4-5",
       "model": "solar-mini-4-5",
       "engine": "Pi CLI 0.87.1 / Ralph loop",
@@ -72229,7 +72229,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.372Z",
+      "generated_at": "2026-12-14T23:28:48.616Z",
       "run_id": "2027-pre-exam-pi-solar-mini-4-5-max",
       "model": "solar-mini-4-5-max",
       "engine": "Pi CLI 0.87.1 / Ralph loop",
@@ -76550,7 +76550,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.375Z",
+      "generated_at": "2026-12-14T23:28:48.618Z",
       "run_id": "2027-pre-exam-antigravity-gemini-4-hydrogen",
       "model": "gemini-4-hydrogen",
       "engine": "Antigravity CLI (agy ACP) / Ralph loop",
@@ -80772,7 +80772,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.376Z",
+      "generated_at": "2026-12-14T23:28:48.621Z",
       "run_id": "2027-pre-exam-pi-midm-k-3.0-pro",
       "model": "midm-k-3.0-pro",
       "engine": "Pi CLI 0.87.1 / Ralph loop",
@@ -85125,7 +85125,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.378Z",
+      "generated_at": "2026-12-14T23:28:48.624Z",
       "run_id": "2027-pre-exam-pi-motif-3",
       "model": "motif-3",
       "engine": "Pi CLI 0.87.1 / Ralph loop",
@@ -89478,7 +89478,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.380Z",
+      "generated_at": "2026-12-14T23:28:48.626Z",
       "run_id": "2027-pre-exam-pi-muse-ember",
       "model": "muse-ember",
       "engine": "Pi CLI 0.87.1 / Ralph loop",
@@ -93711,7 +93711,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.382Z",
+      "generated_at": "2026-12-14T23:28:48.629Z",
       "run_id": "2027-pre-exam-pi-k-exaone-2.5",
       "model": "k-exaone-2.5",
       "engine": "Pi CLI 0.87.1 / Ralph loop",
@@ -98066,7 +98066,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.384Z",
+      "generated_at": "2026-12-14T23:28:48.631Z",
       "run_id": "2027-pre-exam-codex-gpt-6.1-terra-max",
       "model": "gpt-6.1-terra-max",
       "engine": "Codex SDK / Ralph loop",
@@ -102286,7 +102286,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.386Z",
+      "generated_at": "2026-12-14T23:28:48.633Z",
       "run_id": "2027-pre-exam-codex-gpt-6.2-sol-max",
       "model": "gpt-6.2-sol-max",
       "engine": "Codex SDK / Ralph loop",
@@ -106506,7 +106506,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.387Z",
+      "generated_at": "2026-12-14T23:28:48.635Z",
       "run_id": "2027-pre-exam-codex-gpt-6.2-astra-max",
       "model": "gpt-6.2-astra-max",
       "engine": "Codex SDK / Ralph loop",
@@ -110726,7 +110726,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.389Z",
+      "generated_at": "2026-12-14T23:28:48.638Z",
       "run_id": "2027-pre-exam-codex-gpt-6-luna-max",
       "model": "gpt-6-luna-max",
       "engine": "Codex SDK / Ralph loop",
@@ -114946,7 +114946,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.391Z",
+      "generated_at": "2026-12-14T23:28:48.641Z",
       "run_id": "2027-pre-exam-claude-claude-haiku-5-5-max",
       "model": "claude-haiku-5-5-max",
       "engine": "Claude Agent SDK / Ralph loop",
@@ -119198,7 +119198,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.393Z",
+      "generated_at": "2026-12-14T23:28:48.643Z",
       "run_id": "2027-pre-exam-claude-claude-sonnet-5-5-max",
       "model": "claude-sonnet-5-5-max",
       "engine": "Claude Agent SDK / Ralph loop",
@@ -123417,7 +123417,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.394Z",
+      "generated_at": "2026-12-14T23:28:48.645Z",
       "run_id": "2027-pre-exam-claude-claude-opus-5-5-max",
       "model": "claude-opus-5-5-max",
       "engine": "Claude Agent SDK / Ralph loop",
@@ -127636,7 +127636,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.395Z",
+      "generated_at": "2026-12-14T23:28:48.647Z",
       "run_id": "2027-pre-exam-claude-claude-fable-5-2-max",
       "model": "claude-fable-5-2-max",
       "engine": "Claude Agent SDK / Ralph loop",
@@ -131888,7 +131888,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.398Z",
+      "generated_at": "2026-12-14T23:28:48.650Z",
       "run_id": "2027-pre-exam-antigravity-gemini-4-hydrogen-xhigh",
       "model": "gemini-4-hydrogen-xhigh",
       "engine": "Antigravity CLI (agy ACP) / Ralph loop",
@@ -136111,7 +136111,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.400Z",
+      "generated_at": "2026-12-14T23:28:48.653Z",
       "run_id": "2027-pre-exam-antigravity-gemini-4-neon-xhigh",
       "model": "gemini-4-neon-xhigh",
       "engine": "Antigravity CLI (agy ACP) / Ralph loop",
@@ -140334,7 +140334,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.401Z",
+      "generated_at": "2026-12-14T23:28:48.657Z",
       "run_id": "2027-pre-exam-pi-solar-pro-4-max",
       "model": "solar-pro-4-max",
       "engine": "Pi CLI 0.87.1 / Ralph loop",
@@ -144655,7 +144655,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.404Z",
+      "generated_at": "2026-12-14T23:28:48.660Z",
       "run_id": "2027-pre-exam-pi-midm-k-3.0-pro-max",
       "model": "midm-k-3.0-pro-max",
       "engine": "Pi CLI 0.87.1 / Ralph loop",
@@ -149009,7 +149009,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.406Z",
+      "generated_at": "2026-12-14T23:28:48.670Z",
       "run_id": "2027-pre-exam-pi-motif-3-max",
       "model": "motif-3-max",
       "engine": "Pi CLI 0.87.1 / Ralph loop",
@@ -153363,7 +153363,7 @@
     },
     {
       "schema_version": 2,
-      "generated_at": "2026-12-13T08:31:51.408Z",
+      "generated_at": "2026-12-14T23:28:48.677Z",
       "run_id": "2027-pre-exam-pi-k-exaone-2.5-max",
       "model": "k-exaone-2.5-max",
       "engine": "Pi CLI 0.87.1 / Ralph loop",
