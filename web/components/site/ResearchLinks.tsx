@@ -2,12 +2,18 @@ import commonErrors from '@/public/research/common-errors/summary.json';
 import contamination from '@/public/research/contamination/summary.json';
 import abstention from '@/public/research/metacognitive-abstention/summary.json';
 import penaltyAbstention from '@/public/research/penalty-abstention/summary.json';
+import reasoningBudget from '@/public/research/reasoning-budget/summary.json';
 import styles from './ResearchLinks.module.css';
 
 // 기존 페이지는 운영 빌드에서 .html 파일 주소로 연결한다(research/*/publication.test.mjs가 이 형식을 검사한다).
 const legacyHref = (path: string) => (process.env.NODE_ENV === 'production' ? `/KSAT-AI-Benchmark${path}.html` : path);
 
 const STUDIES = [
+  {
+    href: '/research/reasoning-budget',
+    title: reasoningBudget.title,
+    summary: `추론 강도를 기준 설정에서 최고 단계로 올려 2027학년도 수능을 다시 풀게 했다. 전 과목을 끝낸 모델 ${reasoningBudget.completed}개 가운데 ${reasoningBudget.raised}개의 총점이 올랐고, 기준 점수가 낮은 모델일수록 많이 올랐다. 출력 토큰과 비용은 크게 늘었다.`,
+  },
   {
     href: '/research/common-errors',
     title: commonErrors.title,
