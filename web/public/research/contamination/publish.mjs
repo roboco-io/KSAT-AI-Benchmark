@@ -16,7 +16,7 @@ const sections = rest.map(block => block.trim()).filter(block => !block.startsWi
   .map((text, index) => ({ id: `s${String(index + 1).padStart(2, '0')}`, heading: text.split('\n')[0].slice(3), text }));
 const report = { title: titleLine.replace(/^# /, ''), intro: introLines.join('\n').trim(), sections };
 
-const files = ['README.md', 'analyze.py', 'logit.py', 'snapshot.mjs', 'publish.mjs', 'publication.test.mjs'];
+const files = ['README.md', 'analyze.py', 'logit.py', 'snapshot.mjs', 'publish.mjs', 'publication.test.mjs', 'og.png', 'og.svg'];
 for (const directory of ['inputs', 'inputs/human', 'outputs']) {
   for (const entry of (await readdir(path.join(source, directory), { withFileTypes: true })).sort((a, b) => a.name.localeCompare(b.name))) {
     if (entry.isFile()) files.push(`${directory}/${entry.name}`);

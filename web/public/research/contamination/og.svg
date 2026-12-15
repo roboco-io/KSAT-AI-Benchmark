@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<defs>
+  <linearGradient id="bg" x2="0" y2="1">
+    <stop stop-color="#FAF9F4"/>
+    <stop offset="1" stop-color="#F0F2EA"/>
+  </linearGradient>
+  <linearGradient id="metal" x2="0" y2="1">
+    <stop stop-color="#344D62"/>
+    <stop offset="1" stop-color="#1A3347"/>
+  </linearGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="3" cy="3" r="1.3" fill="#BCCAC3"/>
+  </pattern>
+  <g id="exam" stroke-linecap="round">
+    <rect width="118" height="148" rx="6" fill="currentColor" stroke="#243D4D" stroke-width="3.5"/>
+    <path d="M16 17H102M16 40H102" stroke="#243D4D" stroke-width="2"/>
+    <path d="M35 29H83" stroke="#243D4D" stroke-width="6"/>
+    <path d="M59 50V134" stroke="#243D4D" stroke-width="1.5" opacity=".35"/>
+    <g fill="none" stroke="#36505B" stroke-width="3">
+      <path d="M16 54H48M16 62H42M16 94H47M16 102H37M70 54H101M70 62H94M70 94H101M70 102H97"/>
+    </g>
+    <g fill="none" stroke="#546C73" stroke-width="1.6">
+      <circle cx="20" cy="76" r="3"/><circle cx="32" cy="76" r="3"/><circle cx="44" cy="76" r="3"/>
+      <circle cx="74" cy="76" r="3"/><circle cx="86" cy="76" r="3"/><circle cx="98" cy="76" r="3"/>
+      <circle cx="20" cy="116" r="3"/><circle cx="32" cy="116" r="3"/><circle cx="44" cy="116" r="3"/>
+      <circle cx="74" cy="116" r="3"/><circle cx="86" cy="116" r="3"/><circle cx="98" cy="116" r="3"/>
+    </g>
+    <path d="M16 133H47M70 133H102" stroke="#546C73" stroke-width="2"/>
+  </g>
+  <g id="pan">
+    <path d="M0 0L-147 193M0 0L147 193" fill="none" stroke="#49616B" stroke-width="4" stroke-linecap="round"/>
+    <circle r="11" fill="#F6C45D" stroke="#20394B" stroke-width="4"/>
+    <path d="M-151 193Q-135 224-91 224H91Q135 224 151 193Z" fill="url(#metal)" stroke="#1B3446" stroke-width="3"/>
+    <rect x="-155" y="187" width="310" height="12" rx="6" fill="#49687A" stroke="#1B3446" stroke-width="3"/>
+    <path d="M-121 207H121" stroke="#77909C" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <path id="spark" d="M0-24Q3-3 24 0Q3 3 0 24Q-3 3-24 0Q-3-3 0-24Z"/>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<path d="M60 179H1140" stroke="#D8DFD6" stroke-width="2"/>
+<text x="600" y="104" text-anchor="middle" font-size="54" font-weight="800" letter-spacing="-2" fill="#172F40">AI는 이미 공개된 수능에서 점수가 더 높은가?</text>
+<text x="600" y="151" text-anchor="middle" font-size="26" font-weight="500" letter-spacing="-.6" fill="#51646A">같은 AI 모델 6개가 푼 공개된 수능 두 해와 시험 당일의 새 수능</text>
+<circle cx="300" cy="366" r="164" fill="#F6E9CD"/>
+<circle cx="900" cy="366" r="164" fill="#D8EEE6"/>
+<path d="M79 266H197V454H79ZM1003 266H1121V454H1003Z" fill="url(#dots)" opacity=".6"/>
+<ellipse cx="600" cy="552" rx="450" ry="17" fill="#263F45" opacity=".055"/>
+<g fill="#20394B">
+  <path d="M578 268H622L638 491H562Z"/>
+  <rect x="509" y="484" width="182" height="18" rx="9"/>
+  <rect x="287" y="251" width="626" height="17" rx="8.5"/>
+</g>
+<path d="M312 255H888" stroke="#587485" stroke-width="3" stroke-linecap="round"/>
+<use href="#pan" x="300" y="259"/>
+<use href="#pan" x="900" y="259"/>
+<g transform="translate(207 300) rotate(-10 59 148)">
+  <use href="#exam" color="#E9C78B"/>
+</g>
+<g transform="translate(285 298) rotate(8 59 148)">
+  <use href="#exam" color="#FFF2D5"/>
+  <path d="M26 70L32 77L45 65M81 110L87 117L100 105" fill="none" stroke="#BE7343" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(841 298)">
+  <use href="#exam" color="#FFFFFF"/>
+  <path d="M91 0H112Q118 0 118 6V27Z" fill="#A3E3CF"/>
+  <path d="M91 1V21Q91 27 97 27H117" fill="#D4F4E9" stroke="#243D4D" stroke-width="2.5" stroke-linejoin="round"/>
+</g>
+<g fill="#168A72">
+  <use href="#spark" transform="translate(983 315) scale(.88)"/>
+  <use href="#spark" transform="translate(1006 350) scale(.43)"/>
+  <use href="#spark" transform="translate(816 340) scale(.55)"/>
+</g>
+<g fill="#B17737" opacity=".8">
+  <path d="M182 338L169 333M193 318L184 306M211 307L208 292" stroke="#B17737" stroke-width="4" stroke-linecap="round"/>
+</g>
+<circle cx="600" cy="259" r="28" fill="#F6C45D" stroke="#1D3749" stroke-width="5"/>
+<circle cx="600" cy="259" r="10" fill="#20394B"/>
+<path d="M600 287V311" stroke="#20394B" stroke-width="7"/>
+<g stroke="#1D3749" stroke-width="4">
+  <rect x="496" y="346" width="26" height="55" rx="12" fill="#76BFAF"/>
+  <rect x="678" y="346" width="26" height="55" rx="12" fill="#76BFAF"/>
+  <rect x="512" y="308" width="176" height="130" rx="39" fill="#FDFDF8"/>
+  <rect x="528" y="326" width="144" height="92" rx="28" fill="#20394B"/>
+</g>
+<g fill="#A1ECD5">
+  <rect x="557" y="348" width="15" height="28" rx="7.5"/>
+  <rect x="628" y="348" width="15" height="28" rx="7.5"/>
+</g>
+<path d="M581 389Q600 402 619 389" fill="none" stroke="#A1ECD5" stroke-width="5" stroke-linecap="round"/>
+<g fill="#F6C45D">
+  <circle cx="557" cy="457" r="5"/><circle cx="574" cy="457" r="5"/><circle cx="591" cy="457" r="5"/>
+  <circle cx="608" cy="457" r="5"/><circle cx="625" cy="457" r="5"/><circle cx="642" cy="457" r="5"/>
+</g>
+<g text-anchor="middle" font-size="25" font-weight="700" letter-spacing="-.5">
+  <text x="300" y="536" fill="#855729">2025·2026 공개 수능</text>
+  <text x="900" y="536" fill="#116C5D">2027 당일 수능</text>
+</g>
+<rect x="466" y="512" width="268" height="58" rx="29" fill="#193748"/>
+<text x="600" y="551" text-anchor="middle" font-size="29" font-weight="700" letter-spacing="-.5" fill="#FFFFFF">차이 <tspan fill="#A1ECD5">−0.2%p</tspan></text>
+</svg>

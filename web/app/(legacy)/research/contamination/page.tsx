@@ -9,13 +9,15 @@ import styles from '../common-errors/report.module.css';
 const basePath = process.env.NODE_ENV === 'production' ? '/KSAT-AI-Benchmark' : '';
 const assets = `${basePath}/research/contamination`;
 const url = 'https://roboco.io/KSAT-AI-Benchmark/research/contamination.html';
+// Thumbnail for link previews: drawn by Codex in headless mode from the report summary, chosen by the user (2026-12-15).
+const image = { url: 'https://roboco.io/KSAT-AI-Benchmark/research/contamination/og.png', width: 1200, height: 630, alt: '공개된 2025·2026학년도 수능 시험지와 2027학년도 당일 수능 시험지가 저울 양쪽에서 수평을 이루는 그림' };
 const description = '같은 AI 모델이 이미 공개된 2025·2026학년도 수능과 시험 당일에 푼 2027학년도 수능에서 받은 점수를 비교해, 학습 데이터 오염이 점수를 올렸는지 분석했습니다. 난이도 보정 결과와 한계, 재현 자료를 공개합니다.';
 
 export const metadata: Metadata = {
   title: `${summary.title} | KSAT AI Benchmark 연구`, description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title: summary.title, description, url, publishedTime: '2026-11-22T00:00:00+09:00' },
-  twitter: { card: 'summary', title: summary.title, description },
+  openGraph: { type: 'article', title: summary.title, description, url, publishedTime: '2026-11-22T00:00:00+09:00', images: [image] },
+  twitter: { card: 'summary_large_image', title: summary.title, description, images: [image.url] },
 };
 
 const contents = ['결과', '난이도 보정', '해석과 한계', '수집하지 못한 자료']

@@ -33,6 +33,7 @@ test('static export contains the report and resolves its research links', () => 
   const home = readFileSync(new URL('web/out/index.html', root), 'utf8');
   assert.match(home, /href="\/KSAT-AI-Benchmark\/research\/contamination.html"/);
   assert.match(html, /AI는 이미 공개된 수능에서 점수가 더 높은가/);
+  assert.match(html, /property="og:image" content="https:\/\/roboco\.io\/KSAT-AI-Benchmark\/research\/contamination\/og\.png"/);
   for (const id of ['s01', 's05', 's09', 'research-downloads']) assert.ok(html.includes(`id="${id}"`), id);
   const links = [...html.matchAll(/(?:href|src)="(\/KSAT-AI-Benchmark\/research\/contamination\/[^"#]+)"/g)];
   assert.ok(links.length >= 10);
