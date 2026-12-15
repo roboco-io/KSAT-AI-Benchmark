@@ -16,9 +16,9 @@ export const metadata: Metadata = {
   alternates: { canonical: url },
   openGraph: { type: 'article', title: summary.title, description, url,
     publishedTime: '2026-11-22T00:00:00+09:00',
-    images: [{ url: 'https://roboco.io/KSAT-AI-Benchmark/research/common-errors/outputs/voting-performance.png', width: 1440, height: 810, alt: '공식 정답 기준 최고 단일 모델과 전체 투표 성능 비교' }] },
+    images: [{ url: 'https://roboco.io/KSAT-AI-Benchmark/research/common-errors/og.png', width: 1200, height: 630, alt: '오답 팻말을 든 로봇 여섯과 정답 팻말을 든 로봇 하나로 공통 오답과 투표의 한계를 표현한 그림' }] },
   twitter: { card: 'summary_large_image', title: summary.title, description,
-    images: ['https://roboco.io/KSAT-AI-Benchmark/research/common-errors/outputs/voting-performance.png'] },
+    images: ['https://roboco.io/KSAT-AI-Benchmark/research/common-errors/og.png'] },
 };
 
 const contents = [['c01', '연구 결과'], ['c07', '전체 투표 결과'], ['c09', '공통 오답 사례'], ['c12', '다음 학년도에 적용'], ['c14', '불확실성과 한계'], ['research-downloads', '자료와 재현 코드']];

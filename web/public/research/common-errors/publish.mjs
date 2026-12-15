@@ -8,7 +8,7 @@ const source = path.dirname(fileURLToPath(import.meta.url));
 const destination = path.resolve(source, '../../web/public/research/common-errors');
 const ledger = JSON.parse(await readFile(path.join(source, 'ledger.json'), 'utf8'));
 const analysis = JSON.parse(await readFile(path.join(source, 'outputs/analysis.json'), 'utf8'));
-const files = ['REPORT.md', 'README.md', 'ledger.json', 'analyze.py', 'verify.py', 'test_analyze.py', 'plot.py', 'render_report.py', 'publish.mjs', 'publication.test.mjs'];
+const files = ['REPORT.md', 'README.md', 'ledger.json', 'analyze.py', 'verify.py', 'test_analyze.py', 'plot.py', 'render_report.py', 'publish.mjs', 'publication.test.mjs', 'og.png', 'og.svg'];
 for (const directory of ['inputs', 'outputs']) {
   for (const name of (await readdir(path.join(source, directory))).sort()) files.push(`${directory}/${name}`);
 }
