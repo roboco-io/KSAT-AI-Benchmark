@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<defs>
+  <linearGradient id="bg" x2="0.9" y2="1">
+    <stop stop-color="#101F39"/>
+    <stop offset="1" stop-color="#172E47"/>
+  </linearGradient>
+  <linearGradient id="fire" x2="0" y2="1">
+    <stop stop-color="#FFF9C6"/>
+    <stop offset=".35" stop-color="#FFCA58"/>
+    <stop offset="1" stop-color="#FF7049"/>
+  </linearGradient>
+  <linearGradient id="body" x2="1" y2=".2">
+    <stop stop-color="#94E8D5"/>
+    <stop offset=".5" stop-color="#D6FAE9"/>
+    <stop offset="1" stop-color="#64CDBB"/>
+  </linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#A2D9DF" stroke-opacity=".055"/>
+  </pattern>
+  <g id="rocket">
+    <path d="M-27-1Q-55 9-54 44L-29 32Z" fill="#F87550" stroke="#102139" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M27-1Q55 9 54 44L29 32Z" fill="#F87550" stroke="#102139" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M-20 29L-25 45Q0 51 25 45L20 29Z" fill="#7895A5" stroke="#102139" stroke-width="4"/>
+    <path d="M0-91C-29-69-41-29-32 25Q0 40 32 25C41-29 29-69 0-91Z" fill="url(#body)" stroke="#102139" stroke-width="5"/>
+    <path d="M0-91Q-18-77-26-53Q0-44 26-53Q18-77 0-91Z" fill="#FF8058" stroke="#102139" stroke-width="4"/>
+    <rect x="-25" y="-35" width="50" height="39" rx="17" fill="#152B43" stroke="#FFF7DF" stroke-width="4"/>
+    <rect x="-13" y="-23" width="6" height="12" rx="3" fill="#9FF8DD"/>
+    <rect x="7" y="-23" width="6" height="12" rx="3" fill="#9FF8DD"/>
+    <path d="M-13 16H13" stroke="#398E88" stroke-width="4" stroke-linecap="round"/>
+    <path d="M-17-46Q-27-26-24-7" fill="none" stroke="#FFF" stroke-opacity=".55" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g id="coin">
+    <ellipse cy="5" rx="30" ry="11" fill="#D87B32" stroke="#102139" stroke-width="3"/>
+    <path d="M-30 0V6M30 0V6" stroke="#102139" stroke-width="3"/>
+    <ellipse rx="30" ry="11" fill="#FFD16A" stroke="#102139" stroke-width="3"/>
+    <ellipse rx="21" ry="6" fill="none" stroke="#E9A03D" stroke-width="2"/>
+    <path d="M-8 0H8M0-4V4" stroke="#E9A03D" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <g id="spark">
+    <path d="M0-12Q2-2 11 0Q2 2 0 12Q-2 2-11 0Q-2-2 0-12Z" fill="#FFE09A"/>
+  </g>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<rect y="176" width="1200" height="454" fill="url(#grid)"/>
+<circle cx="463" cy="391" r="205" fill="#76DAC2" opacity=".035"/>
+<circle cx="463" cy="391" r="165" fill="none" stroke="#8CDACD" stroke-opacity=".09" stroke-width="2"/>
+<text x="600" y="105" text-anchor="middle" font-size="59" font-weight="800" letter-spacing="-2.4" fill="#FFF9E9">더 오래 생각하면 수능 점수가 오를까?</text>
+<text x="600" y="157" text-anchor="middle" font-size="28" font-weight="500" letter-spacing="-.6" fill="#B9CFDA">추론 강도를 최고 단계로 올린 15개 AI 모델의 수능 재시험</text>
+<path d="M65 197H1135" stroke="#A1C7D4" stroke-opacity=".2" stroke-width="2"/>
+<g fill="none" stroke="#94B7C7" stroke-width="2">
+  <path d="M301 236H868" stroke-dasharray="7 9" opacity=".6"/>
+  <path d="M301 227V245M868 227V245" opacity=".65"/>
+</g>
+<g transform="translate(89 249)">
+  <rect width="178" height="53" rx="26.5" fill="#A2F2D4"/>
+  <text x="89" y="36" text-anchor="middle" font-size="29" font-weight="800" letter-spacing="-.8" fill="#112C39">11/13 상승</text>
+</g>
+<g transform="translate(87 343) rotate(-9 80 90)">
+  <rect x="12" y="10" width="151" height="188" rx="9" fill="#08172A" opacity=".55"/>
+  <rect x="6" y="5" width="151" height="188" rx="9" fill="#A5BCC4" stroke="#102139" stroke-width="4"/>
+  <rect width="151" height="188" rx="9" fill="#FFF6DF" stroke="#102139" stroke-width="4"/>
+  <rect x="17" y="19" width="60" height="10" rx="3" fill="#29415A"/>
+  <path d="M17 41H134" stroke="#BFC9C3" stroke-width="3"/>
+  <g fill="none" stroke="#8DA6AB" stroke-width="2.5">
+    <circle cx="26" cy="63" r="6"/><circle cx="51" cy="63" r="6"/><circle cx="76" cy="63" r="6"/><circle cx="101" cy="63" r="6"/><circle cx="126" cy="63" r="6"/>
+    <circle cx="26" cy="88" r="6"/><circle cx="51" cy="88" r="6"/><circle cx="76" cy="88" r="6"/><circle cx="101" cy="88" r="6"/><circle cx="126" cy="88" r="6"/>
+    <circle cx="26" cy="113" r="6"/><circle cx="51" cy="113" r="6"/><circle cx="76" cy="113" r="6"/><circle cx="101" cy="113" r="6"/><circle cx="126" cy="113" r="6"/>
+    <circle cx="26" cy="138" r="6"/><circle cx="51" cy="138" r="6"/><circle cx="76" cy="138" r="6"/><circle cx="101" cy="138" r="6"/><circle cx="126" cy="138" r="6"/>
+    <circle cx="26" cy="163" r="6"/><circle cx="51" cy="163" r="6"/><circle cx="76" cy="163" r="6"/><circle cx="101" cy="163" r="6"/><circle cx="126" cy="163" r="6"/>
+  </g>
+  <g fill="#29415A">
+    <circle cx="51" cy="63" r="6"/><circle cx="101" cy="88" r="6"/><circle cx="26" cy="113" r="6"/><circle cx="76" cy="138" r="6"/><circle cx="126" cy="163" r="6"/>
+  </g>
+  <path d="M91 24L102 34 128 10" fill="none" stroke="#F36C4F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M287 528H856" fill="none" stroke="#6D99AC" stroke-width="2" stroke-dasharray="4 9" opacity=".45"/>
+<g opacity=".6" fill="none" stroke="#A2C7D4" stroke-width="3" stroke-dasharray="7 7">
+  <path d="M410 529H518"/>
+  <path d="M709 391H803"/>
+</g>
+<path d="M354 517V294M342 307L354 292 366 307" fill="none" stroke="#A2F2D4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M341 519H367" stroke="#A2F2D4" stroke-width="5" stroke-linecap="round"/>
+<rect x="277" y="376" width="154" height="56" rx="14" fill="#173B4A" stroke="#71DCC0" stroke-width="2"/>
+<text x="354" y="414" text-anchor="middle" fill="#A2F2D4" font-size="34" font-weight="800" letter-spacing="-1">+230점</text>
+<g transform="translate(477 336)">
+  <path d="M-24 41C-39 76-11 98-26 132Q-4 117 0 182Q14 145 13 119L26 134Q18 96 29 73L22 41Z" fill="url(#fire)"/>
+  <path d="M-13 44Q-19 70-7 94L0 137Q11 109 8 89Q19 65 13 44Z" fill="#FFF6BB"/>
+  <path d="M-43 70V106M-31 141V162M39 91V136M47 55V72" stroke="#FFAF69" stroke-width="4" stroke-linecap="round" opacity=".75"/>
+  <use href="#rocket"/>
+</g>
+<g fill="#456071">
+  <ellipse cx="477" cy="540" rx="74" ry="13" opacity=".55"/>
+  <circle cx="430" cy="531" r="17"/>
+  <circle cx="452" cy="523" r="23"/>
+  <circle cx="500" cy="526" r="21"/>
+  <circle cx="525" cy="533" r="15"/>
+</g>
+<path d="M458 539Q474 526 490 539" stroke="#FFBC70" stroke-width="5" fill="none" stroke-linecap="round"/>
+<g transform="translate(750 310) scale(.74)">
+  <path d="M-22 42Q-30 66-9 78L0 101Q8 80 18 74L22 42Z" fill="url(#fire)"/>
+  <path d="M-9 42L0 79 10 42Z" fill="#FFF6BB"/>
+  <use href="#rocket"/>
+</g>
+<path d="M815 385V350M805 360L815 348 825 360M805 388H825" stroke="#A2F2D4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M683 402H842L830 418H695Z" fill="#54788D" stroke="#102139" stroke-width="3" stroke-linejoin="round"/>
+<path d="M700 420V526M825 420V526M700 424L825 523M825 424L700 523" fill="none" stroke="#385A72" stroke-width="9" stroke-linejoin="round"/>
+<path d="M684 529H841" stroke="#6E93A3" stroke-width="6" stroke-linecap="round"/>
+<g opacity=".8">
+  <use href="#spark" transform="translate(403 266) scale(.8)"/>
+  <use href="#spark" transform="translate(554 303) scale(1.2)"/>
+  <use href="#spark" transform="translate(571 449) scale(.8)"/>
+  <use href="#spark" transform="translate(662 278) scale(.65)"/>
+  <use href="#spark" transform="translate(849 302) scale(.7)"/>
+  <circle cx="573" cy="355" r="3" fill="#BCEADF"/>
+  <circle cx="625" cy="480" r="3" fill="#BCEADF"/>
+  <circle cx="649" cy="331" r="4" fill="#BCEADF"/>
+</g>
+<path d="M889 235V557" stroke="#A1C7D4" stroke-opacity=".22" stroke-width="2"/>
+<g transform="translate(1014 310)">
+  <circle r="67" fill="#0E2035" stroke="#F1B75F" stroke-width="5"/>
+  <circle r="54" fill="#213C52" stroke="#8A784F" stroke-width="2"/>
+  <path d="M0-44V-37M44 0H37M0 44V37M-44 0H-37" stroke="#FFE1A1" stroke-width="4" stroke-linecap="round"/>
+  <path d="M0-28V0L24 15" fill="none" stroke="#FFF0CD" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle r="6" fill="#FF825D"/>
+  <path d="M-45-53Q-19-78 18-67" fill="none" stroke="#FF825D" stroke-width="5" stroke-linecap="round"/>
+  <path d="M10-78L22-66 7-60" fill="none" stroke="#FF825D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<ellipse cx="1014" cy="501" rx="100" ry="15" fill="#0A192B" opacity=".6"/>
+<g>
+  <use href="#coin" x="959" y="486"/>
+  <use href="#coin" x="959" y="474"/>
+  <use href="#coin" x="959" y="462"/>
+  <use href="#coin" x="959" y="450"/>
+  <use href="#coin" x="959" y="438"/>
+  <use href="#coin" x="1067" y="486"/>
+  <use href="#coin" x="1067" y="474"/>
+  <use href="#coin" x="1067" y="462"/>
+  <use href="#coin" x="1067" y="450"/>
+  <use href="#coin" x="1067" y="438"/>
+  <use href="#coin" x="1067" y="426"/>
+  <use href="#coin" x="1067" y="414"/>
+  <use href="#coin" x="1012" y="494"/>
+  <use href="#coin" x="1012" y="482"/>
+  <use href="#coin" x="1012" y="470"/>
+  <use href="#coin" x="1012" y="458"/>
+  <use href="#coin" x="1012" y="446"/>
+  <use href="#coin" x="1012" y="434"/>
+  <use href="#coin" x="1012" y="422"/>
+  <use href="#coin" x="1012" y="410"/>
+  <use href="#coin" x="1012" y="398"/>
+</g>
+<use href="#spark" transform="translate(939 394) scale(.8)"/>
+<use href="#spark" transform="translate(1100 368) scale(.65)"/>
+<text x="1014" y="554" text-anchor="middle" font-size="32" font-weight="800" letter-spacing="-.7" fill="#FFD27B">토큰 3-5배</text>
+</svg>

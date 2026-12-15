@@ -9,13 +9,15 @@ import styles from '../common-errors/report.module.css';
 const basePath = process.env.NODE_ENV === 'production' ? '/KSAT-AI-Benchmark' : '';
 const assets = `${basePath}/research/reasoning-budget`;
 const url = 'https://roboco.io/KSAT-AI-Benchmark/research/reasoning-budget.html';
+// Thumbnail for link previews: drawn by Codex in headless mode from the report summary, chosen by the user (2026-12-15).
+const image = { url: 'https://roboco.io/KSAT-AI-Benchmark/research/reasoning-budget/og.png', width: 1200, height: 630, alt: '답안지 옆에서 크게 솟는 로켓과 조금만 뜨는 로켓, 시계와 동전 더미로 추론 강도 실험을 표현한 그림' };
 const description = 'AI 모델의 추론 강도를 기준 설정에서 최고 단계로 올려 2027학년도 수능 본시험과 4교시를 다시 풀게 하고, 점수·풀이 시간·출력 토큰·환산 비용이 어떻게 달라졌는지 비교했습니다. 조건 차이와 한계를 함께 공개합니다.';
 
 export const metadata: Metadata = {
   title: `${summary.title} | KSAT AI Benchmark 연구`, description,
   alternates: { canonical: url },
-  openGraph: { type: 'article', title: summary.title, description, url, publishedTime: '2026-12-15T00:00:00+09:00' },
-  twitter: { card: 'summary', title: summary.title, description },
+  openGraph: { type: 'article', title: summary.title, description, url, publishedTime: '2026-12-15T00:00:00+09:00', images: [image] },
+  twitter: { card: 'summary_large_image', title: summary.title, description, images: [image.url] },
 };
 
 const contents = report.sections.map(section => [section.id, section.heading.replace(/^\d+\.\s*/, '')])

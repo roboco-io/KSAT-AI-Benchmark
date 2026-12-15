@@ -21,6 +21,8 @@ test('static export contains the report and links it from the home page', { skip
   const home = readFileSync(new URL('web/out/index.html', root), 'utf8');
   assert.match(home, /href="\/KSAT-AI-Benchmark\/research\/reasoning-budget.html"/);
   assert.match(html, /추론 강도를 최고 단계로 올리면 수능 점수가 달라지는가/);
+  assert.match(html, /property="og:image" content="https:\/\/roboco\.io\/KSAT-AI-Benchmark\/research\/reasoning-budget\/og\.png"/);
+  assert.ok(existsSync(new URL('web/out/research/reasoning-budget/og.png', root)), 'og.png');
   for (const id of ['s01', 's07', 'research-downloads']) assert.ok(html.includes(`id="${id}"`), id);
   const links = [...html.matchAll(/href="(\/KSAT-AI-Benchmark\/research\/reasoning-budget\/[^"#]+)"/g)];
   assert.ok(links.length >= 4);

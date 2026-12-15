@@ -18,7 +18,7 @@ const report = { title, intro: introLines.join('\n').trim(), sections };
 const summary = { title, publishedAt: '2026-12-15', models: 15, completed: 13, raised: 11, lowered: 2 };
 
 await mkdir(destination, { recursive: true });
-for (const file of ['REPORT-stage2.md', 'PLAN-stage2.md', 'REPORT.md', 'PLAN.md']) await copyFile(path.join(source, file), path.join(destination, file));
+for (const file of ['REPORT-stage2.md', 'PLAN-stage2.md', 'REPORT.md', 'PLAN.md', 'og.png', 'og.svg']) await copyFile(path.join(source, file), path.join(destination, file));
 await writeFile(path.join(destination, 'report.json'), `${JSON.stringify(report, null, 2)}\n`);
 await writeFile(path.join(destination, 'summary.json'), `${JSON.stringify(summary, null, 2)}\n`);
 console.log(`Published reasoning-budget study: ${sections.length} sections`);
